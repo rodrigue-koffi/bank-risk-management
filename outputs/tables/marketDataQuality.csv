@@ -1,0 +1,18 @@
+jeuDeDonnees,controle,statut,detail
+marché,complétude XAUUSD,OK,0.00 % manquants
+marché,complétude BRENT,OK,0.00 % manquants
+marché,complétude EURUSD,OK,0.00 % manquants
+marché,complétude GBPUSD,OK,0.00 % manquants
+marché,complétude USDJPY,OK,0.00 % manquants
+marché,"bornes XAUUSD [1e-09, None]",OK,0 valeurs hors bornes
+marché,sauts XAUUSD > 25%,OK,0 variations suspectes
+marché,"bornes BRENT [1e-09, None]",OK,0 valeurs hors bornes
+marché,sauts BRENT > 25%,ALERTE,5 variations suspectes
+marché,"bornes EURUSD [1e-09, None]",OK,0 valeurs hors bornes
+marché,sauts EURUSD > 25%,OK,0 variations suspectes
+marché,"bornes GBPUSD [1e-09, None]",OK,0 valeurs hors bornes
+marché,sauts GBPUSD > 25%,OK,0 variations suspectes
+marché,"bornes USDJPY [1e-09, None]",OK,0 valeurs hors bornes
+marché,sauts USDJPY > 25%,OK,0 variations suspectes
+marché,actualité,OK,dernière donnée 2026-11-12 (5 j)
+marché,profondeur d'historique,OK,3075 jours

@@ -1,0 +1,5 @@
+echantillon,n,tauxDefaut,AUC,Gini,KS,GiniEcartType
+développement,399,0.330827,0.814536,0.629072,0.510981,
+test,189,0.253968,0.679078,0.358156,0.295213,
+hors-temps,412,0.291262,0.737471,0.474943,0.407991,
+validation croisée 5 plis (moyenne),588,0.306122,0.748138,0.496276,,0.0794489

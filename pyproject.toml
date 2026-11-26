@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riskbank"
+version = "1.0.0"
+description = "Mesure des risques bancaires : crédit (IRB, IFRS 9), marché (VaR, ES, FRTB), contrepartie (EE, PFE, CVA, SA-CCR)"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pandas>=2.1", "scipy>=1.11", "statsmodels>=0.14", "scikit-learn>=1.3",
+                "matplotlib>=3.8", "arch>=6.2", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test*.py"]
+python_functions = ["test*"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+ignore = ["E741", "B905"]   # pas de règle N (pep8-naming) : convention camelCase assumée ; zip sur palettes volontairement non strict

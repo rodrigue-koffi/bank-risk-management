@@ -1,0 +1,75 @@
+{
+  "nCredits": 1000,
+  "tauxMauvais": 0.3,
+  "variables": [
+    "checking",
+    "duration",
+    "amount",
+    "savings",
+    "age"
+  ],
+  "nDev": 399,
+  "nTest": 189,
+  "nOot": 412,
+  "gradesMonotones": true,
+  "capital": {
+    "eadSaine": 501813.358158187,
+    "eadDefaut": 130568.88562944272,
+    "rwa": 837226.0381094483,
+    "densiteRwa": 1.6684012581536916,
+    "exigenceFP8pct": 66978.08304875586,
+    "perteAttendue": 99174.04853842955,
+    "eclTotal": 167266.6446659048,
+    "elReglementaireTotal": 198007.26257991933,
+    "shortfallMoinsProvisions": 30740.617914014525
+  },
+  "reverseStress": {
+    "budget": 166152.1315871854,
+    "budgetPctEad": 33.110344490831416,
+    "zCritique": -1.4055853900069375,
+    "probabiliteAnnuelle": 0.07992363844991662,
+    "periodeRetourAns": 12.511942891922274
+  },
+  "hosmerLemeshow": {
+    "statHL": 1.1625852312775882,
+    "ddl": 5,
+    "pValeur": 0.9484160463719679
+  },
+  "psi": 0.024181303205991076,
+  "discrimination": {
+    "développement": {
+      "n": 399,
+      "tauxDefaut": 0.3308270676691729,
+      "AUC": 0.8145358075133357,
+      "Gini": 0.6290716150266713,
+      "KS": 0.5109805924412665,
+      "GiniEcartType": null
+    },
+    "test": {
+      "n": 189,
+      "tauxDefaut": 0.25396825396825395,
+      "AUC": 0.6790780141843972,
+      "Gini": 0.35815602836879434,
+      "KS": 0.2952127659574468,
+      "GiniEcartType": null
+    },
+    "hors-temps": {
+      "n": 412,
+      "tauxDefaut": 0.2912621359223301,
+      "AUC": 0.7374714611872146,
+      "Gini": 0.47494292237442925,
+      "KS": 0.4079908675799086,
+      "GiniEcartType": null
+    },
+    "validation croisée 5 plis (moyenne)": {
+      "n": 588,
+      "tauxDefaut": 0.30612244897959184,
+      "AUC": 0.7481380380833619,
+      "Gini": 0.4962760761667237,
+      "KS": null,
+      "GiniEcartType": 0.07944888360366475
+    }
+  },
+  "tauxDefautCohortesMoyen": 0.17577480681006546,
+  "tauxDefautOctroi12m": 0.15
+}

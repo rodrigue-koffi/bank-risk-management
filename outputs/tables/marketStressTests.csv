@@ -1,0 +1,11 @@
+scenario,type,debut,fin,XAUUSD,BRENT,EURUSD,GBPUSD,USDJPY,total
+Chute du pétrole 2015-16,historique,2015-11-02,2015-11-16,-448009,-796285,-231288,57777.1,117456,-1.30035e+06
+Brexit (juin 2016),historique,2016-07-01,2016-07-15,-29725.5,-146905,-61048.4,25860.9,175502,-36315.9
+Covid (mars 2020),historique,2020-03-05,2020-03-19,-1.17996e+06,-2.66231e+06,-359474,394636,191860,-3.61525e+06
+Invasion de l'Ukraine (2022),historique,2022-03-24,2022-04-07,-131327,-973947,-76738.6,37090.2,83360.3,-1.06156e+06
+Dollar fort / taux (sept. 2022),historique,2022-09-12,2022-09-26,-593092,-583200,-399538,341218,84735.2,-1.14988e+06
+Or −15 %,hypothétique,,,-1.5e+06,0,0,-0,0,-1.5e+06
+Pétrole −35 %,hypothétique,,,0,-1.75e+06,0,-0,0,-1.75e+06
+Dollar +8 % contre toutes devises,hypothétique,,,-400000,0,-640000,320000,444444,-275556
+"Fuite vers la qualité (or +10 %, yen +10 %, pétrole −25 %)",hypothétique,,,1e+06,-1.25e+06,0,-0,-666667,-916667
+Choc combiné sévère,hypothétique,,,-1.5e+06,-1.75e+06,-640000,-200000,-666667,-4.75667e+06

@@ -1,0 +1,12 @@
+jeuDeDonnees,controle,statut,detail
+taux EIOPA,complétude rate_1y,OK,0.00 % manquants
+taux EIOPA,complétude rate_5y,OK,0.00 % manquants
+taux EIOPA,complétude rate_10y,OK,0.00 % manquants
+taux EIOPA,complétude rate_20y,OK,0.00 % manquants
+taux EIOPA,complétude rate_30y,OK,0.00 % manquants
+taux EIOPA,unicité referenceDate,OK,0 doublons
+taux EIOPA,"bornes rate_1y [-0.02, 0.1]",OK,0 valeurs hors bornes
+taux EIOPA,"bornes rate_5y [-0.02, 0.1]",OK,0 valeurs hors bornes
+taux EIOPA,"bornes rate_10y [-0.02, 0.1]",OK,0 valeurs hors bornes
+taux EIOPA,"bornes rate_20y [-0.02, 0.1]",OK,0 valeurs hors bornes
+taux EIOPA,"bornes rate_30y [-0.02, 0.1]",OK,0 valeurs hors bornes

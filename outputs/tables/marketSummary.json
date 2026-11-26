@@ -1,0 +1,32 @@
+{
+  "dateArrete": "2026-11-12",
+  "positions": {
+    "XAUUSD": 10000000.0,
+    "BRENT": 5000000.0,
+    "EURUSD": 8000000.0,
+    "GBPUSD": -4000000.0,
+    "USDJPY": 6000000.0
+  },
+  "grossExposure": 33000000.0,
+  "var99Historique": 756998.5013219742,
+  "es975Historique": 739965.4244409174,
+  "var99Ewma": 503093.1419255923,
+  "var99Garch": 527763.5103587079,
+  "nuStudent": 3.5998390593645855,
+  "garchParams": {
+    "omega": 9.248811421540372,
+    "alpha[1]": 0.0844179340012592,
+    "beta[1]": 0.8881138016163307,
+    "nu": 6.369593648987647
+  },
+  "sVar": 1194215.873528386,
+  "sVarFenetre": [
+    "2019-05-07",
+    "2020-04-21"
+  ],
+  "esFrtb": 4362369.001968099,
+  "pireStress": 4756666.666666667,
+  "pireStressNom": "Choc combiné sévère",
+  "capitalBale25": 19707764.608121827,
+  "multiplicateur": 3.5
+}

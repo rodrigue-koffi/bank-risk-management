@@ -1,0 +1,4 @@
+operation,sens,notionnel,maturiteAns,tauxFixe,valeurT0
+IRS payeur 10 ans,payeur fixe,5e+07,10,0.0314158,0
+IRS receveur 5 ans,receveur fixe,3e+07,5,0.0298239,0
+IRS payeur 7 ans,payeur fixe,2e+07,7,0.0305282,0

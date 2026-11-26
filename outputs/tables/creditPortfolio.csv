@@ -1,0 +1,1001 @@
+id,vintage,origination,maturity,defaultDate,default,defaultObserved,default12mFromOrigination,status,sample,score,pdScore,grade,ead,lgdSegment,age,amount,duration,checking,savings,housing,purpose,job
+C00001,2018,2018-07-05,2019-01-04,,0,0,0,échu,test,551.081,0.214111,2,0,propriétaire,67,1169,6,little,none,own,radio/TV,2
+C00002,2023,2023-10-21,2027-10-21,,1,0,0,en cours,hors-temps,460.753,0.861788,5,2684.53,propriétaire,22,5951,48,moderate,little,own,radio/TV,2
+C00003,2021,2021-04-02,2022-04-02,,0,0,0,échu,développement,599.38,0.0486025,1,0,propriétaire,49,2096,12,none,little,own,education,1
+C00004,2020,2020-02-05,2023-08-06,,0,0,0,échu,développement,464.481,0.845665,5,0,locataire / gratuit,45,7882,42,little,little,free,furniture/equipment,2
+C00005,2020,2020-09-04,2022-09-05,2022-05-08,1,1,0,défaut,développement,501.021,0.606974,5,797.001,locataire / gratuit,53,4870,24,little,little,free,car,2
+C00006,2024,2024-09-13,2027-09-14,,0,0,0,en cours,hors-temps,546.055,0.244877,3,5138.31,locataire / gratuit,35,9055,36,none,none,free,education,1
+C00007,2025,2025-02-21,2027-02-22,,0,0,0,en cours,hors-temps,587.404,0.0718109,1,1620.38,propriétaire,53,2835,24,none,quite rich,own,furniture/equipment,2
+C00008,2018,2018-07-30,2021-07-30,,0,0,0,échu,développement,486.106,0.721424,5,0,locataire / gratuit,35,6948,36,moderate,little,rent,car,3
+C00009,2023,2023-06-26,2024-06-25,,0,0,0,échu,hors-temps,627.946,0.0186285,1,0,propriétaire,61,3059,12,none,rich,own,radio/TV,1
+C00010,2020,2020-09-15,2023-03-17,2021-02-08,1,1,1,défaut,développement,490.39,0.69063,5,4397.2,propriétaire,28,5234,30,moderate,little,own,car,3
+C00011,2025,2025-01-29,2026-01-29,2025-05-22,1,1,1,défaut,hors-temps,527.539,0.381204,4,894.39,locataire / gratuit,25,1295,12,moderate,little,rent,car,2
+C00012,2025,2025-02-26,2029-02-26,,1,0,0,en cours,hors-temps,454.781,0.884644,5,3399.89,locataire / gratuit,24,4308,48,little,little,rent,business,2
+C00013,2023,2023-02-07,2024-02-07,,0,0,0,échu,hors-temps,527.716,0.379765,4,0,propriétaire,22,1567,12,moderate,little,own,radio/TV,2
+C00014,2024,2024-12-18,2026-12-19,,1,0,0,en cours,hors-temps,515.663,0.481804,4,578.624,propriétaire,60,1199,24,little,little,own,car,1
+C00015,2022,2022-09-07,2023-12-08,,0,0,0,échu,test,520.412,0.44092,4,0,locataire / gratuit,28,1403,15,little,little,rent,car,2
+C00016,2024,2024-02-26,2026-02-26,2024-10-18,1,1,1,défaut,hors-temps,505.341,0.570747,5,869.618,propriétaire,32,1282,24,little,moderate,own,radio/TV,1
+C00017,2021,2021-01-02,2023-01-03,,0,0,0,échu,test,597.092,0.0524046,1,0,propriétaire,53,2424,24,none,none,own,radio/TV,2
+C00018,2020,2020-10-27,2023-04-28,,0,0,0,échu,développement,475.708,0.787832,5,0,propriétaire,25,8072,30,little,none,own,business,2
+C00019,2019,2019-06-25,2021-06-25,2019-11-07,1,1,1,défaut,développement,503.744,0.584249,5,10254.5,locataire / gratuit,44,12579,24,moderate,little,free,car,3
+C00020,2019,2019-01-04,2021-01-04,,0,0,0,échu,développement,580.115,0.0905798,2,0,propriétaire,31,3430,24,none,quite rich,own,radio/TV,2
+C00021,2022,2022-08-29,2023-05-30,,0,0,0,échu,développement,599.38,0.0486025,1,0,propriétaire,48,2134,9,none,little,own,car,2
+C00022,2021,2021-09-20,2022-03-22,,0,0,0,échu,test,553.655,0.199483,2,0,locataire / gratuit,44,2647,6,little,quite rich,rent,radio/TV,2
+C00023,2023,2023-05-29,2024-03-28,,0,0,0,échu,hors-temps,534.692,0.324683,3,0,locataire / gratuit,48,2241,10,little,little,rent,car,1
+C00024,2016,2016-04-21,2017-04-21,,0,0,0,échu,développement,549.716,0.222177,2,0,propriétaire,44,1804,12,moderate,moderate,own,car,2
+C00025,2021,2021-02-26,2021-12-27,,0,0,0,échu,développement,612.94,0.0309425,1,0,propriétaire,26,2069,10,none,none,own,furniture/equipment,2
+C00026,2020,2020-05-18,2020-11-17,,0,0,0,échu,test,546.601,0.24139,3,0,propriétaire,36,1374,6,little,little,own,furniture/equipment,1
+C00027,2018,2018-10-07,2019-04-08,,0,0,0,échu,test,611.29,0.0327043,1,0,propriétaire,39,426,6,none,little,own,radio/TV,1
+C00028,2022,2022-11-18,2023-11-18,,0,0,0,échu,test,601.1,0.0459189,1,0,locataire / gratuit,42,409,12,rich,rich,rent,radio/TV,2
+C00029,2021,2021-03-19,2021-10-18,,0,0,0,échu,développement,533.374,0.334778,3,0,propriétaire,34,2415,7,moderate,little,own,radio/TV,2
+C00030,2020,2020-05-23,2025-05-23,2025-01-16,1,1,0,défaut,développement,467.729,0.830395,5,476.843,propriétaire,63,6836,60,little,little,own,business,2
+C00031,2019,2019-06-16,2020-12-15,,0,0,0,échu,développement,571.992,0.116599,2,0,propriétaire,36,1913,18,moderate,rich,own,business,2
+C00032,2025,2025-07-14,2027-07-15,,0,0,0,en cours,hors-temps,498.016,0.631525,5,3084.55,propriétaire,27,4020,24,little,little,own,furniture/equipment,2
+C00033,2024,2024-05-24,2025-11-23,,0,0,0,échu,hors-temps,508.71,0.541939,4,0,propriétaire,30,5866,18,moderate,moderate,own,car,2
+C00034,2022,2022-08-13,2023-08-13,,0,0,0,échu,test,615.769,0.0281338,1,0,locataire / gratuit,57,1264,12,none,none,rent,business,1
+C00035,2020,2020-08-25,2021-08-25,,0,0,0,échu,test,551.384,0.212346,2,0,propriétaire,33,1474,12,rich,little,own,furniture/equipment,3
+C00036,2025,2025-01-05,2028-10-06,,1,0,0,en cours,hors-temps,460.753,0.861788,5,3498.69,propriétaire,25,4746,45,moderate,little,own,radio/TV,1
+C00037,2022,2022-01-06,2026-01-06,,0,0,0,en cours,développement,525.128,0.401102,4,25.5921,locataire / gratuit,31,6110,48,none,little,free,education,2
+C00038,2021,2021-09-10,2023-03-12,2022-07-25,1,1,1,défaut,test,559.836,0.167457,2,881.209,propriétaire,37,2100,18,rich,little,own,radio/TV,2
+C00039,2025,2025-10-22,2026-08-22,,0,0,0,en cours,hors-temps,570.759,0.121073,2,943.298,propriétaire,37,1225,10,rich,little,own,domestic appliances,2
+C00040,2020,2020-12-12,2021-09-12,,0,0,0,échu,test,527.539,0.381204,4,0,propriétaire,24,458,9,moderate,little,own,radio/TV,2
+C00041,2023,2023-07-13,2026-01-11,,0,0,0,en cours,hors-temps,572.578,0.114521,2,28.6132,propriétaire,30,2333,30,none,quite rich,own,radio/TV,3
+C00042,2020,2020-05-26,2021-05-26,,0,0,0,échu,développement,546.136,0.244357,3,0,propriétaire,26,1158,12,moderate,quite rich,own,radio/TV,2
+C00043,2019,2019-03-10,2020-09-08,,0,0,0,échu,développement,526.832,0.387,4,0,propriétaire,44,6204,18,moderate,little,own,repairs,1
+C00044,2023,2023-11-04,2026-05-05,,0,0,0,en cours,hors-temps,471.444,0.811484,5,848.24,locataire / gratuit,24,6187,30,little,moderate,rent,car,2
+C00045,2019,2019-02-13,2023-02-13,2020-03-19,1,1,0,défaut,développement,467.729,0.830395,5,4461.28,locataire / gratuit,58,6143,48,little,little,free,car,1
+C00046,2021,2021-03-25,2022-02-23,,0,0,0,échu,test,591.915,0.062063,1,0,propriétaire,35,1393,11,none,little,own,car,3
+C00047,2022,2022-06-23,2025-06-23,,0,0,0,échu,développement,587.669,0.0712025,1,0,propriétaire,39,2299,36,none,quite rich,own,radio/TV,2
+C00048,2018,2018-07-19,2019-01-18,,0,0,0,échu,développement,530.222,0.359526,3,0,locataire / gratuit,23,1352,6,little,quite rich,rent,car,0
+C00049,2024,2024-07-26,2025-06-26,,0,0,0,échu,hors-temps,581.315,0.0872123,2,0,propriétaire,39,7228,11,none,little,own,car,1
+C00050,2022,2022-03-31,2023-03-31,,0,0,0,échu,développement,593.343,0.0592446,1,0,propriétaire,28,2073,12,none,moderate,own,radio/TV,2
+C00051,2023,2023-03-31,2025-03-31,,0,0,0,échu,hors-temps,535.369,0.31956,3,0,propriétaire,29,2333,24,moderate,none,own,furniture/equipment,1
+C00052,2020,2020-03-16,2022-06-16,,0,0,0,échu,test,490.39,0.69063,5,0,propriétaire,30,5965,27,moderate,little,own,car,3
+C00053,2021,2021-04-23,2022-04-23,,0,0,0,échu,développement,586.257,0.0745076,1,0,propriétaire,25,1262,12,none,little,own,radio/TV,2
+C00054,2021,2021-08-21,2023-02-20,,0,0,0,échu,développement,595.781,0.0547065,1,0,propriétaire,31,3378,18,none,none,own,car,2
+C00055,2021,2021-03-20,2024-03-20,2022-10-06,1,1,0,défaut,développement,508.212,0.546213,5,1077.82,locataire / gratuit,57,2225,36,moderate,little,free,car,2
+C00056,2023,2023-01-11,2023-07-13,,0,0,0,échu,hors-temps,612.764,0.031126,1,0,propriétaire,26,783,6,none,none,own,car,1
+C00057,2022,2022-08-25,2023-08-25,2023-01-18,1,1,1,défaut,développement,542.411,0.268974,3,3882.78,propriétaire,52,6468,12,moderate,none,own,radio/TV,3
+C00058,2021,2021-12-28,2024-12-28,,0,0,0,échu,test,529.49,0.365392,3,0,propriétaire,31,9566,36,none,little,own,radio/TV,2
+C00059,2016,2016-09-29,2018-03-31,,0,0,0,échu,test,534.803,0.323839,3,0,propriétaire,23,1961,18,rich,little,own,car,3
+C00060,2024,2024-09-12,2027-09-13,2025-04-23,1,1,1,défaut,hors-temps,474.476,0.794878,5,4961.42,locataire / gratuit,23,6229,36,little,little,rent,furniture/equipment,1
+C00061,2022,2022-05-26,2023-02-24,,0,0,0,échu,test,537.482,0.303852,3,0,propriétaire,27,1391,9,moderate,little,own,business,2
+C00062,2020,2020-04-08,2021-07-09,,0,0,0,échu,développement,546.129,0.244398,3,0,propriétaire,50,1537,15,moderate,none,own,radio/TV,2
+C00063,2022,2022-08-28,2025-08-28,2023-02-20,1,1,1,défaut,développement,508.212,0.546213,5,1639.33,locataire / gratuit,61,1953,36,moderate,little,free,business,3
+C00064,2017,2017-08-09,2021-08-09,2020-06-28,1,1,0,défaut,développement,445.419,0.913854,5,4018.2,propriétaire,25,14421,48,moderate,little,own,business,2
+C00065,2025,2025-10-03,2027-10-04,,0,0,0,en cours,hors-temps,575.745,0.103853,2,2793.48,propriétaire,26,3181,24,none,little,own,radio/TV,2
+C00066,2025,2025-01-21,2027-04-23,,0,0,0,en cours,hors-temps,568.677,0.128963,2,3017.71,propriétaire,48,5190,27,none,none,own,repairs,2
+C00067,2016,2016-03-27,2017-03-27,,0,0,0,échu,développement,596.375,0.0536514,1,0,propriétaire,29,2171,12,none,little,own,radio/TV,2
+C00068,2020,2020-08-30,2021-08-30,,0,0,0,échu,développement,557.881,0.177116,2,0,propriétaire,22,1007,12,moderate,rich,own,car,2
+C00069,2023,2023-11-29,2026-11-29,,1,0,0,en cours,hors-temps,579.015,0.0937706,2,552.486,locataire / gratuit,37,1819,36,none,little,free,education,2
+C00070,2020,2020-11-03,2023-11-04,,0,0,0,échu,développement,570.547,0.121857,2,0,propriétaire,25,2394,36,none,none,own,radio/TV,2
+C00071,2022,2022-09-30,2025-09-30,,0,0,0,échu,développement,533.774,0.3317,3,0,propriétaire,30,8133,36,none,little,own,car,2
+C00072,2021,2021-10-22,2022-05-23,,0,0,0,échu,test,615.769,0.0281338,1,0,locataire / gratuit,46,730,7,none,none,rent,radio/TV,1
+C00073,2024,2024-12-07,2025-08-08,,0,0,0,échu,hors-temps,534.516,0.326022,3,0,locataire / gratuit,51,1164,8,little,little,free,vacation/others,3
+C00074,2025,2025-02-17,2028-08-18,,0,0,0,en cours,hors-temps,485.785,0.723651,5,4477.7,propriétaire,41,5954,42,moderate,little,own,business,1
+C00075,2025,2025-10-14,2028-10-14,,1,0,0,en cours,hors-temps,530.891,0.354205,3,1836.28,propriétaire,40,1977,36,little,none,own,education,3
+C00076,2023,2023-02-23,2024-02-23,,0,0,0,échu,hors-temps,534.692,0.324683,3,0,locataire / gratuit,66,1526,12,little,little,free,car,3
+C00077,2018,2018-06-13,2021-12-12,2020-08-22,1,1,0,défaut,développement,473.481,0.800446,5,1480.83,propriétaire,34,3965,42,little,little,own,radio/TV,2
+C00078,2025,2025-08-29,2026-07-30,,0,0,0,en cours,hors-temps,525.846,0.395143,4,3004.17,propriétaire,51,4771,11,moderate,little,own,radio/TV,2
+C00079,2016,2016-05-05,2020-11-04,,0,0,0,échu,développement,545.734,0.246937,3,0,propriétaire,39,9436,54,none,none,own,car,1
+C00080,2020,2020-04-14,2022-10-14,,0,0,0,échu,test,493.488,0.667229,5,0,propriétaire,22,3832,30,moderate,little,own,furniture/equipment,2
+C00081,2019,2019-03-27,2021-03-27,2020-08-28,1,1,0,défaut,test,594.359,0.057311,1,1712.88,propriétaire,44,5943,24,none,none,own,radio/TV,2
+C00082,2023,2023-12-06,2025-03-07,,0,0,0,échu,hors-temps,596.76,0.0529788,1,0,propriétaire,47,1213,15,none,quite rich,own,radio/TV,2
+C00083,2021,2021-01-11,2022-07-13,,0,0,0,échu,développement,572.302,0.115497,2,0,locataire / gratuit,24,1568,18,none,moderate,rent,business,1
+C00084,2017,2017-07-28,2019-07-29,,0,0,0,échu,développement,515.839,0.48028,4,0,propriétaire,58,1755,24,little,little,own,vacation/others,1
+C00085,2016,2016-02-13,2016-12-13,,0,0,0,échu,développement,534.692,0.324683,3,0,propriétaire,52,2315,10,little,little,own,radio/TV,1
+C00086,2022,2022-07-25,2023-07-25,,0,0,0,échu,test,596.199,0.053962,1,0,propriétaire,29,1412,12,none,little,own,business,3
+C00087,2021,2021-09-27,2023-03-29,,0,0,0,échu,test,526.383,0.3907,4,0,propriétaire,27,1295,18,moderate,little,own,furniture/equipment,2
+C00088,2022,2022-10-05,2025-10-05,2023-12-12,1,1,0,défaut,développement,475.029,0.791735,5,7628.61,locataire / gratuit,47,12612,36,moderate,moderate,free,education,2
+C00089,2022,2022-03-12,2023-09-11,,0,0,0,échu,développement,517.556,0.465446,4,0,propriétaire,30,2249,18,little,moderate,own,car,3
+C00090,2025,2025-11-19,2026-11-19,,1,0,0,en cours,hors-temps,531.511,0.349309,3,980.602,propriétaire,28,1108,12,little,little,own,repairs,2
+C00091,2025,2025-05-01,2026-05-01,,0,0,0,en cours,hors-temps,599.204,0.0488854,1,205.188,propriétaire,56,618,12,none,little,own,radio/TV,2
+C00092,2018,2018-06-18,2019-06-18,,0,0,0,échu,développement,534.516,0.326022,3,0,propriétaire,54,1409,12,little,little,own,car,2
+C00093,2025,2025-11-28,2026-11-28,,1,0,0,en cours,hors-temps,608.48,0.0359289,1,724.998,propriétaire,33,797,12,none,none,own,radio/TV,1
+C00094,2024,2024-07-24,2026-07-25,,0,0,0,en cours,hors-temps,541.837,0.272903,3,1017.73,locataire / gratuit,20,3617,24,rich,none,rent,furniture/equipment,2
+C00095,2023,2023-11-05,2024-11-04,,0,0,0,échu,hors-temps,570.829,0.120814,2,0,propriétaire,54,1318,12,moderate,rich,own,car,2
+C00096,2023,2023-01-29,2027-07-31,,1,0,0,en cours,hors-temps,458.367,0.871344,5,5594.76,locataire / gratuit,58,15945,54,moderate,little,rent,business,2
+C00097,2022,2022-11-04,2023-11-04,,0,0,0,échu,test,615.945,0.0279675,1,0,propriétaire,61,2012,12,none,none,own,education,2
+C00098,2025,2025-12-04,2027-06-05,,0,0,0,en cours,hors-temps,517.467,0.466215,4,2492.8,propriétaire,34,2622,18,moderate,moderate,own,business,2
+C00099,2019,2019-02-20,2022-02-20,,0,0,0,échu,développement,520.298,0.441899,4,0,propriétaire,36,2337,36,moderate,little,own,radio/TV,2
+C00100,2022,2022-11-23,2024-07-24,,0,0,0,échu,développement,520.309,0.441802,4,0,locataire / gratuit,36,7057,20,moderate,none,rent,car,3
+C00101,2024,2024-07-21,2026-07-22,,0,0,0,en cours,hors-temps,589.404,0.0673273,1,407.305,locataire / gratuit,41,1469,24,none,moderate,rent,car,1
+C00102,2018,2018-01-20,2021-01-20,,0,0,0,échu,test,495.265,0.653422,5,0,locataire / gratuit,24,2323,36,moderate,little,rent,radio/TV,2
+C00103,2023,2023-09-23,2024-03-24,,0,0,0,échu,hors-temps,586.257,0.0745076,1,0,propriétaire,24,932,6,none,little,own,radio/TV,2
+C00104,2021,2021-05-09,2022-02-07,,0,0,0,échu,développement,533.374,0.334778,3,0,locataire / gratuit,35,1919,9,moderate,little,rent,furniture/equipment,2
+C00105,2024,2024-03-27,2025-03-27,,0,0,0,échu,hors-temps,612.94,0.0309425,1,0,locataire / gratuit,26,2445,12,none,none,rent,car,2
+C00106,2017,2017-11-22,2019-11-23,2019-06-05,1,1,0,défaut,développement,503.744,0.584249,5,2787.1,propriétaire,39,11938,24,moderate,little,own,vacation/others,3
+C00107,2022,2022-04-15,2023-10-15,2023-01-18,1,1,1,défaut,développement,585.55,0.076215,2,3181.38,propriétaire,39,6458,18,none,little,own,car,3
+C00108,2024,2024-08-02,2025-08-02,,0,0,0,échu,hors-temps,518.557,0.456827,4,0,propriétaire,32,6078,12,moderate,little,own,car,2
+C00109,2023,2023-04-22,2025-04-22,,0,0,0,échu,hors-temps,499.247,0.621539,5,0,propriétaire,30,7721,24,little,none,own,furniture/equipment,2
+C00110,2020,2020-04-26,2021-06-26,,0,0,0,échu,test,530.753,0.355299,3,0,propriétaire,35,1410,14,moderate,quite rich,own,business,2
+C00111,2023,2023-07-23,2024-01-22,,0,0,0,échu,hors-temps,530.166,0.359979,3,0,propriétaire,31,1449,6,moderate,moderate,own,business,2
+C00112,2020,2020-05-08,2021-08-08,,0,0,0,échu,test,534.627,0.325176,3,0,locataire / gratuit,23,392,15,rich,little,rent,education,2
+C00113,2023,2023-07-07,2025-01-05,,0,0,0,échu,hors-temps,511.742,0.515759,4,0,locataire / gratuit,28,6260,18,moderate,little,rent,car,1
+C00114,2017,2017-08-31,2020-08-31,2020-07-29,1,1,0,défaut,développement,523.831,0.411946,4,235.398,propriétaire,25,7855,36,none,little,own,car,2
+C00115,2019,2019-07-10,2020-07-09,,0,0,0,échu,développement,536.057,0.314399,3,0,propriétaire,35,1680,12,little,quite rich,own,radio/TV,2
+C00116,2016,2016-09-08,2020-09-08,,0,0,0,échu,développement,562.023,0.157155,2,0,propriétaire,47,3578,48,none,none,own,radio/TV,2
+C00117,2017,2017-10-26,2021-04-26,2018-12-09,1,1,0,défaut,développement,465.955,0.838878,5,4878.96,propriétaire,30,7174,42,little,none,own,radio/TV,3
+C00118,2022,2022-02-23,2022-12-24,,0,0,0,échu,test,548.252,0.231072,3,0,locataire / gratuit,27,2132,10,little,none,rent,furniture/equipment,2
+C00119,2019,2019-02-12,2021-11-13,2021-08-20,1,1,0,défaut,développement,483.13,0.74167,5,360.202,propriétaire,23,4281,33,little,quite rich,own,furniture/equipment,2
+C00120,2022,2022-06-13,2023-06-13,,0,0,0,échu,test,561.402,0.160025,2,0,propriétaire,36,2366,12,moderate,quite rich,own,car,3
+C00121,2023,2023-09-17,2025-06-17,2024-07-14,1,1,1,défaut,hors-temps,502.891,0.591414,5,970.951,propriétaire,25,1835,21,little,little,own,radio/TV,2
+C00122,2025,2025-11-01,2027-11-02,,0,0,0,en cours,hors-temps,590.836,0.0642769,1,3550.33,locataire / gratuit,41,3868,24,none,little,rent,car,3
+C00123,2020,2020-06-13,2021-06-13,,0,0,0,échu,développement,586.433,0.074088,1,0,locataire / gratuit,24,1768,12,none,little,rent,furniture/equipment,1
+C00124,2020,2020-10-31,2021-08-31,,0,0,0,échu,développement,558.673,0.17315,2,0,locataire / gratuit,63,781,10,rich,little,free,car,2
+C00125,2020,2020-03-09,2021-09-08,2021-08-22,1,1,0,défaut,développement,543.124,0.264139,3,59.4139,locataire / gratuit,27,1924,18,moderate,none,rent,furniture/equipment,2
+C00126,2017,2017-09-13,2018-09-13,,0,0,0,échu,test,531.687,0.347923,3,0,propriétaire,30,2121,12,little,little,own,car,2
+C00127,2023,2023-09-06,2024-09-05,,0,0,0,échu,hors-temps,546.601,0.24139,3,0,propriétaire,40,701,12,little,little,own,radio/TV,1
+C00128,2024,2024-10-22,2025-10-22,2025-06-24,1,1,1,défaut,hors-temps,537.482,0.303852,3,210.411,propriétaire,30,639,12,moderate,little,own,repairs,2
+C00129,2021,2021-01-03,2022-01-03,,0,0,0,échu,développement,533.374,0.334778,3,0,propriétaire,34,1860,12,moderate,little,own,car,3
+C00130,2022,2022-09-08,2023-09-08,2023-08-20,1,1,1,défaut,test,529.91,0.362019,3,184.682,propriétaire,29,3499,12,little,little,own,car,2
+C00131,2025,2025-07-13,2029-07-13,,0,0,0,en cours,hors-temps,461.984,0.856625,5,7493.74,propriétaire,24,8487,48,moderate,none,own,car,2
+C00132,2023,2023-11-02,2026-11-02,2024-10-08,1,1,1,défaut,hors-temps,484.419,0.733022,5,4743.93,propriétaire,29,6887,36,little,little,own,education,2
+C00133,2024,2024-10-31,2026-01-31,,0,0,0,en cours,hors-temps,583.5,0.081369,2,181.482,propriétaire,27,2708,15,none,little,own,furniture/equipment,1
+C00134,2025,2025-05-10,2026-11-09,,0,0,0,en cours,hors-temps,588.282,0.0698101,1,1133.07,locataire / gratuit,47,1984,18,none,little,free,furniture/equipment,2
+C00135,2019,2019-07-25,2024-07-24,,0,0,0,échu,développement,501.104,0.606289,5,0,propriétaire,21,10144,60,none,moderate,own,radio/TV,2
+C00136,2023,2023-01-26,2024-01-26,,0,0,0,échu,hors-temps,627.854,0.0186865,1,0,propriétaire,38,1240,12,none,none,own,radio/TV,2
+C00137,2023,2023-02-08,2025-05-10,,0,0,0,échu,hors-temps,564.116,0.147786,2,0,propriétaire,27,8613,27,none,rich,own,car,2
+C00138,2024,2024-02-04,2025-02-03,2024-09-26,1,1,1,défaut,hors-temps,549.141,0.22564,2,273.2,propriétaire,66,766,12,moderate,quite rich,own,radio/TV,1
+C00139,2020,2020-08-20,2021-11-20,,0,0,0,échu,test,537.064,0.306926,3,0,propriétaire,35,2728,15,moderate,none,own,radio/TV,2
+C00140,2023,2023-08-05,2024-08-04,,0,0,0,échu,hors-temps,570.935,0.120426,2,0,locataire / gratuit,44,1881,12,rich,little,rent,radio/TV,1
+C00141,2022,2022-12-02,2023-06-03,,0,0,0,échu,développement,586.01,0.0750993,2,0,propriétaire,27,709,6,rich,rich,own,car,0
+C00142,2021,2021-01-05,2024-01-06,,0,0,0,échu,développement,490.39,0.69063,5,0,propriétaire,30,4795,36,moderate,little,own,radio/TV,3
+C00143,2017,2017-11-03,2020-02-03,,0,0,0,échu,test,497.46,0.636,5,0,propriétaire,27,3416,27,little,little,own,radio/TV,3
+C00144,2020,2020-11-02,2022-05-04,2021-02-25,1,1,1,défaut,développement,510.646,0.52524,4,1945.26,propriétaire,22,2462,18,little,little,own,furniture/equipment,2
+C00145,2025,2025-02-26,2026-11-27,,0,0,0,en cours,hors-temps,567.579,0.133298,2,1185.59,propriétaire,23,2288,21,none,little,own,furniture/equipment,2
+C00146,2019,2019-03-11,2023-03-11,,0,0,0,échu,test,480.704,0.757454,5,0,propriétaire,30,3566,48,moderate,moderate,own,business,2
+C00147,2017,2017-10-27,2018-04-28,,0,0,0,échu,développement,546.601,0.24139,3,0,propriétaire,39,860,6,little,little,own,car,2
+C00148,2020,2020-10-25,2021-10-25,,0,0,0,échu,développement,596.172,0.0540101,1,0,propriétaire,51,682,12,none,moderate,own,car,2
+C00149,2017,2017-10-27,2020-10-27,,0,0,0,échu,développement,484.419,0.733022,5,0,propriétaire,28,5371,36,little,little,own,furniture/equipment,2
+C00150,2019,2019-05-10,2020-11-08,,0,0,0,échu,développement,618.624,0.0255515,1,0,propriétaire,46,1582,18,none,rich,own,radio/TV,2
+C00151,2025,2025-10-22,2026-04-23,,0,0,0,en cours,hors-temps,608.257,0.0361972,1,830.122,locataire / gratuit,42,1346,6,none,moderate,free,radio/TV,2
+C00152,2020,2020-02-08,2020-12-08,,0,0,0,échu,test,611.466,0.0325118,1,0,propriétaire,38,1924,10,none,little,own,radio/TV,2
+C00153,2022,2022-12-31,2025-12-31,,0,0,0,échu,test,498.634,0.626529,5,0,propriétaire,24,5848,36,rich,little,own,radio/TV,2
+C00154,2019,2019-05-15,2021-05-15,,0,0,0,échu,développement,518.996,0.453056,4,0,locataire / gratuit,29,7758,24,moderate,rich,rent,car,2
+C00155,2023,2023-03-04,2025-03-04,,0,0,0,échu,hors-temps,516.045,0.478494,4,0,locataire / gratuit,36,6967,24,moderate,moderate,rent,business,3
+C00156,2017,2017-01-04,2018-01-04,2017-06-25,1,1,1,défaut,développement,521.568,0.431067,4,678.343,locataire / gratuit,20,1282,12,little,little,rent,furniture/equipment,2
+C00157,2024,2024-09-30,2025-07-01,,0,0,0,échu,hors-temps,531.484,0.349523,3,0,propriétaire,48,1288,9,little,moderate,own,repairs,2
+C00158,2021,2021-03-15,2022-03-15,,0,0,0,échu,développement,546.601,0.24139,3,0,propriétaire,45,339,12,little,little,own,education,1
+C00159,2018,2018-01-03,2020-01-04,,0,0,0,échu,développement,529.086,0.368643,3,0,propriétaire,38,3512,24,moderate,moderate,own,car,2
+C00160,2024,2024-02-23,2024-08-24,,0,0,0,échu,hors-temps,608.656,0.0357181,1,0,propriétaire,34,1898,6,none,none,own,radio/TV,1
+C00161,2022,2022-06-09,2024-06-09,,0,0,0,échu,développement,587.803,0.0708948,1,0,propriétaire,36,2872,24,none,moderate,own,radio/TV,2
+C00162,2021,2021-12-23,2023-06-24,,0,0,0,échu,développement,585.1,0.0773182,2,0,propriétaire,30,1055,18,none,little,own,car,2
+C00163,2019,2019-08-03,2020-11-02,,0,0,0,échu,développement,608.845,0.0354933,1,0,propriétaire,36,1262,15,none,quite rich,own,domestic appliances,2
+C00164,2024,2024-06-07,2025-04-07,,0,0,0,échu,hors-temps,510.513,0.526392,4,0,locataire / gratuit,70,7308,10,moderate,little,free,car,3
+C00165,2020,2020-07-17,2023-07-18,,0,0,0,échu,test,587.493,0.071607,1,0,propriétaire,36,909,36,none,quite rich,own,car,2
+C00166,2016,2016-07-19,2017-01-18,,0,0,0,échu,développement,598.969,0.0492664,1,0,propriétaire,32,2978,6,none,quite rich,own,furniture/equipment,2
+C00167,2025,2025-03-02,2026-09-01,,1,0,0,en cours,hors-temps,516.128,0.477774,4,503.492,propriétaire,33,1131,18,little,little,own,furniture/equipment,2
+C00168,2016,2016-01-21,2016-12-21,,0,0,0,échu,développement,558.057,0.176229,2,0,propriétaire,20,1577,11,moderate,rich,own,furniture/equipment,2
+C00169,2017,2017-02-27,2019-02-28,,0,0,0,échu,développement,565.803,0.140572,2,0,locataire / gratuit,25,3972,24,none,little,rent,furniture/equipment,2
+C00170,2021,2021-01-22,2023-01-23,2022-01-22,1,1,1,défaut,développement,514.52,0.491691,4,968.242,propriétaire,31,1935,24,moderate,little,own,business,2
+C00171,2018,2018-09-24,2019-12-25,2018-12-28,1,1,1,défaut,développement,516.128,0.477774,4,752.343,locataire / gratuit,33,950,15,little,little,rent,car,2
+C00172,2020,2020-08-07,2021-08-07,,0,0,0,échu,développement,596.199,0.053962,1,0,propriétaire,26,763,12,none,little,own,furniture/equipment,2
+C00173,2022,2022-09-27,2024-09-27,2024-06-24,1,1,0,défaut,test,514.52,0.491691,4,267.154,propriétaire,34,2064,24,moderate,little,own,furniture/equipment,3
+C00174,2025,2025-05-04,2026-01-03,,0,0,0,en cours,hors-temps,533.198,0.336138,3,14.6324,propriétaire,33,1414,8,moderate,little,own,radio/TV,2
+C00175,2025,2025-07-05,2027-04-05,,1,0,0,en cours,hors-temps,511.057,0.521687,4,2458.01,propriétaire,26,3414,21,little,little,own,education,2
+C00176,2017,2017-04-19,2019-10-19,2018-06-11,1,1,0,défaut,développement,553.344,0.20121,2,4058.88,propriétaire,53,7485,30,none,none,own,car,3
+C00177,2024,2024-08-15,2025-08-15,,0,0,0,échu,hors-temps,545.001,0.251692,3,0,propriétaire,42,2577,12,little,little,own,furniture/equipment,2
+C00178,2018,2018-03-01,2018-08-31,,0,0,0,échu,développement,543.17,0.26383,3,0,propriétaire,52,338,6,little,quite rich,own,radio/TV,2
+C00179,2024,2024-01-25,2025-01-24,,0,0,0,échu,hors-temps,592.091,0.0617087,1,0,locataire / gratuit,31,1963,12,none,little,rent,radio/TV,3
+C00180,2020,2020-10-03,2022-07-04,,0,0,0,échu,développement,515.663,0.481804,4,0,propriétaire,65,571,21,little,little,own,car,2
+C00181,2023,2023-03-18,2026-03-18,2025-09-11,1,1,0,défaut,hors-temps,533.774,0.3317,3,1640.75,propriétaire,28,9572,36,none,little,own,business,2
+C00182,2023,2023-12-10,2026-12-10,2025-05-23,1,1,0,défaut,hors-temps,490.39,0.69063,5,2300.35,propriétaire,30,4455,36,moderate,little,own,business,3
+C00183,2024,2024-04-13,2026-01-12,2025-12-23,1,1,0,défaut,hors-temps,544.489,0.255051,3,52.1483,propriétaire,40,1647,21,little,none,own,car,1
+C00184,2025,2025-05-15,2027-05-16,,0,0,0,en cours,hors-temps,609.092,0.0352011,1,2587.9,propriétaire,50,3777,24,none,rich,own,furniture/equipment,2
+C00185,2019,2019-10-08,2021-04-08,2020-04-25,1,1,1,défaut,développement,541.474,0.275405,3,561.325,propriétaire,36,884,18,moderate,little,own,car,2
+C00186,2023,2023-05-18,2024-08-17,,0,0,0,échu,hors-temps,580.817,0.0885971,2,0,propriétaire,31,1360,15,none,little,own,radio/TV,2
+C00187,2024,2024-03-15,2024-12-14,2024-11-09,1,1,1,défaut,hors-temps,525.846,0.395143,4,654.511,locataire / gratuit,74,5129,9,moderate,little,free,car,3
+C00188,2017,2017-04-17,2018-08-17,,0,0,0,échu,test,529.389,0.366206,3,0,locataire / gratuit,68,1175,16,moderate,little,free,car,0
+C00189,2023,2023-10-11,2024-10-10,2024-03-15,1,1,1,défaut,hors-temps,518.536,0.457005,4,386.155,propriétaire,20,674,12,little,moderate,own,radio/TV,2
+C00190,2020,2020-03-04,2021-09-03,,0,0,0,échu,développement,520.499,0.440178,4,0,propriétaire,33,3244,18,moderate,little,own,furniture/equipment,2
+C00191,2018,2018-06-17,2020-06-17,2019-04-17,1,1,1,défaut,test,596.051,0.0542242,1,2680.6,propriétaire,54,4591,24,none,rich,own,business,3
+C00192,2022,2022-04-25,2026-04-25,2024-01-27,1,1,0,défaut,développement,476.42,0.783679,5,2154.99,locataire / gratuit,34,3844,48,moderate,moderate,free,business,1
+C00193,2021,2021-05-26,2023-08-26,2022-01-10,1,1,1,défaut,développement,518.521,0.457132,4,2824.17,propriétaire,36,3915,27,moderate,little,own,business,2
+C00194,2022,2022-10-27,2023-04-28,,0,0,0,échu,développement,596.375,0.0536514,1,0,locataire / gratuit,29,2108,6,none,little,rent,radio/TV,2
+C00195,2023,2023-08-20,2027-05-21,,1,0,0,en cours,hors-temps,470.761,0.815077,5,1119.2,locataire / gratuit,21,3031,45,moderate,moderate,rent,radio/TV,2
+C00196,2022,2022-01-31,2022-11-01,2022-06-27,1,1,1,défaut,test,533.374,0.334778,3,695.601,propriétaire,34,1501,9,moderate,little,own,education,3
+C00197,2025,2025-09-12,2026-03-14,,0,0,0,en cours,hors-temps,596.199,0.053962,1,549.652,propriétaire,28,1382,6,none,little,own,radio/TV,2
+C00198,2018,2018-10-27,2019-10-27,2019-06-21,1,1,1,défaut,développement,534.45,0.326529,3,333.975,locataire / gratuit,27,951,12,moderate,moderate,rent,furniture/equipment,2
+C00199,2019,2019-08-26,2021-08-26,,0,0,0,échu,test,548.683,0.228425,3,0,locataire / gratuit,36,2760,24,moderate,none,free,car,2
+C00200,2020,2020-01-21,2021-07-22,2021-03-16,1,1,0,défaut,développement,526.832,0.387,4,1003.2,propriétaire,40,4297,18,moderate,little,own,furniture/equipment,3
+C00201,2024,2024-07-05,2025-04-05,,0,0,0,échu,hors-temps,607.858,0.0366827,1,0,propriétaire,52,936,9,none,quite rich,own,education,2
+C00202,2023,2023-07-16,2024-07-15,,0,0,0,échu,hors-temps,531.511,0.349309,3,0,propriétaire,27,1168,12,little,little,own,car,1
+C00203,2018,2018-01-11,2020-04-12,,0,0,0,échu,développement,549.107,0.225847,2,0,propriétaire,26,5117,27,none,little,own,business,2
+C00204,2024,2024-10-06,2025-10-06,2025-01-17,1,1,1,défaut,hors-temps,521.568,0.431067,4,647.658,locataire / gratuit,21,902,12,little,little,rent,education,2
+C00205,2024,2024-02-23,2025-02-22,,0,0,0,échu,hors-temps,611.29,0.0327043,1,0,propriétaire,38,1495,12,none,little,own,car,1
+C00206,2024,2024-05-03,2026-11-02,,0,0,0,en cours,hors-temps,484.176,0.734665,5,3561.94,locataire / gratuit,38,10623,30,little,little,free,car,3
+C00207,2017,2017-04-27,2018-04-27,,0,0,0,échu,développement,611.466,0.0325118,1,0,propriétaire,43,1935,12,none,little,own,furniture/equipment,2
+C00208,2019,2019-11-16,2020-11-15,,0,0,0,échu,développement,537.482,0.303852,3,0,propriétaire,26,1424,12,moderate,little,own,domestic appliances,2
+C00209,2025,2025-12-11,2027-12-12,,0,0,0,en cours,hors-temps,488.074,0.707515,5,6388.19,propriétaire,21,6568,24,little,little,own,business,1
+C00210,2025,2025-10-06,2026-10-06,,0,0,0,en cours,hors-temps,629.546,0.0176412,1,1080.33,propriétaire,55,1413,12,none,rich,own,car,2
+C00211,2018,2018-05-10,2019-02-08,,0,0,0,échu,test,606.88,0.0379003,1,0,propriétaire,33,3074,9,none,none,own,radio/TV,2
+C00212,2022,2022-08-23,2025-08-23,,0,0,0,échu,développement,593.803,0.0583614,1,0,propriétaire,45,3835,36,none,none,own,radio/TV,1
+C00213,2019,2019-08-26,2021-11-25,2020-12-13,1,1,0,défaut,développement,487.424,0.712151,5,2233.95,propriétaire,50,5293,27,little,little,own,business,2
+C00214,2021,2021-05-12,2023-11-11,2021-11-05,1,1,1,défaut,développement,526.399,0.390572,4,1538.18,propriétaire,66,1908,30,rich,little,own,business,3
+C00215,2016,2016-04-03,2019-04-04,,0,0,0,échu,développement,581.718,0.0861069,2,0,propriétaire,51,3342,36,none,none,own,radio/TV,2
+C00216,2019,2019-02-19,2019-08-21,,0,0,0,échu,développement,569.137,0.127182,2,0,propriétaire,39,932,6,moderate,none,own,education,1
+C00217,2019,2019-06-16,2020-12-15,,0,0,0,échu,test,514.528,0.491626,4,0,propriétaire,31,3104,18,little,little,own,business,2
+C00218,2025,2025-08-06,2028-08-06,,0,0,0,en cours,hors-temps,511.675,0.516342,4,3388.1,propriétaire,23,3913,36,rich,little,own,radio/TV,2
+C00219,2022,2022-09-21,2024-09-21,,0,0,0,échu,développement,501.115,0.606203,5,0,locataire / gratuit,24,3021,24,little,little,rent,furniture/equipment,1
+C00220,2018,2018-03-16,2019-01-14,,0,0,0,échu,développement,599.204,0.0488854,1,0,propriétaire,64,1364,10,none,little,own,car,2
+C00221,2021,2021-08-22,2022-08-22,,0,0,0,échu,développement,537.482,0.303852,3,0,propriétaire,26,625,12,moderate,little,own,radio/TV,1
+C00222,2021,2021-11-17,2022-11-17,,0,0,0,échu,test,538.133,0.299099,3,0,locataire / gratuit,23,1200,12,little,none,rent,education,2
+C00223,2023,2023-10-09,2024-10-08,,0,0,0,échu,hors-temps,596.199,0.053962,1,0,propriétaire,30,707,12,none,little,own,radio/TV,2
+C00224,2022,2022-11-17,2024-11-17,,0,0,0,échu,développement,588.026,0.070388,1,0,propriétaire,32,2978,24,none,none,own,business,2
+C00225,2021,2021-10-18,2023-01-18,,0,0,0,échu,test,570.459,0.122182,2,0,propriétaire,30,4657,15,none,little,own,car,2
+C00226,2020,2020-06-29,2023-06-30,,0,0,0,échu,développement,562.148,0.156582,2,0,propriétaire,27,2613,36,none,little,own,repairs,2
+C00227,2022,2022-12-29,2026-12-29,2025-02-20,1,1,0,défaut,développement,485.703,0.724218,5,5079.6,propriétaire,27,10961,48,moderate,rich,own,radio/TV,2
+C00228,2025,2025-09-09,2026-09-09,2025-12-21,1,1,1,défaut,hors-temps,504.541,0.577522,5,5647.26,locataire / gratuit,53,7865,12,little,little,free,furniture/equipment,3
+C00229,2022,2022-06-18,2023-03-19,2022-11-27,1,1,1,défaut,test,586.257,0.0745076,1,604.018,propriétaire,22,1478,9,none,little,own,radio/TV,2
+C00230,2025,2025-09-23,2027-09-24,,0,0,0,en cours,hors-temps,501.115,0.606203,5,2722.27,locataire / gratuit,22,3149,24,little,little,free,furniture/equipment,2
+C00231,2016,2016-12-09,2019-12-10,2017-07-22,1,1,1,défaut,test,508.576,0.543087,5,3345.59,propriétaire,26,4210,36,rich,little,own,radio/TV,2
+C00232,2018,2018-05-06,2019-02-04,,0,0,0,échu,développement,606.258,0.0386938,1,0,locataire / gratuit,51,2507,9,none,quite rich,free,car,1
+C00233,2025,2025-01-05,2026-01-05,,0,0,0,en cours,hors-temps,589.059,0.0680814,1,30.9474,propriétaire,35,2141,12,none,moderate,own,radio/TV,2
+C00234,2022,2022-02-26,2023-08-28,,0,0,0,échu,développement,516.441,0.475072,4,0,propriétaire,25,866,18,moderate,little,own,radio/TV,1
+C00235,2021,2021-09-24,2022-01-24,,0,0,0,échu,développement,611.466,0.0325118,1,0,propriétaire,42,1544,4,none,little,own,radio/TV,1
+C00236,2020,2020-06-05,2022-06-06,2021-10-20,1,1,0,défaut,développement,512.833,0.506308,4,570.336,propriétaire,30,1823,24,little,little,own,radio/TV,3
+C00237,2019,2019-01-12,2019-07-14,2019-05-20,1,1,1,défaut,développement,514.13,0.495077,4,4354.39,propriétaire,23,14555,6,moderate,none,own,car,0
+C00238,2023,2023-07-03,2025-04-02,2024-05-24,1,1,1,défaut,hors-temps,517.001,0.470235,4,1355.88,locataire / gratuit,61,2767,21,moderate,moderate,rent,business,1
+C00239,2020,2020-11-26,2021-11-26,,0,0,0,échu,test,591.915,0.062063,1,0,propriétaire,35,1291,12,none,little,own,radio/TV,2
+C00240,2021,2021-09-11,2024-03-12,,0,0,0,échu,développement,512.55,0.508761,4,0,propriétaire,39,2522,30,little,little,own,radio/TV,2
+C00241,2024,2024-12-08,2026-12-09,,1,0,0,en cours,hors-temps,529.222,0.367547,3,429.044,propriétaire,29,915,24,little,none,own,car,2
+C00242,2025,2025-09-07,2026-03-09,,0,0,0,en cours,hors-temps,599.38,0.0486025,1,590.702,propriétaire,51,1595,6,none,little,own,radio/TV,2
+C00243,2025,2025-01-24,2029-01-24,,1,0,0,en cours,hors-temps,454.781,0.884644,5,3530.27,locataire / gratuit,24,4605,48,little,little,free,car,2
+C00244,2021,2021-01-21,2022-01-21,,0,0,0,échu,test,596.199,0.053962,1,0,propriétaire,27,1185,12,none,little,own,business,2
+C00245,2018,2018-10-17,2019-10-17,,0,0,0,échu,test,598.969,0.0492664,1,0,propriétaire,35,3447,12,none,quite rich,own,education,1
+C00246,2016,2016-12-02,2018-12-03,,0,0,0,échu,test,567.403,0.134004,2,0,propriétaire,25,1258,24,none,little,own,business,2
+C00247,2021,2021-07-15,2022-07-15,,0,0,0,échu,développement,599.204,0.0488854,1,0,propriétaire,52,717,12,none,little,own,radio/TV,2
+C00248,2017,2017-03-16,2017-09-15,,0,0,0,échu,développement,588.883,0.0684696,1,0,locataire / gratuit,35,1204,6,none,moderate,rent,car,2
+C00249,2017,2017-11-05,2019-11-06,,0,0,0,échu,développement,536.991,0.307465,3,0,propriétaire,26,1925,24,rich,little,own,furniture/equipment,2
+C00250,2019,2019-03-27,2020-09-25,2019-07-25,1,1,1,défaut,test,575.158,0.105762,2,338.169,locataire / gratuit,22,433,18,none,little,rent,radio/TV,2
+C00251,2025,2025-10-14,2026-04-15,,0,0,0,en cours,hors-temps,576.943,0.100053,2,381.572,propriétaire,39,666,6,little,rich,own,car,1
+C00252,2018,2018-02-02,2019-02-02,,0,0,0,échu,développement,558.849,0.172278,2,0,propriétaire,46,2251,12,rich,little,own,furniture/equipment,1
+C00253,2017,2017-06-11,2019-12-11,2018-08-13,1,1,0,défaut,développement,495.265,0.653422,5,1142.33,propriétaire,24,2150,30,moderate,little,own,car,2
+C00254,2025,2025-07-01,2027-07-02,,0,0,0,en cours,hors-temps,555.388,0.190064,2,3111.2,propriétaire,35,4151,24,none,moderate,own,furniture/equipment,2
+C00255,2023,2023-07-27,2024-04-26,,0,0,0,échu,hors-temps,544.28,0.256425,3,0,propriétaire,24,2030,9,moderate,none,own,furniture/equipment,2
+C00256,2024,2024-12-03,2029-12-03,,0,0,0,en cours,hors-temps,471.926,0.808913,5,5821.81,propriétaire,27,7418,60,moderate,none,own,radio/TV,1
+C00257,2020,2020-08-17,2022-08-18,,0,0,0,échu,développement,571.461,0.118506,2,0,propriétaire,35,2684,24,none,little,own,radio/TV,1
+C00258,2025,2025-08-30,2026-08-30,,1,0,0,en cours,hors-temps,531.687,0.347923,3,1425.37,locataire / gratuit,29,2149,12,little,little,free,radio/TV,2
+C00259,2025,2025-10-29,2027-01-29,,0,0,0,en cours,hors-temps,570.525,0.121936,2,3286.03,propriétaire,23,3812,15,none,moderate,own,car,2
+C00260,2022,2022-06-29,2023-05-30,,0,0,0,échu,développement,596.172,0.0540101,1,0,propriétaire,57,1154,11,none,moderate,own,radio/TV,1
+C00261,2025,2025-09-20,2026-09-20,,0,0,0,en cours,hors-temps,531.687,0.347923,3,1194.3,propriétaire,27,1657,12,little,little,own,furniture/equipment,2
+C00262,2022,2022-11-10,2024-11-10,,0,0,0,échu,développement,515.839,0.48028,4,0,propriétaire,55,1603,24,little,little,own,radio/TV,2
+C00263,2021,2021-01-09,2022-07-11,,0,0,0,échu,test,520.861,0.437086,4,0,locataire / gratuit,36,5302,18,little,little,free,car,3
+C00264,2024,2024-12-12,2025-12-12,,0,0,0,échu,hors-temps,597.604,0.0515297,1,0,locataire / gratuit,57,2748,12,none,little,free,education,1
+C00265,2023,2023-11-12,2024-09-11,,0,0,0,échu,hors-temps,591.915,0.062063,1,0,propriétaire,32,1231,10,none,little,own,car,1
+C00266,2018,2018-07-24,2019-10-24,2019-08-16,1,1,0,défaut,développement,541.474,0.275405,3,120.493,propriétaire,37,802,15,moderate,little,own,radio/TV,2
+C00267,2022,2022-08-23,2025-08-23,,0,0,0,échu,test,580.762,0.0887494,2,0,propriétaire,36,6304,36,none,none,own,business,2
+C00268,2016,2016-10-16,2018-10-17,,0,0,0,échu,test,592.612,0.0606719,1,0,propriétaire,38,1533,24,none,little,own,radio/TV,2
+C00269,2025,2025-08-14,2026-10-14,,1,0,0,en cours,hors-temps,505.528,0.569157,5,6049.66,propriétaire,45,8978,14,little,little,own,car,3
+C00270,2022,2022-12-25,2024-12-25,,0,0,0,échu,développement,583.968,0.0801655,2,0,propriétaire,25,999,24,none,none,own,radio/TV,2
+C00271,2016,2016-08-25,2018-02-24,,0,0,0,échu,test,595.781,0.0547065,1,0,propriétaire,32,2662,18,none,none,own,car,2
+C00272,2025,2025-01-11,2026-01-11,,0,0,0,en cours,hors-temps,619.943,0.0244369,1,43.2943,locataire / gratuit,37,1402,12,none,quite rich,rent,furniture/equipment,2
+C00273,2025,2025-04-15,2029-04-15,,0,0,0,en cours,hors-temps,487.017,0.715035,5,10003.6,locataire / gratuit,36,12169,48,moderate,none,free,car,3
+C00274,2024,2024-08-01,2028-08-01,2025-05-05,1,1,1,défaut,hors-temps,483.736,0.737628,5,2479.88,propriétaire,28,3060,48,moderate,little,own,radio/TV,2
+C00275,2021,2021-08-21,2024-02-20,2023-03-06,1,1,0,défaut,développement,464.802,0.844209,5,4614.21,propriétaire,34,11998,30,little,little,own,repairs,1
+C00276,2022,2022-09-09,2023-06-10,,0,0,0,échu,développement,590.315,0.0653711,1,0,propriétaire,32,2697,9,none,little,own,radio/TV,2
+C00277,2016,2016-09-25,2018-03-27,,0,0,0,échu,développement,585.277,0.0768841,2,0,propriétaire,26,2404,18,none,little,own,radio/TV,2
+C00278,2017,2017-07-18,2018-07-18,,0,0,0,échu,développement,551.081,0.214111,2,0,propriétaire,49,1262,12,little,none,own,furniture/equipment,1
+C00279,2020,2020-02-07,2020-08-08,2020-07-04,1,1,1,défaut,test,577.274,0.0990251,2,874.535,propriétaire,32,4611,6,none,little,own,furniture/equipment,2
+C00280,2021,2021-04-21,2023-04-22,,0,0,0,échu,développement,574.489,0.107975,2,0,locataire / gratuit,29,1901,24,none,moderate,rent,radio/TV,3
+C00281,2024,2024-07-18,2025-10-18,,0,0,0,échu,hors-temps,603.9,0.0418513,1,0,locataire / gratuit,23,3368,15,none,rich,rent,car,2
+C00282,2018,2018-04-08,2019-04-08,,0,0,0,échu,test,599.38,0.0486025,1,0,propriétaire,50,1574,12,none,little,own,furniture/equipment,2
+C00283,2017,2017-06-24,2018-12-24,,0,0,0,échu,développement,564.14,0.147681,2,0,propriétaire,49,1445,18,rich,none,own,radio/TV,1
+C00284,2023,2023-11-20,2025-02-19,,0,0,0,échu,hors-temps,604.847,0.0405548,1,0,propriétaire,63,1520,15,none,none,own,furniture/equipment,2
+C00285,2025,2025-04-07,2027-04-08,,0,0,0,en cours,hors-temps,529.086,0.368643,3,2455.39,propriétaire,37,3878,24,moderate,moderate,own,car,2
+C00286,2025,2025-11-18,2029-10-19,,0,0,0,en cours,hors-temps,445.107,0.914703,5,10399.7,propriétaire,35,10722,47,little,little,own,car,1
+C00287,2024,2024-12-22,2028-12-22,,0,0,0,en cours,hors-temps,464.724,0.844563,5,3562.43,propriétaire,26,4788,48,little,little,own,car,2
+C00288,2025,2025-02-20,2029-02-20,,0,0,0,en cours,hors-temps,448.045,0.906414,5,5952.6,locataire / gratuit,31,7582,48,moderate,moderate,free,vacation/others,3
+C00289,2022,2022-11-28,2023-11-28,,0,0,0,échu,développement,540.487,0.282281,3,0,propriétaire,49,1092,12,moderate,little,own,radio/TV,2
+C00290,2024,2024-09-28,2026-09-29,2025-05-22,1,1,1,défaut,hors-temps,515.663,0.481804,4,693.207,propriétaire,48,1024,24,little,little,own,radio/TV,2
+C00291,2021,2021-05-23,2022-05-23,,0,0,0,échu,développement,596.199,0.053962,1,0,propriétaire,26,1076,12,none,little,own,business,2
+C00292,2020,2020-09-12,2023-09-13,2022-02-04,1,1,0,défaut,développement,475.057,0.79158,5,5024.2,locataire / gratuit,28,9398,36,moderate,little,rent,car,3
+C00293,2025,2025-02-13,2027-02-14,,0,0,0,en cours,hors-temps,513.106,0.503942,4,3598.56,locataire / gratuit,44,6419,24,little,little,free,car,3
+C00294,2021,2021-06-18,2024-12-17,,0,0,0,échu,test,491.886,0.679439,5,0,locataire / gratuit,56,4796,42,rich,little,free,car,2
+C00295,2024,2024-05-15,2028-05-15,,0,0,0,en cours,hors-temps,533.649,0.332661,3,4522.3,propriétaire,46,7629,48,none,none,own,business,3
+C00296,2022,2022-05-26,2026-05-26,2025-08-03,1,1,0,défaut,développement,455.362,0.882576,5,2018.56,propriétaire,26,9960,48,moderate,little,own,furniture/equipment,2
+C00297,2017,2017-10-26,2018-10-26,,0,0,0,échu,développement,588.18,0.0700394,1,0,locataire / gratuit,20,4675,12,none,none,rent,car,2
+C00298,2017,2017-04-29,2018-02-27,,0,0,0,échu,développement,627.854,0.0186865,1,0,propriétaire,45,1287,10,none,none,own,car,1
+C00299,2022,2022-07-31,2024-01-30,,0,0,0,échu,développement,598.591,0.0498839,1,0,propriétaire,43,2515,18,none,little,own,furniture/equipment,2
+C00300,2023,2023-09-19,2025-06-19,,0,0,0,échu,hors-temps,543.086,0.264397,3,0,propriétaire,32,2745,21,moderate,rich,own,furniture/equipment,2
+C00301,2024,2024-10-15,2025-04-16,,0,0,0,échu,hors-temps,599.204,0.0488854,1,0,propriétaire,54,672,6,none,little,own,car,0
+C00302,2020,2020-06-14,2023-06-15,2021-02-05,1,1,1,défaut,développement,518.521,0.457132,4,2984.77,propriétaire,42,3804,36,moderate,little,own,radio/TV,2
+C00303,2016,2016-10-12,2018-10-13,2018-10-02,1,1,0,défaut,développement,568.47,0.129771,2,19.4271,propriétaire,37,1344,24,rich,none,own,car,1
+C00304,2022,2022-09-05,2023-07-06,,0,0,0,échu,développement,534.516,0.326022,3,0,propriétaire,49,1038,10,little,little,own,car,2
+C00305,2018,2018-03-06,2022-03-06,2019-10-29,1,1,0,défaut,développement,537.823,0.301356,3,5954.55,locataire / gratuit,44,10127,48,none,quite rich,free,car,2
+C00306,2020,2020-09-12,2021-03-14,,0,0,0,échu,test,622.433,0.0224622,1,0,propriétaire,33,1543,6,none,rich,own,furniture/equipment,2
+C00307,2022,2022-05-13,2024-11-11,,0,0,0,échu,développement,555.729,0.188249,2,0,locataire / gratuit,24,4811,30,none,none,rent,car,1
+C00308,2021,2021-12-25,2022-12-25,2022-08-11,1,1,1,défaut,développement,524.195,0.4089,4,271.232,propriétaire,33,727,12,little,moderate,own,radio/TV,1
+C00309,2021,2021-10-22,2022-06-23,2022-03-03,1,1,1,défaut,développement,527.539,0.381204,4,566.484,propriétaire,24,1237,8,moderate,little,own,furniture/equipment,2
+C00310,2016,2016-09-06,2017-06-07,,0,0,0,échu,développement,527.539,0.381204,4,0,locataire / gratuit,22,276,9,moderate,little,rent,car,1
+C00311,2018,2018-09-11,2022-09-11,,0,0,0,échu,développement,502.35,0.595935,5,0,locataire / gratuit,40,5381,48,moderate,none,free,vacation/others,0
+C00312,2024,2024-01-29,2026-01-29,,0,0,0,en cours,hors-temps,549.729,0.222097,2,215.443,propriétaire,25,5511,24,none,moderate,own,furniture/equipment,2
+C00313,2022,2022-10-27,2024-10-27,,0,0,0,échu,développement,535.214,0.320728,3,0,propriétaire,26,3749,24,rich,little,own,furniture/equipment,2
+C00314,2025,2025-03-22,2026-03-22,2025-12-29,1,1,1,défaut,hors-temps,527.539,0.381204,4,156.173,propriétaire,25,685,12,moderate,little,own,car,1
+C00315,2024,2024-10-02,2025-02-01,,0,0,0,échu,hors-temps,572.233,0.115741,2,0,propriétaire,29,1494,4,rich,none,own,car,1
+C00316,2018,2018-08-03,2021-08-03,2021-01-15,1,1,0,défaut,développement,493.176,0.66963,5,500.767,propriétaire,31,2746,36,little,little,own,furniture/equipment,2
+C00317,2021,2021-12-26,2022-12-26,,0,0,0,échu,test,546.601,0.24139,3,0,propriétaire,38,708,12,little,little,own,furniture/equipment,1
+C00318,2022,2022-01-10,2024-01-11,,0,0,0,échu,test,523.557,0.414251,4,0,propriétaire,48,4351,24,moderate,none,own,furniture/equipment,1
+C00319,2017,2017-08-29,2018-08-29,,0,0,0,échu,développement,591.915,0.062063,1,0,propriétaire,32,701,12,none,little,own,education,2
+C00320,2017,2017-06-15,2018-09-15,,0,0,0,échu,développement,518.812,0.454633,4,0,propriétaire,27,3643,15,little,little,own,furniture/equipment,1
+C00321,2024,2024-07-25,2027-01-24,,1,0,0,en cours,hors-temps,490.39,0.69063,5,1810.9,propriétaire,28,4249,30,moderate,little,own,car,3
+C00322,2024,2024-04-21,2026-04-22,2025-02-01,1,1,1,défaut,hors-temps,508.549,0.543317,5,1179.31,propriétaire,32,1938,24,little,little,own,radio/TV,2
+C00323,2020,2020-09-05,2022-09-06,,0,0,0,échu,test,506.773,0.558547,5,0,locataire / gratuit,34,2910,24,little,little,free,car,3
+C00324,2023,2023-03-07,2024-09-05,,0,0,0,échu,hors-temps,549.154,0.225564,2,0,propriétaire,28,2659,18,little,rich,own,furniture/equipment,2
+C00325,2022,2022-02-21,2023-08-23,,0,0,0,échu,test,600.191,0.0473198,1,0,propriétaire,36,1028,18,none,little,own,car,2
+C00326,2024,2024-01-17,2024-09-17,,0,0,0,échu,hors-temps,545.001,0.251692,3,0,propriétaire,39,3398,8,little,little,own,car,1
+C00327,2020,2020-02-04,2021-02-03,,0,0,0,échu,développement,601.128,0.0458775,1,0,locataire / gratuit,49,5801,12,none,none,rent,furniture/equipment,2
+C00328,2021,2021-01-07,2023-01-08,,0,0,0,échu,test,603.579,0.0422984,1,0,propriétaire,34,1525,24,none,rich,own,car,2
+C00329,2025,2025-05-07,2028-05-07,,0,0,0,en cours,hors-temps,504.292,0.579628,5,3501.53,propriétaire,31,4473,36,rich,little,own,radio/TV,2
+C00330,2024,2024-03-03,2024-09-02,,0,0,0,échu,hors-temps,537.482,0.303852,3,0,propriétaire,28,1068,6,moderate,little,own,radio/TV,2
+C00331,2020,2020-09-05,2022-09-06,,0,0,0,échu,développement,501.021,0.606974,5,0,locataire / gratuit,75,6615,24,little,little,free,car,3
+C00332,2025,2025-12-09,2027-06-10,,1,0,0,en cours,hors-temps,582.244,0.0846825,2,1789.16,propriétaire,30,1864,18,none,moderate,own,education,2
+C00333,2021,2021-12-25,2026-12-25,2024-07-25,1,1,0,défaut,développement,442.387,0.921776,5,3583.13,propriétaire,24,7408,60,moderate,moderate,own,car,3
+C00334,2023,2023-04-30,2027-04-30,2024-04-09,1,1,1,défaut,hors-temps,501.104,0.606289,5,8853.37,locataire / gratuit,24,11590,48,none,moderate,rent,car,1
+C00335,2023,2023-11-19,2025-11-19,2024-05-13,1,1,1,défaut,hors-temps,488.074,0.707515,5,3119.86,locataire / gratuit,23,4110,24,little,little,rent,furniture/equipment,2
+C00336,2021,2021-12-09,2022-06-10,2022-04-23,1,1,1,défaut,test,545.001,0.251692,3,882.686,locataire / gratuit,44,3384,6,little,little,rent,furniture/equipment,3
+C00337,2024,2024-08-03,2025-09-03,,0,0,0,échu,hors-temps,516.617,0.473551,4,0,propriétaire,23,2101,13,moderate,little,own,radio/TV,1
+C00338,2021,2021-02-05,2022-05-08,2021-10-22,1,1,1,défaut,test,527.035,0.38534,4,551.774,locataire / gratuit,24,1275,15,little,none,rent,domestic appliances,2
+C00339,2025,2025-01-22,2027-01-23,,0,0,0,en cours,hors-temps,498.016,0.631525,5,2211.64,propriétaire,28,4169,24,little,little,own,furniture/equipment,2
+C00340,2025,2025-08-09,2026-06-09,,0,0,0,en cours,hors-temps,533.374,0.334778,3,801.473,propriétaire,31,1521,10,moderate,little,own,furniture/equipment,1
+C00341,2025,2025-08-11,2027-08-12,,0,0,0,en cours,hors-temps,494.045,0.662935,5,4626.72,locataire / gratuit,24,5743,24,moderate,little,free,education,2
+C00342,2025,2025-07-13,2027-04-13,,0,0,0,en cours,hors-temps,511.057,0.521687,4,2636.25,locataire / gratuit,26,3599,21,little,little,rent,furniture/equipment,1
+C00343,2018,2018-08-02,2020-02-01,,0,0,0,échu,test,523.494,0.414777,4,0,locataire / gratuit,25,3213,18,moderate,quite rich,rent,radio/TV,2
+C00344,2023,2023-08-20,2025-02-18,,0,0,0,échu,hors-temps,507.458,0.552685,5,0,propriétaire,33,4439,18,moderate,little,own,business,3
+C00345,2024,2024-05-13,2025-03-13,,0,0,0,échu,hors-temps,569.158,0.127101,2,0,propriétaire,37,3949,10,rich,little,own,car,1
+C00346,2022,2022-11-06,2024-02-06,,0,0,0,échu,développement,600.191,0.0473198,1,0,propriétaire,43,1459,15,none,little,own,radio/TV,1
+C00347,2022,2022-09-23,2023-10-24,,0,0,0,échu,test,516.441,0.475072,4,0,propriétaire,23,882,13,moderate,little,own,radio/TV,2
+C00348,2018,2018-05-23,2020-05-23,,0,0,0,échu,développement,515.739,0.481138,4,0,locataire / gratuit,23,3758,24,moderate,quite rich,rent,radio/TV,0
+C00349,2018,2018-09-22,2019-03-24,,0,0,0,échu,développement,589.059,0.0680814,1,0,propriétaire,34,1743,6,none,moderate,own,business,1
+C00350,2024,2024-08-30,2025-05-31,2025-03-25,1,1,1,défaut,hors-temps,563.54,0.150317,2,277.656,locataire / gratuit,32,1136,9,moderate,rich,free,education,2
+C00351,2018,2018-04-18,2019-01-17,,0,0,0,échu,développement,586.257,0.0745076,1,0,locataire / gratuit,23,1236,9,none,little,rent,domestic appliances,2
+C00352,2023,2023-03-19,2023-12-18,2023-07-14,1,1,1,défaut,hors-temps,537.482,0.303852,3,549.44,propriétaire,29,959,9,moderate,little,own,furniture/equipment,2
+C00353,2017,2017-04-18,2018-10-18,,0,0,0,échu,développement,615.155,0.0287212,1,0,propriétaire,38,3229,18,none,none,own,car,3
+C00354,2021,2021-10-14,2022-10-14,2022-04-29,1,1,1,défaut,test,516.869,0.471369,4,2855.8,locataire / gratuit,28,6199,12,little,little,rent,radio/TV,2
+C00355,2016,2016-02-25,2016-12-25,,0,0,0,échu,développement,607.858,0.0366827,1,0,locataire / gratuit,46,727,10,none,quite rich,free,education,2
+C00356,2023,2023-07-15,2025-07-15,2024-11-23,1,1,0,défaut,hors-temps,508.686,0.542143,4,398.346,propriétaire,23,1246,24,moderate,little,own,car,1
+C00357,2019,2019-12-17,2020-12-16,,0,0,0,échu,test,615.945,0.0279675,1,0,propriétaire,49,2331,12,none,none,own,radio/TV,2
+C00358,2021,2021-01-30,2024-01-31,2023-07-19,1,1,0,défaut,développement,549.107,0.225847,2,797.593,propriétaire,26,4463,36,none,little,own,radio/TV,3
+C00359,2019,2019-07-19,2020-07-18,,0,0,0,échu,développement,596.199,0.053962,1,0,propriétaire,28,776,12,none,little,own,radio/TV,2
+C00360,2022,2022-04-17,2024-10-16,2023-06-18,1,1,0,défaut,développement,489.294,0.698687,5,1280.99,locataire / gratuit,23,2406,30,little,little,rent,furniture/equipment,2
+C00361,2023,2023-11-01,2025-05-02,,0,0,0,échu,hors-temps,545.953,0.245526,3,0,locataire / gratuit,61,1239,18,moderate,none,free,education,2
+C00362,2018,2018-02-19,2019-02-19,,0,0,0,échu,test,585.723,0.0757929,2,0,propriétaire,37,3399,12,rich,none,own,radio/TV,3
+C00363,2024,2024-08-06,2025-08-06,,0,0,0,échu,hors-temps,570.935,0.120426,2,0,propriétaire,36,2247,12,rich,little,own,car,2
+C00364,2024,2024-09-28,2025-03-30,,0,0,0,échu,hors-temps,586.433,0.074088,1,0,locataire / gratuit,21,1766,6,none,little,rent,furniture/equipment,2
+C00365,2025,2025-02-17,2026-08-19,,1,0,0,en cours,hors-temps,510.646,0.52524,4,1042.24,propriétaire,25,2473,18,little,little,own,furniture/equipment,0
+C00366,2020,2020-05-27,2021-05-27,,0,0,0,échu,développement,611.466,0.0325118,1,0,propriétaire,36,1542,12,none,little,own,business,2
+C00367,2025,2025-02-22,2026-08-24,,0,0,0,en cours,hors-temps,583.5,0.081369,2,1657.71,propriétaire,27,3850,18,none,little,own,car,2
+C00368,2017,2017-07-11,2019-01-10,,0,0,0,échu,développement,508.869,0.540563,4,0,locataire / gratuit,22,3650,18,little,little,rent,furniture/equipment,2
+C00369,2025,2025-01-01,2028-01-02,,1,0,0,en cours,hors-temps,512.55,0.508761,4,2301.36,propriétaire,42,3446,36,little,little,own,furniture/equipment,2
+C00370,2019,2019-08-11,2021-02-09,,0,0,0,échu,développement,539.873,0.28661,3,0,locataire / gratuit,40,3001,18,moderate,little,rent,furniture/equipment,2
+C00371,2020,2020-04-18,2023-04-19,,0,0,0,échu,test,593.803,0.0583614,1,0,propriétaire,36,3079,36,none,none,own,car,2
+C00372,2017,2017-05-17,2018-11-16,,0,0,0,échu,développement,566.175,0.13902,2,0,propriétaire,33,6070,18,none,little,own,radio/TV,2
+C00373,2024,2024-10-14,2025-08-14,,0,0,0,échu,hors-temps,586.433,0.074088,1,0,locataire / gratuit,23,2146,10,none,little,rent,furniture/equipment,2
+C00374,2021,2021-12-26,2026-12-26,,0,0,0,en cours,test,533.649,0.332661,3,2714.45,locataire / gratuit,63,13756,60,none,none,free,car,3
+C00375,2025,2025-06-28,2030-06-28,,1,0,0,en cours,hors-temps,455.335,0.882673,5,13276.6,locataire / gratuit,60,14782,60,moderate,moderate,free,vacation/others,3
+C00376,2018,2018-10-02,2022-10-02,2019-01-18,1,1,1,défaut,développement,464.481,0.845665,5,7116.96,locataire / gratuit,37,7685,48,little,little,rent,business,2
+C00377,2025,2025-05-22,2026-11-21,,0,0,0,en cours,hors-temps,580.993,0.0881056,2,1375.77,propriétaire,34,2320,18,none,little,own,radio/TV,2
+C00378,2020,2020-08-24,2021-03-25,,0,0,0,échu,test,627.854,0.0186865,1,0,locataire / gratuit,36,846,7,none,none,free,radio/TV,2
+C00379,2019,2019-05-23,2022-05-23,2020-12-24,1,1,0,défaut,développement,478.062,0.773875,5,6726.78,locataire / gratuit,57,14318,36,moderate,little,free,car,3
+C00380,2023,2023-02-25,2023-08-27,,0,0,0,échu,hors-temps,596.172,0.0540101,1,0,propriétaire,52,362,6,none,moderate,own,car,1
+C00381,2016,2016-11-12,2018-07-14,,0,0,0,échu,test,544.489,0.255051,3,0,propriétaire,39,2212,20,little,none,own,furniture/equipment,2
+C00382,2022,2022-05-16,2023-11-15,2022-08-19,1,1,1,défaut,développement,511.499,0.51786,4,10726.2,locataire / gratuit,38,12976,18,moderate,little,free,car,3
+C00383,2021,2021-05-11,2023-03-12,,0,0,0,échu,développement,583.968,0.0801655,2,0,locataire / gratuit,25,1283,22,none,none,rent,car,2
+C00384,2016,2016-05-18,2017-05-18,,0,0,0,échu,développement,555.668,0.188573,2,0,propriétaire,26,1330,12,rich,little,own,car,2
+C00385,2021,2021-10-23,2024-04-23,,0,0,0,échu,test,546.075,0.244748,3,0,propriétaire,26,4272,30,none,moderate,own,business,1
+C00386,2020,2020-09-13,2022-03-15,,0,0,0,échu,développement,575.334,0.105187,2,0,propriétaire,25,2238,18,none,little,own,radio/TV,2
+C00387,2019,2019-03-06,2020-09-04,,0,0,0,échu,développement,591.723,0.0624521,1,0,locataire / gratuit,21,1126,18,none,none,rent,radio/TV,2
+C00388,2025,2025-01-30,2026-08-01,,0,0,0,en cours,hors-temps,511.499,0.51786,4,2865.51,propriétaire,40,7374,18,moderate,little,own,furniture/equipment,3
+C00389,2022,2022-08-15,2023-11-15,,0,0,0,échu,test,535.213,0.320735,3,0,propriétaire,27,2326,15,moderate,quite rich,own,business,2
+C00390,2018,2018-02-21,2018-11-22,,0,0,0,échu,test,596.199,0.053962,1,0,propriétaire,27,1449,9,none,little,own,business,2
+C00391,2024,2024-02-29,2025-08-30,,0,0,0,échu,hors-temps,585.277,0.0768841,2,0,propriétaire,30,1820,18,none,little,own,car,3
+C00392,2020,2020-10-16,2021-10-16,,0,0,0,échu,développement,557.881,0.177116,2,0,locataire / gratuit,19,983,12,moderate,rich,rent,furniture/equipment,1
+C00393,2022,2022-09-22,2025-09-22,,0,0,0,échu,test,512.55,0.508761,4,0,locataire / gratuit,39,3249,36,little,little,free,car,3
+C00394,2020,2020-05-19,2020-11-18,,0,0,0,échu,développement,527.403,0.38232,4,0,propriétaire,31,1957,6,little,little,own,radio/TV,2
+C00395,2023,2023-09-24,2024-06-24,,0,0,0,échu,hors-temps,592.091,0.0617087,1,0,propriétaire,31,2406,9,none,little,own,furniture/equipment,3
+C00396,2023,2023-04-20,2026-07-20,,0,0,0,en cours,hors-temps,448.045,0.906414,5,1992.69,locataire / gratuit,32,11760,39,moderate,moderate,rent,education,2
+C00397,2019,2019-06-20,2020-06-19,,0,0,0,échu,test,532.916,0.338325,3,0,locataire / gratuit,55,2578,12,little,little,free,furniture/equipment,3
+C00398,2024,2024-02-08,2027-02-08,,0,0,0,en cours,hors-temps,502.241,0.596842,5,865.287,propriétaire,46,2348,36,little,little,own,furniture/equipment,2
+C00399,2023,2023-10-27,2024-10-26,2024-08-23,1,1,1,défaut,hors-temps,540.487,0.282281,3,215.217,locataire / gratuit,46,1223,12,moderate,little,rent,car,2
+C00400,2022,2022-01-31,2024-02-01,,0,0,0,échu,développement,622.954,0.0220693,1,0,propriétaire,43,1516,24,none,rich,own,radio/TV,1
+C00401,2019,2019-12-10,2021-06-10,,0,0,0,échu,test,600.191,0.0473198,1,0,propriétaire,39,1473,18,none,little,own,radio/TV,2
+C00402,2019,2019-06-02,2020-12-01,,0,0,0,échu,développement,543.124,0.264139,3,0,propriétaire,28,1887,18,moderate,none,own,business,2
+C00403,2021,2021-04-19,2023-04-20,2023-03-23,1,1,0,défaut,test,547.371,0.236539,3,326.241,propriétaire,27,8648,24,none,little,own,business,2
+C00404,2016,2016-06-16,2017-08-16,,0,0,0,échu,développement,585.1,0.0773182,2,0,propriétaire,27,802,14,none,little,own,car,1
+C00405,2016,2016-08-15,2018-02-14,,0,0,0,échu,développement,556.438,0.184524,2,0,propriétaire,43,2899,18,moderate,none,own,car,2
+C00406,2023,2023-12-21,2025-12-21,2025-06-18,1,1,0,défaut,hors-temps,508.862,0.540628,4,517.9,propriétaire,22,2039,24,moderate,little,own,radio/TV,2
+C00407,2020,2020-12-13,2022-12-14,,0,0,0,échu,développement,609.177,0.0351016,1,0,propriétaire,43,2197,24,none,none,own,car,2
+C00408,2023,2023-08-31,2024-11-30,,0,0,0,échu,hors-temps,520.412,0.44092,4,0,propriétaire,27,1053,15,little,little,own,radio/TV,2
+C00409,2017,2017-12-23,2019-12-24,,0,0,0,échu,test,584.399,0.0790705,2,0,propriétaire,26,3235,24,none,quite rich,own,radio/TV,3
+C00410,2024,2024-03-22,2025-03-22,2024-07-10,1,1,1,défaut,hors-temps,564.322,0.146887,2,656.231,propriétaire,28,939,12,rich,quite rich,own,car,2
+C00411,2019,2019-01-08,2021-01-08,,0,0,0,échu,test,508.862,0.540628,4,0,propriétaire,20,1967,24,moderate,little,own,radio/TV,2
+C00412,2025,2025-09-07,2028-06-08,,0,0,0,en cours,hors-temps,529.49,0.365392,3,6422.66,propriétaire,35,7253,33,none,little,own,car,3
+C00413,2025,2025-12-12,2026-12-12,,1,0,0,en cours,hors-temps,611.466,0.0325118,1,2172.78,propriétaire,42,2292,12,none,little,own,business,3
+C00414,2023,2023-01-05,2023-11-05,,0,0,0,échu,hors-temps,620.119,0.0242919,1,0,locataire / gratuit,40,1597,10,none,quite rich,rent,car,1
+C00415,2021,2021-11-20,2023-11-21,2022-06-13,1,1,1,défaut,développement,524.938,0.402686,4,993.482,propriétaire,35,1381,24,little,none,own,car,2
+C00416,2016,2016-09-28,2019-09-29,,0,0,0,échu,test,544.823,0.252854,3,0,propriétaire,35,5842,36,none,little,own,car,2
+C00417,2024,2024-09-29,2025-09-29,2025-03-07,1,1,1,défaut,hors-temps,525.627,0.396961,4,1456.41,propriétaire,33,2579,12,little,little,own,car,1
+C00418,2022,2022-04-25,2023-10-25,,0,0,0,échu,test,497.06,0.639201,5,0,locataire / gratuit,23,8471,18,little,none,rent,education,2
+C00419,2017,2017-10-28,2019-07-29,,0,0,0,échu,développement,580.115,0.0905798,2,0,propriétaire,31,2782,21,none,quite rich,own,car,3
+C00420,2022,2022-09-05,2024-03-06,2023-06-25,1,1,1,défaut,développement,538.664,0.295255,3,484.791,propriétaire,33,1042,18,moderate,none,own,car,2
+C00421,2016,2016-10-26,2018-01-26,,0,0,0,échu,test,603.9,0.0418513,1,0,locataire / gratuit,20,3186,15,none,rich,rent,car,2
+C00422,2021,2021-12-15,2022-12-15,,0,0,0,échu,développement,554.223,0.196359,2,0,propriétaire,30,2028,12,moderate,none,own,car,2
+C00423,2023,2023-07-10,2024-07-09,,0,0,0,échu,hors-temps,540.487,0.282281,3,0,propriétaire,47,958,12,moderate,little,own,car,1
+C00424,2024,2024-12-27,2026-09-27,,0,0,0,en cours,hors-temps,570.205,0.123129,2,672.598,propriétaire,34,1591,21,none,moderate,own,furniture/equipment,3
+C00425,2019,2019-05-02,2020-05-01,2020-02-16,1,1,1,défaut,développement,542.504,0.268339,3,569.216,propriétaire,25,2762,12,moderate,none,own,furniture/equipment,2
+C00426,2019,2019-07-22,2021-01-20,,0,0,0,échu,développement,514.841,0.488919,4,0,locataire / gratuit,21,2779,18,moderate,little,rent,car,2
+C00427,2020,2020-12-01,2023-04-02,,0,0,0,échu,développement,562.148,0.156582,2,0,propriétaire,29,2743,28,none,little,own,radio/TV,2
+C00428,2016,2016-01-26,2017-07-27,,0,0,0,échu,développement,618.448,0.0257038,1,0,propriétaire,46,1149,18,none,rich,own,radio/TV,2
+C00429,2025,2025-04-05,2026-01-04,,0,0,0,en cours,hors-temps,586.257,0.0745076,1,18.979,propriétaire,20,1313,9,none,little,own,furniture/equipment,2
+C00430,2025,2025-01-23,2026-07-25,2025-09-17,1,1,1,défaut,hors-temps,523.418,0.415424,4,675.272,locataire / gratuit,55,1190,18,little,little,free,repairs,0
+C00431,2022,2022-09-15,2023-02-14,,0,0,0,échu,développement,597.604,0.0515297,1,0,propriétaire,74,3448,5,none,little,own,business,1
+C00432,2017,2017-04-10,2019-04-11,2018-03-06,1,1,1,défaut,développement,488.654,0.703336,5,6211.05,propriétaire,29,11328,24,moderate,little,own,vacation/others,3
+C00433,2017,2017-02-28,2017-08-30,,0,0,0,échu,test,546.777,0.240274,3,0,locataire / gratuit,36,1872,6,little,little,free,furniture/equipment,3
+C00434,2025,2025-02-04,2027-02-05,,0,0,0,en cours,hors-temps,573.238,0.112224,2,1128.38,propriétaire,33,2058,24,none,little,own,repairs,2
+C00435,2017,2017-09-27,2018-06-28,,0,0,0,échu,développement,521.744,0.429571,4,0,propriétaire,25,2136,9,little,little,own,furniture/equipment,2
+C00436,2018,2018-04-16,2019-04-16,2018-11-18,1,1,1,défaut,développement,544.104,0.25759,3,606.47,propriétaire,25,1484,12,moderate,none,own,radio/TV,2
+C00437,2024,2024-12-09,2025-06-10,,0,0,0,échu,hors-temps,594.911,0.0562877,1,0,locataire / gratuit,23,660,6,none,quite rich,rent,repairs,1
+C00438,2020,2020-11-19,2022-11-20,,0,0,0,échu,développement,622.778,0.0222014,1,0,propriétaire,37,1287,24,none,rich,own,car,2
+C00439,2021,2021-05-05,2024-11-03,,0,0,0,échu,développement,480.77,0.757029,5,0,propriétaire,65,3394,42,little,little,own,repairs,0
+C00440,2021,2021-04-23,2022-04-23,2022-01-13,1,1,1,défaut,test,555.668,0.188573,2,167.188,propriétaire,26,609,12,rich,little,own,business,0
+C00441,2023,2023-11-19,2024-11-18,,0,0,0,échu,hors-temps,611.466,0.0325118,1,0,propriétaire,39,1884,12,none,little,own,car,3
+C00442,2021,2021-05-01,2022-05-01,,0,0,0,échu,test,531.687,0.347923,3,0,propriétaire,30,1620,12,little,little,own,furniture/equipment,2
+C00443,2024,2024-07-31,2026-04-01,,0,0,0,en cours,hors-temps,517.028,0.470001,4,392.104,propriétaire,29,2629,20,moderate,little,own,vacation/others,2
+C00444,2022,2022-10-31,2023-10-31,2023-08-25,1,1,1,défaut,test,611.29,0.0327043,1,132.431,propriétaire,41,719,12,none,little,own,education,1
+C00445,2019,2019-11-09,2023-11-09,2021-03-08,1,1,0,défaut,développement,470.695,0.815423,5,3404.45,propriétaire,30,5096,48,moderate,little,own,furniture/equipment,3
+C00446,2018,2018-10-05,2019-07-06,,0,0,0,échu,test,627.854,0.0186865,1,0,locataire / gratuit,41,1244,9,none,none,rent,education,1
+C00447,2024,2024-08-10,2027-08-11,2025-04-06,1,1,1,défaut,hors-temps,494.952,0.655871,5,1440.26,propriétaire,34,1842,36,little,little,own,car,2
+C00448,2019,2019-04-28,2019-11-27,,0,0,0,échu,développement,531.598,0.348625,3,0,propriétaire,35,2576,7,moderate,little,own,radio/TV,2
+C00449,2023,2023-03-30,2024-03-29,,0,0,0,échu,hors-temps,575.238,0.1055,2,0,propriétaire,55,1424,12,rich,none,own,furniture/equipment,3
+C00450,2022,2022-07-03,2023-10-03,2023-05-30,1,1,1,défaut,test,559.906,0.167118,2,415.916,propriétaire,61,1512,15,moderate,rich,own,repairs,2
+C00451,2025,2025-12-28,2028-12-28,,0,0,0,en cours,hors-temps,550.338,0.218472,2,11023.7,propriétaire,30,11054,36,none,none,own,car,3
+C00452,2017,2017-07-24,2018-01-23,,0,0,0,échu,test,596.199,0.053962,1,0,propriétaire,29,518,6,none,little,own,radio/TV,2
+C00453,2018,2018-05-26,2019-05-26,,0,0,0,échu,test,590.315,0.0653711,1,0,propriétaire,34,2759,12,none,little,own,furniture/equipment,2
+C00454,2023,2023-09-21,2025-09-21,,0,0,0,échu,hors-temps,571.461,0.118506,2,0,propriétaire,35,2670,24,none,little,own,car,3
+C00455,2020,2020-02-25,2022-02-25,2021-01-18,1,1,1,défaut,développement,493.732,0.665351,5,2654.31,propriétaire,31,4817,24,little,little,own,car,2
+C00456,2017,2017-02-18,2019-02-19,,0,0,0,échu,test,575.745,0.103853,2,0,propriétaire,29,2679,24,none,little,own,car,3
+C00457,2025,2025-05-15,2026-04-15,,0,0,0,en cours,hors-temps,545.001,0.251692,3,1222.67,locataire / gratuit,36,3905,11,little,little,rent,car,2
+C00458,2024,2024-10-02,2025-10-02,2025-07-11,1,1,1,défaut,hors-temps,525.627,0.396961,4,771.972,locataire / gratuit,35,3386,12,little,little,free,car,2
+C00459,2019,2019-11-05,2020-05-06,,0,0,0,échu,test,531.511,0.349309,3,0,propriétaire,27,343,6,little,little,own,domestic appliances,2
+C00460,2017,2017-02-05,2018-08-07,,0,0,0,échu,développement,566.175,0.13902,2,0,propriétaire,32,4594,18,none,little,own,radio/TV,2
+C00461,2024,2024-02-21,2027-02-21,,0,0,0,en cours,hors-temps,512.55,0.508761,4,1376.99,propriétaire,37,3620,36,little,little,own,furniture/equipment,2
+C00462,2022,2022-08-03,2023-11-03,,0,0,0,échu,test,535.679,0.317231,3,0,propriétaire,36,1721,15,little,little,own,car,2
+C00463,2025,2025-09-27,2026-09-27,,0,0,0,en cours,hors-temps,531.598,0.348625,3,2232.36,locataire / gratuit,34,3017,12,moderate,little,rent,furniture/equipment,3
+C00464,2022,2022-12-11,2023-12-11,,0,0,0,échu,développement,569.137,0.127182,2,0,propriétaire,38,754,12,moderate,none,own,education,2
+C00465,2019,2019-05-31,2020-11-29,,0,0,0,échu,développement,580.993,0.0881056,2,0,propriétaire,34,1950,18,none,little,own,business,2
+C00466,2018,2018-03-04,2020-03-04,,0,0,0,échu,test,514.062,0.495662,4,0,propriétaire,63,2924,24,little,little,own,car,2
+C00467,2021,2021-04-03,2023-04-04,2021-12-10,1,1,1,défaut,développement,512.833,0.506308,4,1089.01,locataire / gratuit,29,1659,24,little,little,rent,radio/TV,1
+C00468,2023,2023-10-10,2027-10-10,,0,0,0,en cours,hors-temps,526.36,0.390894,4,3210.61,propriétaire,32,7238,48,none,none,own,radio/TV,2
+C00469,2016,2016-08-27,2019-05-29,,0,0,0,échu,test,562.148,0.156582,2,0,propriétaire,26,2764,33,none,little,own,business,2
+C00470,2021,2021-05-23,2023-05-24,,0,0,0,échu,développement,558.42,0.17441,2,0,propriétaire,35,4679,24,none,little,own,car,1
+C00471,2021,2021-07-24,2023-07-25,2023-01-06,1,1,0,défaut,développement,504.053,0.581645,5,844.612,locataire / gratuit,22,3092,24,moderate,moderate,rent,radio/TV,2
+C00472,2023,2023-03-27,2023-09-26,2023-08-17,1,1,1,défaut,hors-temps,521.568,0.431067,4,97.2335,propriétaire,23,448,6,little,little,own,education,2
+C00473,2018,2018-07-25,2019-04-25,2018-11-13,1,1,1,défaut,développement,531.511,0.349309,3,389.02,propriétaire,28,654,9,little,little,own,car,1
+C00474,2025,2025-07-07,2026-01-06,,0,0,0,en cours,hors-temps,627.854,0.0186865,1,38.23,propriétaire,36,1238,6,none,none,own,education,3
+C00475,2020,2020-02-29,2021-08-30,2021-07-28,1,1,0,défaut,développement,522.099,0.426559,4,74.8018,propriétaire,33,1245,18,moderate,little,own,radio/TV,2
+C00476,2024,2024-03-10,2025-09-09,2025-07-28,1,1,0,défaut,hors-temps,518.812,0.454633,4,243.928,locataire / gratuit,26,3114,18,little,little,rent,furniture/equipment,2
+C00477,2024,2024-10-20,2028-01-20,,0,0,0,en cours,hors-temps,541.165,0.277549,3,1623.34,propriétaire,24,2569,39,none,quite rich,own,car,2
+C00478,2025,2025-06-12,2027-06-13,,0,0,0,en cours,hors-temps,512.231,0.511526,4,3727.47,propriétaire,25,5152,24,rich,little,own,radio/TV,2
+C00479,2019,2019-02-19,2020-02-19,,0,0,0,échu,développement,549.54,0.223234,2,0,propriétaire,39,1037,12,moderate,moderate,own,business,1
+C00480,2024,2024-08-01,2025-11-01,,0,0,0,échu,hors-temps,535.503,0.318554,3,0,propriétaire,44,1478,15,little,little,own,furniture/equipment,2
+C00481,2019,2019-07-02,2020-07-01,,0,0,0,échu,développement,525.939,0.39437,4,0,propriétaire,23,3573,12,moderate,little,own,radio/TV,1
+C00482,2021,2021-10-09,2023-10-10,,0,0,0,échu,développement,518.628,0.456211,4,0,propriétaire,26,1201,24,moderate,little,own,car,2
+C00483,2018,2018-02-25,2020-08-26,,0,0,0,échu,test,530.807,0.354875,3,0,locataire / gratuit,57,3622,30,little,rich,rent,furniture/equipment,2
+C00484,2021,2021-10-25,2023-01-25,,0,0,0,échu,développement,615.442,0.0284451,1,0,propriétaire,30,960,15,none,rich,own,furniture/equipment,2
+C00485,2017,2017-11-28,2018-11-28,,0,0,0,échu,test,619.943,0.0244369,1,0,propriétaire,44,1163,12,none,quite rich,own,car,2
+C00486,2025,2025-11-21,2026-05-23,,1,0,0,en cours,hors-temps,540.487,0.282281,3,944.217,propriétaire,47,1209,6,moderate,little,own,car,3
+C00487,2016,2016-02-26,2017-02-25,,0,0,0,échu,développement,597.604,0.0515297,1,0,propriétaire,52,3077,12,none,little,own,radio/TV,2
+C00488,2022,2022-06-27,2024-06-27,,0,0,0,échu,test,578.75,0.0945522,2,0,locataire / gratuit,62,3757,24,none,little,free,car,2
+C00489,2024,2024-05-07,2025-03-07,,0,0,0,échu,hors-temps,588.883,0.0684696,1,0,locataire / gratuit,35,1418,10,none,moderate,rent,car,1
+C00490,2018,2018-11-30,2019-06-01,,0,0,0,échu,test,594.599,0.0568646,1,0,locataire / gratuit,26,3518,6,none,little,rent,car,2
+C00491,2022,2022-11-24,2023-11-24,,0,0,0,échu,test,596.375,0.0536514,1,0,propriétaire,26,1934,12,none,little,own,radio/TV,2
+C00492,2022,2022-11-24,2025-02-23,2023-04-17,1,1,1,défaut,développement,490.147,0.692425,5,6860.62,locataire / gratuit,42,8318,27,moderate,little,free,business,3
+C00493,2024,2024-11-11,2025-05-13,,0,0,0,échu,hors-temps,593.167,0.0595856,1,0,propriétaire,27,1237,6,none,moderate,own,radio/TV,2
+C00494,2023,2023-06-28,2023-12-28,,0,0,0,échu,hors-temps,569.137,0.127182,2,0,propriétaire,38,368,6,moderate,none,own,radio/TV,2
+C00495,2024,2024-01-08,2025-01-07,,0,0,0,échu,hors-temps,546.777,0.240274,3,0,locataire / gratuit,39,2122,12,little,little,rent,car,1
+C00496,2024,2024-02-09,2026-02-09,2025-08-19,1,1,0,défaut,hors-temps,517.679,0.464382,4,711.763,propriétaire,20,2996,24,little,none,own,furniture/equipment,2
+C00497,2022,2022-03-23,2025-03-23,2024-03-27,1,1,0,défaut,développement,472.024,0.808388,5,2974.73,locataire / gratuit,29,9034,36,moderate,moderate,rent,furniture/equipment,3
+C00498,2020,2020-05-13,2022-05-14,,0,0,0,échu,développement,592.612,0.0606719,1,0,propriétaire,40,1585,24,none,little,own,furniture/equipment,2
+C00499,2017,2017-07-09,2019-01-08,,0,0,0,échu,développement,522.099,0.426559,4,0,propriétaire,32,1301,18,moderate,little,own,radio/TV,1
+C00500,2018,2018-09-30,2019-04-01,,0,0,0,échu,test,552.636,0.205182,2,0,propriétaire,28,1323,6,rich,moderate,own,car,2
+C00501,2025,2025-03-26,2027-03-27,,1,0,0,en cours,hors-temps,511.057,0.521687,4,1926.06,propriétaire,27,3123,24,little,little,own,car,2
+C00502,2019,2019-07-24,2022-07-24,,0,0,0,échu,développement,499.509,0.619403,5,0,locataire / gratuit,42,5493,36,little,little,free,car,2
+C00503,2025,2025-06-25,2026-03-26,,0,0,0,en cours,hors-temps,555.641,0.188717,2,349.193,propriétaire,49,1126,9,rich,moderate,own,radio/TV,2
+C00504,2020,2020-03-09,2022-03-10,2022-02-16,1,1,0,défaut,développement,530.686,0.355831,3,35.8861,propriétaire,38,1216,24,moderate,moderate,own,radio/TV,2
+C00505,2016,2016-03-30,2018-03-31,2018-02-27,1,1,0,défaut,test,502.715,0.592887,5,52.1421,locataire / gratuit,24,1207,24,little,little,rent,car,2
+C00506,2019,2019-11-11,2020-09-10,2020-08-24,1,1,1,défaut,test,612.764,0.031126,1,74.8246,propriétaire,27,1309,10,none,none,own,car,1
+C00507,2020,2020-06-24,2021-09-24,,0,0,0,échu,développement,568.49,0.129692,2,0,propriétaire,36,2360,15,rich,quite rich,own,car,2
+C00508,2017,2017-08-24,2018-11-24,2018-09-06,1,1,0,défaut,test,504.426,0.5785,5,1179.17,propriétaire,34,6850,15,moderate,moderate,own,car,3
+C00509,2021,2021-05-08,2023-05-09,,0,0,0,échu,développement,577.345,0.0988038,2,0,propriétaire,28,1413,24,none,little,own,radio/TV,2
+C00510,2024,2024-02-16,2027-05-18,,0,0,0,en cours,hors-temps,526.137,0.392734,4,3639.9,propriétaire,45,8588,39,none,moderate,own,car,3
+C00511,2021,2021-04-11,2022-04-11,2021-09-21,1,1,1,défaut,développement,531.511,0.349309,3,420.309,propriétaire,26,759,12,little,little,own,car,2
+C00512,2021,2021-10-27,2024-10-27,,0,0,0,échu,développement,544.823,0.252854,3,0,locataire / gratuit,32,4686,36,none,little,free,car,3
+C00513,2025,2025-11-17,2027-02-17,,0,0,0,en cours,hors-temps,542.969,0.265184,3,2428.07,locataire / gratuit,26,2687,15,rich,little,rent,business,2
+C00514,2019,2019-07-07,2020-07-06,,0,0,0,échu,développement,527.539,0.381204,4,0,locataire / gratuit,20,585,12,moderate,little,rent,radio/TV,2
+C00515,2022,2022-08-25,2024-08-25,,0,0,0,échu,test,597.092,0.0524046,1,0,propriétaire,54,2255,24,none,none,own,car,2
+C00516,2025,2025-05-11,2025-11-10,,0,0,0,échu,hors-temps,546.601,0.24139,3,0,propriétaire,37,609,6,little,little,own,car,2
+C00517,2022,2022-11-24,2023-05-26,,0,0,0,échu,développement,546.601,0.24139,3,0,propriétaire,40,1361,6,little,little,own,car,1
+C00518,2022,2022-07-11,2025-07-11,2024-09-28,1,1,0,défaut,développement,523.831,0.411946,4,1859.01,locataire / gratuit,23,7127,36,none,little,rent,furniture/equipment,2
+C00519,2022,2022-08-24,2023-02-23,,0,0,0,échu,développement,543.569,0.261154,3,0,propriétaire,43,1203,6,little,moderate,own,car,2
+C00520,2017,2017-07-17,2018-01-16,,0,0,0,échu,test,627.854,0.0186865,1,0,locataire / gratuit,36,700,6,none,none,free,radio/TV,2
+C00521,2023,2023-07-20,2025-07-20,,0,0,0,échu,hors-temps,577.795,0.0974264,2,0,locataire / gratuit,44,5507,24,none,little,free,repairs,2
+C00522,2025,2025-12-23,2027-06-24,,1,0,0,en cours,hors-temps,508.869,0.540563,4,3143.42,propriétaire,24,3190,18,little,little,own,radio/TV,2
+C00523,2025,2025-07-11,2029-07-11,,1,0,0,en cours,hors-temps,452.396,0.892816,5,6276.09,locataire / gratuit,53,7119,48,little,little,free,furniture/equipment,2
+C00524,2022,2022-09-07,2024-09-07,,0,0,0,échu,développement,562.77,0.153755,2,0,propriétaire,23,3488,24,none,moderate,own,car,2
+C00525,2020,2020-06-02,2021-12-02,,0,0,0,échu,développement,526.383,0.3907,4,0,propriétaire,26,1113,18,moderate,little,own,radio/TV,1
+C00526,2023,2023-04-10,2025-06-09,,0,0,0,échu,hors-temps,475.057,0.79158,5,0,propriétaire,30,7966,26,moderate,little,own,car,2
+C00527,2025,2025-02-23,2026-05-26,,0,0,0,en cours,hors-temps,577.96,0.0969228,2,488.522,propriétaire,31,1532,15,none,moderate,own,education,2
+C00528,2025,2025-06-02,2025-10-02,,0,0,0,échu,hors-temps,611.466,0.0325118,1,0,propriétaire,42,1503,4,none,little,own,radio/TV,1
+C00529,2019,2019-07-31,2022-07-31,2021-10-26,1,1,0,défaut,développement,494.952,0.655871,5,583.651,locataire / gratuit,31,2302,36,little,little,rent,radio/TV,2
+C00530,2025,2025-02-10,2025-08-12,,0,0,0,échu,hors-temps,546.601,0.24139,3,0,propriétaire,41,662,6,little,little,own,car,1
+C00531,2023,2023-12-14,2026-12-14,,0,0,0,en cours,hors-temps,500.923,0.607784,5,721.492,propriétaire,32,2273,36,moderate,little,own,education,2
+C00532,2025,2025-05-10,2026-08-10,2025-12-02,1,1,1,défaut,hors-temps,521.751,0.429519,4,1444,locataire / gratuit,28,2631,15,moderate,moderate,rent,car,2
+C00533,2018,2018-12-12,2019-12-12,,0,0,0,échu,développement,611.466,0.0325118,1,0,locataire / gratuit,41,1503,12,none,little,rent,car,2
+C00534,2025,2025-10-22,2027-10-23,,0,0,0,en cours,hors-temps,574.313,0.108564,2,1185.38,propriétaire,26,1311,24,none,moderate,own,radio/TV,2
+C00535,2024,2024-02-10,2026-02-10,,0,0,0,en cours,hors-temps,582.367,0.0843518,2,172.387,propriétaire,25,3105,24,none,none,own,radio/TV,2
+C00536,2018,2018-05-28,2020-02-26,2019-03-14,1,1,1,défaut,test,532.707,0.339948,3,1266.95,locataire / gratuit,33,2319,21,rich,little,rent,education,2
+C00537,2022,2022-02-18,2022-08-20,,0,0,0,échu,développement,551.081,0.214111,2,0,propriétaire,75,1374,6,little,none,own,car,3
+C00538,2017,2017-10-23,2019-04-24,,0,0,0,échu,développement,539.873,0.28661,3,0,propriétaire,37,3612,18,moderate,little,own,furniture/equipment,2
+C00539,2023,2023-05-04,2027-05-04,2024-05-25,1,1,0,défaut,hors-temps,464.481,0.845665,5,5706.85,locataire / gratuit,42,7763,48,little,little,free,car,3
+C00540,2022,2022-04-25,2023-10-25,,0,0,0,échu,test,558.06,0.176217,2,0,propriétaire,45,3049,18,rich,little,own,furniture/equipment,1
+C00541,2022,2022-10-13,2023-10-13,2023-08-07,1,1,1,défaut,développement,527.716,0.379765,4,282.544,locataire / gratuit,23,1534,12,moderate,little,rent,radio/TV,2
+C00542,2024,2024-08-15,2026-08-16,,0,0,0,en cours,hors-temps,580.527,0.0894114,2,632.942,locataire / gratuit,60,2032,24,none,little,free,car,2
+C00543,2024,2024-01-05,2026-07-06,2025-01-30,1,1,0,défaut,hors-temps,496.7,0.642076,5,3631.15,propriétaire,31,6350,30,little,none,own,furniture/equipment,2
+C00544,2017,2017-01-27,2018-07-29,2017-05-18,1,1,1,défaut,développement,538.685,0.295103,3,2283.8,propriétaire,34,2864,18,rich,little,own,furniture/equipment,1
+C00545,2024,2024-01-10,2025-01-09,,0,0,0,échu,hors-temps,599.204,0.0488854,1,0,propriétaire,61,1255,12,none,little,own,car,1
+C00546,2022,2022-02-18,2024-02-19,2023-04-08,1,1,0,défaut,développement,527.748,0.379503,4,577.604,locataire / gratuit,43,1333,24,little,little,free,car,2
+C00547,2018,2018-06-07,2020-06-07,,0,0,0,échu,développement,592.612,0.0606719,1,0,propriétaire,37,2022,24,none,little,own,car,2
+C00548,2020,2020-05-29,2022-05-30,,0,0,0,échu,développement,573.238,0.112224,2,0,propriétaire,32,1552,24,none,little,own,radio/TV,2
+C00549,2022,2022-05-10,2023-05-10,2023-04-03,1,1,1,défaut,développement,521.568,0.431067,4,63.8887,propriétaire,24,626,12,little,little,own,radio/TV,1
+C00550,2024,2024-11-30,2028-11-30,,0,0,0,en cours,hors-temps,526.36,0.390894,4,6457.26,locataire / gratuit,35,8858,48,none,none,free,car,2
+C00551,2025,2025-07-25,2026-07-25,,0,0,0,en cours,hors-temps,602.821,0.0433756,1,562.459,propriétaire,23,996,12,none,none,own,repairs,2
+C00552,2017,2017-09-17,2018-03-19,,0,0,0,échu,développement,620.119,0.0242919,1,0,propriétaire,45,1750,6,none,quite rich,own,radio/TV,1
+C00553,2021,2021-03-05,2025-03-05,2023-12-28,1,1,0,défaut,développement,460.44,0.863073,5,2074.71,propriétaire,34,6999,48,little,little,own,radio/TV,2
+C00554,2024,2024-03-21,2025-03-21,,0,0,0,échu,hors-temps,534.626,0.325189,3,0,propriétaire,27,1995,12,moderate,moderate,own,car,2
+C00555,2022,2022-04-02,2023-01-01,,0,0,0,échu,développement,540.487,0.282281,3,0,propriétaire,67,1199,9,moderate,little,own,education,3
+C00556,2024,2024-04-18,2025-04-18,2024-08-28,1,1,1,défaut,hors-temps,527.539,0.381204,4,850.021,propriétaire,22,1331,12,moderate,little,own,radio/TV,2
+C00557,2022,2022-09-22,2024-03-23,2023-12-01,1,1,0,défaut,développement,523.527,0.414503,4,469.47,propriétaire,28,2278,18,moderate,moderate,own,car,2
+C00558,2019,2019-01-17,2020-10-17,2019-04-27,1,1,1,défaut,développement,579.269,0.0930249,2,4220.35,propriétaire,29,5003,21,none,none,own,car,2
+C00559,2022,2022-01-27,2024-01-28,2023-03-31,1,1,0,défaut,développement,511.057,0.521687,4,1471.05,propriétaire,27,3552,24,little,little,own,furniture/equipment,2
+C00560,2022,2022-08-23,2024-02-22,2024-02-19,1,1,0,défaut,développement,522.275,0.425067,4,10.2748,propriétaire,31,1928,18,moderate,little,own,furniture/equipment,1
+C00561,2025,2025-02-19,2027-02-20,,0,0,0,en cours,hors-temps,530.627,0.356304,3,1685.99,locataire / gratuit,49,2964,24,little,none,free,car,2
+C00562,2020,2020-12-11,2022-12-12,2021-06-26,1,1,1,défaut,développement,502.891,0.591414,5,1129.11,locataire / gratuit,24,1546,24,little,little,rent,radio/TV,1
+C00563,2019,2019-01-10,2019-07-12,,0,0,0,échu,test,555.668,0.188573,2,0,propriétaire,29,683,6,rich,little,own,radio/TV,2
+C00564,2024,2024-08-22,2027-08-23,,1,0,0,en cours,hors-temps,506.712,0.559071,5,6781.48,locataire / gratuit,37,12389,36,moderate,none,free,car,2
+C00565,2021,2021-05-26,2023-05-27,,0,0,0,échu,développement,535.642,0.317505,3,0,propriétaire,37,4712,24,moderate,none,own,business,3
+C00566,2021,2021-10-03,2023-10-04,,0,0,0,échu,développement,505.83,0.566593,5,0,locataire / gratuit,23,1553,24,moderate,moderate,rent,radio/TV,2
+C00567,2025,2025-11-27,2026-11-27,,1,0,0,en cours,hors-temps,546.601,0.24139,3,1244.3,propriétaire,36,1372,12,little,little,own,car,2
+C00568,2023,2023-05-19,2025-05-19,,0,0,0,échu,hors-temps,601.803,0.0448639,1,0,propriétaire,34,2578,24,none,rich,own,radio/TV,2
+C00569,2023,2023-08-13,2027-08-13,,0,0,0,en cours,hors-temps,515.391,0.484152,4,1607.05,propriétaire,41,3979,48,moderate,none,own,radio/TV,2
+C00570,2025,2025-10-12,2029-10-12,,1,0,0,en cours,hors-temps,460.44,0.863073,5,6387.98,propriétaire,31,6758,48,little,little,own,radio/TV,2
+C00571,2023,2023-06-20,2025-06-20,2024-01-10,1,1,1,défaut,hors-temps,501.115,0.606203,5,2330.94,locataire / gratuit,23,3234,24,little,little,rent,furniture/equipment,1
+C00572,2025,2025-06-28,2027-12-28,,0,0,0,en cours,hors-temps,564.197,0.147429,2,4741.29,propriétaire,38,5954,30,none,little,own,radio/TV,2
+C00573,2023,2023-05-19,2025-05-19,,0,0,0,échu,hors-temps,579.269,0.0930249,2,0,locataire / gratuit,26,5433,24,none,none,rent,car,3
+C00574,2022,2022-09-17,2023-12-18,,0,0,0,échu,développement,510.47,0.526761,4,0,propriétaire,22,806,15,little,little,own,business,1
+C00575,2019,2019-12-19,2020-09-18,,0,0,0,échu,développement,537.482,0.303852,3,0,propriétaire,27,1082,9,moderate,little,own,radio/TV,1
+C00576,2019,2019-04-05,2020-07-05,,0,0,0,échu,développement,573.558,0.111124,2,0,propriétaire,24,2788,15,none,little,own,furniture/equipment,2
+C00577,2022,2022-04-12,2023-04-12,,0,0,0,échu,développement,535.882,0.315711,3,0,propriétaire,27,2930,12,moderate,little,own,radio/TV,2
+C00578,2016,2016-09-14,2018-09-15,,0,0,0,échu,test,589.802,0.0664645,1,0,propriétaire,33,1927,24,none,none,own,education,2
+C00579,2018,2018-05-17,2021-05-17,2021-03-20,1,1,0,défaut,développement,503.431,0.586885,5,148.844,propriétaire,27,2820,36,moderate,little,own,car,2
+C00580,2023,2023-03-27,2025-03-27,,0,0,0,échu,hors-temps,577.345,0.0988038,2,0,propriétaire,27,937,24,none,little,own,education,1
+C00581,2023,2023-01-24,2024-07-25,2023-10-25,1,1,1,défaut,hors-temps,526.383,0.3907,4,527.923,propriétaire,30,1056,18,moderate,little,own,car,2
+C00582,2016,2016-05-02,2017-05-02,,0,0,0,échu,développement,538.887,0.293653,3,0,propriétaire,49,3124,12,moderate,little,own,car,1
+C00583,2018,2018-07-03,2019-04-03,,0,0,0,échu,développement,596.199,0.053962,1,0,locataire / gratuit,26,1388,9,none,little,rent,furniture/equipment,2
+C00584,2023,2023-04-14,2026-04-14,2023-08-06,1,1,1,défaut,hors-temps,500.923,0.607784,5,2135.99,locataire / gratuit,33,2384,36,moderate,little,rent,repairs,1
+C00585,2021,2021-09-18,2022-09-18,,0,0,0,échu,test,615.945,0.0279675,1,0,locataire / gratuit,52,2133,12,none,none,free,car,3
+C00586,2022,2022-06-09,2023-12-09,2023-05-26,1,1,1,défaut,développement,510.646,0.52524,4,732.807,locataire / gratuit,20,2039,18,little,little,rent,furniture/equipment,2
+C00587,2017,2017-04-30,2018-01-29,,0,0,0,échu,test,545.001,0.251692,3,0,locataire / gratuit,36,2799,9,little,little,rent,car,2
+C00588,2025,2025-03-20,2026-03-20,,0,0,0,en cours,hors-temps,521.568,0.431067,4,279.763,propriétaire,21,1289,12,little,little,own,furniture/equipment,1
+C00589,2019,2019-05-28,2020-11-26,2019-11-03,1,1,1,défaut,développement,523.418,0.415424,4,863.841,propriétaire,47,1217,18,little,little,own,domestic appliances,1
+C00590,2020,2020-08-08,2021-08-08,2021-04-14,1,1,1,défaut,développement,534.692,0.324683,3,714.972,propriétaire,60,2246,12,little,little,own,furniture/equipment,2
+C00591,2021,2021-08-07,2022-08-07,,0,0,0,échu,développement,534.516,0.326022,3,0,propriétaire,58,385,12,little,little,own,radio/TV,1
+C00592,2022,2022-08-24,2024-08-24,,0,0,0,échu,test,550.46,0.217756,2,0,locataire / gratuit,42,1965,24,moderate,none,rent,car,2
+C00593,2025,2025-05-19,2027-02-17,,0,0,0,en cours,hors-temps,622.954,0.0220693,1,1016.23,propriétaire,36,1572,21,none,rich,own,business,1
+C00594,2019,2019-03-25,2021-03-25,2020-05-14,1,1,0,défaut,développement,507.086,0.555875,5,1170.3,locataire / gratuit,20,2718,24,moderate,little,rent,car,1
+C00595,2018,2018-12-29,2020-12-29,2019-06-08,1,1,1,défaut,test,544.312,0.256212,3,1058.73,propriétaire,40,1358,24,little,none,own,vacation/others,3
+C00596,2018,2018-10-09,2019-04-10,2019-04-09,1,1,1,défaut,développement,530.166,0.359979,3,3.26237,propriétaire,32,931,6,moderate,moderate,own,car,1
+C00597,2024,2024-11-24,2026-11-25,2025-10-04,1,1,1,défaut,hors-temps,502.715,0.592887,5,822.218,locataire / gratuit,23,1442,24,little,little,rent,car,2
+C00598,2020,2020-08-30,2022-08-31,2021-03-20,1,1,1,défaut,développement,519.077,0.452352,4,3068.36,propriétaire,36,4241,24,moderate,little,own,business,1
+C00599,2025,2025-10-23,2027-04-24,,1,0,0,en cours,hors-temps,579.216,0.093179,2,2425.54,propriétaire,31,2775,18,none,little,own,car,2
+C00600,2017,2017-12-16,2019-12-17,,0,0,0,échu,test,571.461,0.118506,2,0,locataire / gratuit,32,3863,24,none,little,free,business,2
+C00601,2022,2022-04-24,2022-11-23,,0,0,0,échu,test,552.748,0.204547,2,0,propriétaire,45,2329,7,moderate,little,own,radio/TV,2
+C00602,2024,2024-11-11,2025-08-12,2025-05-21,1,1,1,défaut,hors-temps,537.482,0.303852,3,277.987,propriétaire,30,918,9,moderate,little,own,furniture/equipment,2
+C00603,2022,2022-07-31,2024-07-31,2022-11-04,1,1,1,défaut,développement,514.52,0.491691,4,1595.61,locataire / gratuit,34,1837,24,moderate,little,free,education,1
+C00604,2021,2021-12-12,2024-12-12,2024-08-20,1,1,0,défaut,développement,562.148,0.156582,2,347.907,propriétaire,28,3349,36,none,little,own,furniture/equipment,3
+C00605,2024,2024-12-10,2025-10-10,,0,0,0,échu,hors-temps,545.726,0.24699,3,0,propriétaire,23,1275,10,rich,little,own,furniture/equipment,2
+C00606,2022,2022-12-03,2024-12-03,,0,0,0,échu,développement,509.768,0.532817,4,0,propriétaire,22,2828,24,little,quite rich,own,furniture/equipment,2
+C00607,2025,2025-12-04,2027-12-05,,0,0,0,en cours,hors-temps,565.709,0.140963,2,4358.73,propriétaire,74,4526,24,none,little,own,business,3
+C00608,2019,2019-11-27,2022-11-27,2021-04-10,1,1,0,défaut,développement,503.404,0.587113,5,1452.3,locataire / gratuit,50,2671,36,moderate,moderate,free,radio/TV,2
+C00609,2022,2022-09-02,2024-03-03,,0,0,0,échu,développement,580.993,0.0881056,2,0,propriétaire,33,2051,18,none,little,own,radio/TV,2
+C00610,2023,2023-12-26,2025-03-27,,0,0,0,échu,hors-temps,616.756,0.0272138,1,0,locataire / gratuit,45,1300,15,none,none,free,car,2
+C00611,2025,2025-12-01,2026-12-01,,1,0,0,en cours,hors-temps,518.536,0.457005,4,680.143,propriétaire,22,741,12,little,moderate,own,domestic appliances,2
+C00612,2017,2017-12-15,2018-10-15,2018-07-19,1,1,1,défaut,développement,555.641,0.188717,2,360.105,locataire / gratuit,48,1240,10,rich,moderate,free,car,1
+C00613,2024,2024-07-07,2026-04-07,,0,0,0,en cours,hors-temps,541.399,0.275925,3,510.661,propriétaire,29,3357,21,little,rich,own,radio/TV,2
+C00614,2023,2023-05-11,2025-05-11,,0,0,0,échu,hors-temps,501.115,0.606203,5,0,locataire / gratuit,22,3632,24,little,little,rent,car,2
+C00615,2024,2024-03-03,2025-09-02,2025-07-09,1,1,0,défaut,hors-temps,575.334,0.105187,2,181.222,propriétaire,22,1808,18,none,little,own,furniture/equipment,2
+C00616,2023,2023-02-18,2027-02-18,,0,0,0,en cours,hors-temps,474.932,0.792294,5,3458.94,propriétaire,48,12204,48,moderate,none,own,business,3
+C00617,2021,2021-09-03,2026-09-03,,0,0,0,en cours,test,471.926,0.808913,5,1235.37,locataire / gratuit,27,9157,60,moderate,none,free,radio/TV,3
+C00618,2024,2024-12-05,2025-06-06,,0,0,0,échu,hors-temps,545.001,0.251692,3,0,locataire / gratuit,37,3676,6,little,little,rent,car,2
+C00619,2019,2019-08-28,2022-02-26,2020-08-31,1,1,0,défaut,développement,490.456,0.69014,5,2050.58,locataire / gratuit,21,3441,30,moderate,moderate,rent,furniture/equipment,2
+C00620,2016,2016-04-24,2017-04-24,,0,0,0,échu,développement,599.204,0.0488854,1,0,propriétaire,49,640,12,none,little,own,car,1
+C00621,2024,2024-03-09,2025-12-08,,0,0,0,échu,hors-temps,517.028,0.470001,4,0,propriétaire,27,3652,21,moderate,little,own,business,2
+C00622,2024,2024-11-11,2026-05-13,2025-07-17,1,1,1,défaut,hors-temps,580.993,0.0881056,2,837.49,propriétaire,32,1530,18,none,little,own,car,2
+C00623,2024,2024-01-16,2028-01-16,,1,0,0,en cours,hors-temps,574.108,0.109253,2,1998.68,propriétaire,38,3914,48,none,none,own,business,2
+C00624,2021,2021-12-30,2022-12-30,,0,0,0,échu,test,521.744,0.429571,4,0,locataire / gratuit,22,1858,12,little,little,rent,furniture/equipment,2
+C00625,2024,2024-03-05,2025-09-04,2025-01-01,1,1,1,défaut,hors-temps,521.817,0.428954,4,1166.94,locataire / gratuit,65,2600,18,little,little,free,radio/TV,2
+C00626,2023,2023-08-15,2024-11-14,,0,0,0,échu,hors-temps,597.557,0.0516086,1,0,propriétaire,35,1979,15,none,none,own,radio/TV,2
+C00627,2019,2019-11-03,2020-05-04,,0,0,0,échu,développement,570.935,0.120426,2,0,propriétaire,41,2116,6,rich,little,own,furniture/equipment,2
+C00628,2024,2024-04-14,2025-01-13,2024-11-24,1,1,1,défaut,hors-temps,534.45,0.326529,3,262.055,propriétaire,29,1437,9,moderate,moderate,own,car,2
+C00629,2025,2025-01-25,2028-07-26,,0,0,0,en cours,hors-temps,553.156,0.202255,2,2967.07,propriétaire,36,4042,42,none,quite rich,own,furniture/equipment,2
+C00630,2020,2020-08-30,2021-05-31,,0,0,0,échu,test,614.169,0.0296907,1,0,propriétaire,64,3832,9,none,none,own,education,1
+C00631,2019,2019-11-25,2021-11-25,,0,0,0,échu,développement,511.057,0.521687,4,0,propriétaire,28,3660,24,little,little,own,radio/TV,2
+C00632,2022,2022-11-05,2024-05-06,2024-04-30,1,1,0,défaut,développement,535.679,0.317231,3,16.7794,propriétaire,44,1553,18,little,little,own,furniture/equipment,2
+C00633,2025,2025-06-04,2026-09-04,,0,0,0,en cours,hors-temps,533.006,0.337627,3,779.874,propriétaire,23,1444,15,moderate,none,own,radio/TV,2
+C00634,2022,2022-03-04,2022-12-03,2022-08-24,1,1,1,défaut,test,586.433,0.074088,1,729.671,locataire / gratuit,19,1980,9,none,little,rent,furniture/equipment,2
+C00635,2025,2025-03-12,2027-03-13,,1,0,0,en cours,hors-temps,508.686,0.542143,4,809.706,propriétaire,25,1355,24,moderate,little,own,car,1
+C00636,2025,2025-11-17,2026-11-17,,0,0,0,en cours,hors-temps,599.204,0.0488854,1,1225.21,propriétaire,47,1393,12,none,little,own,education,2
+C00637,2023,2023-07-13,2025-07-13,,0,0,0,échu,hors-temps,585.999,0.0751248,2,0,propriétaire,28,1376,24,none,quite rich,own,radio/TV,2
+C00638,2023,2023-09-20,2028-09-19,,0,0,0,en cours,hors-temps,504.136,0.580943,5,8513.85,propriétaire,21,15653,60,none,little,own,radio/TV,2
+C00639,2018,2018-10-22,2019-10-22,,0,0,0,échu,développement,591.915,0.062063,1,0,propriétaire,34,1493,12,none,little,own,radio/TV,2
+C00640,2020,2020-12-02,2024-06-02,2021-08-10,1,1,1,défaut,test,464.724,0.844563,5,3512.05,propriétaire,26,4370,42,little,little,own,radio/TV,2
+C00641,2024,2024-04-13,2025-10-13,2024-12-06,1,1,1,défaut,hors-temps,520.412,0.44092,4,425.591,propriétaire,27,750,18,little,little,own,education,0
+C00642,2021,2021-05-07,2022-08-07,,0,0,0,échu,développement,541.474,0.275405,3,0,propriétaire,38,1308,15,moderate,little,own,repairs,1
+C00643,2019,2019-08-08,2020-11-07,2020-08-01,1,1,1,défaut,test,582.517,0.0839518,2,988.184,propriétaire,40,4623,15,none,moderate,own,education,3
+C00644,2017,2017-11-29,2019-11-30,,0,0,0,échu,développement,573.238,0.112224,2,0,propriétaire,33,1851,24,none,little,own,radio/TV,2
+C00645,2019,2019-11-02,2021-05-03,,0,0,0,échu,développement,516.304,0.476252,4,0,propriétaire,32,1880,18,little,little,own,radio/TV,3
+C00646,2022,2022-03-09,2025-03-09,2024-11-18,1,1,0,défaut,test,550.338,0.218472,2,807.146,locataire / gratuit,27,7980,36,none,none,rent,business,2
+C00647,2025,2025-11-19,2028-05-20,,0,0,0,en cours,hors-temps,480.135,0.761056,5,4372.22,propriétaire,32,4583,30,little,little,own,furniture/equipment,2
+C00648,2021,2021-09-23,2022-09-23,2022-09-20,1,1,1,défaut,développement,604.853,0.0405462,1,12.4455,propriétaire,26,1386,12,none,quite rich,own,car,2
+C00649,2024,2024-10-28,2026-10-29,,1,0,0,en cours,hors-temps,551.905,0.209343,2,390.902,locataire / gratuit,38,947,24,rich,little,free,car,2
+C00650,2017,2017-12-06,2018-12-06,2018-06-12,1,1,1,défaut,test,546.601,0.24139,3,331.963,locataire / gratuit,40,684,12,little,little,rent,education,1
+C00651,2024,2024-01-20,2028-01-20,,0,0,0,en cours,hors-temps,452.396,0.892816,5,3838.08,locataire / gratuit,50,7476,48,little,little,free,education,3
+C00652,2025,2025-07-21,2026-07-21,2025-11-09,1,1,1,défaut,hors-temps,552.748,0.204547,2,1337.95,propriétaire,37,1922,12,moderate,little,own,furniture/equipment,1
+C00653,2022,2022-01-12,2024-01-13,2022-08-27,1,1,1,défaut,développement,527.924,0.378067,3,1587.41,propriétaire,45,2303,24,little,little,own,car,2
+C00654,2021,2021-02-24,2024-02-25,2022-04-09,1,1,0,défaut,test,487.115,0.714344,5,5068.06,propriétaire,42,8086,36,moderate,moderate,own,car,3
+C00655,2025,2025-05-02,2027-05-03,,0,0,0,en cours,hors-temps,573.238,0.112224,2,1565.67,propriétaire,35,2346,24,none,little,own,car,2
+C00656,2019,2019-12-17,2021-02-15,,0,0,0,échu,développement,508.869,0.540563,4,0,locataire / gratuit,22,3973,14,little,little,free,car,2
+C00657,2025,2025-08-26,2026-08-26,,1,0,0,en cours,hors-temps,552.572,0.205541,2,579.261,propriétaire,41,888,12,moderate,little,own,car,1
+C00658,2025,2025-08-03,2029-08-03,,0,0,0,en cours,hors-temps,545.734,0.246937,3,9172.6,propriétaire,37,10222,48,none,none,own,radio/TV,2
+C00659,2025,2025-02-01,2027-08-03,,0,0,0,en cours,hors-temps,490.39,0.69063,5,2681.8,propriétaire,28,4221,30,moderate,little,own,business,2
+C00660,2025,2025-04-11,2026-10-11,,0,0,0,en cours,hors-temps,526.832,0.387,4,3296.13,propriétaire,41,6361,18,moderate,little,own,furniture/equipment,2
+C00661,2022,2022-01-06,2023-01-06,,0,0,0,échu,développement,545.726,0.24699,3,0,locataire / gratuit,23,1297,12,rich,little,rent,radio/TV,2
+C00662,2023,2023-12-02,2024-12-01,2024-05-08,1,1,1,défaut,hors-temps,538.133,0.299099,3,510.71,propriétaire,23,900,12,little,none,own,car,2
+C00663,2022,2022-05-29,2024-02-27,,0,0,0,échu,test,580.527,0.0894114,2,0,propriétaire,50,2241,21,none,little,own,furniture/equipment,2
+C00664,2020,2020-10-28,2021-04-29,,0,0,0,échu,développement,533.198,0.336138,3,0,propriétaire,35,1050,6,moderate,little,own,furniture/equipment,3
+C00665,2025,2025-01-19,2025-07-21,,0,0,0,échu,hors-temps,558.673,0.17315,2,0,propriétaire,50,1047,6,rich,little,own,education,1
+C00666,2016,2016-12-08,2018-12-09,,0,0,0,échu,développement,562.704,0.154053,2,0,propriétaire,27,6314,24,none,little,own,vacation/others,3
+C00667,2019,2019-07-16,2022-01-14,,0,0,0,échu,test,529.489,0.365401,3,0,propriétaire,34,3496,30,moderate,rich,own,furniture/equipment,2
+C00668,2025,2025-08-25,2029-08-25,,0,0,0,en cours,hors-temps,542.453,0.268684,3,3292.84,propriétaire,27,3609,48,none,little,own,business,2
+C00669,2025,2025-09-22,2026-09-22,,1,0,0,en cours,hors-temps,531.96,0.345779,3,3517.17,locataire / gratuit,43,4843,12,little,little,rent,car,2
+C00670,2019,2019-03-21,2021-09-19,,0,0,0,échu,test,524.622,0.405321,4,0,propriétaire,47,3017,30,rich,little,own,radio/TV,2
+C00671,2025,2025-06-24,2027-06-25,,0,0,0,en cours,hors-temps,559.672,0.168253,2,3062.55,propriétaire,27,4139,24,none,moderate,own,business,1
+C00672,2024,2024-08-06,2027-08-07,,0,0,0,en cours,hors-temps,541.791,0.273219,3,3059.21,propriétaire,31,5742,36,none,moderate,own,business,2
+C00673,2024,2024-10-16,2029-10-16,,0,0,0,en cours,hors-temps,529.169,0.367972,3,7863.04,propriétaire,42,10366,60,none,little,own,car,3
+C00674,2022,2022-07-05,2023-01-04,,0,0,0,échu,développement,595.087,0.0559644,1,0,propriétaire,24,2080,6,none,quite rich,own,car,2
+C00675,2021,2021-08-02,2023-05-03,2022-04-10,1,1,1,défaut,développement,599.49,0.0484278,1,1566.95,propriétaire,41,2580,21,none,quite rich,own,business,1
+C00676,2016,2016-07-04,2019-01-03,,0,0,0,échu,développement,549.107,0.225847,2,0,locataire / gratuit,26,4530,30,none,little,rent,radio/TV,3
+C00677,2020,2020-04-26,2022-04-27,,0,0,0,échu,test,558.42,0.17441,2,0,propriétaire,33,5150,24,none,little,own,furniture/equipment,2
+C00678,2020,2020-01-06,2026-01-06,2025-07-06,1,1,0,défaut,développement,457.72,0.873836,5,468.905,propriétaire,24,5595,72,moderate,moderate,own,radio/TV,2
+C00679,2017,2017-10-21,2019-10-22,,0,0,0,échu,test,515.839,0.48028,4,0,locataire / gratuit,64,2384,24,little,little,rent,radio/TV,1
+C00680,2017,2017-04-04,2018-10-04,,0,0,0,échu,développement,585.1,0.0773182,2,0,propriétaire,26,1453,18,none,little,own,radio/TV,2
+C00681,2019,2019-05-23,2019-11-22,,0,0,0,échu,test,599.38,0.0486025,1,0,propriétaire,56,1538,6,none,little,own,education,2
+C00682,2021,2021-04-09,2022-04-09,,0,0,0,échu,développement,628.03,0.018575,1,0,locataire / gratuit,37,2279,12,none,none,free,radio/TV,2
+C00683,2024,2024-09-10,2025-12-11,,0,0,0,échu,hors-temps,580.817,0.0885971,2,0,propriétaire,33,1478,15,none,little,own,radio/TV,2
+C00684,2022,2022-02-02,2024-02-03,,0,0,0,échu,test,565.709,0.140963,2,0,locataire / gratuit,47,5103,24,none,little,free,radio/TV,2
+C00685,2022,2022-06-17,2025-06-17,,0,0,0,échu,développement,467.74,0.83034,5,0,propriétaire,31,9857,36,moderate,moderate,own,business,1
+C00686,2024,2024-05-18,2029-05-18,,0,0,0,en cours,hors-temps,541.693,0.273892,3,4411.37,locataire / gratuit,34,6527,60,none,none,free,car,2
+C00687,2024,2024-08-07,2025-06-07,,0,0,0,échu,hors-temps,572.233,0.115741,2,0,propriétaire,27,1347,10,rich,none,own,radio/TV,2
+C00688,2021,2021-06-13,2024-06-13,,0,0,0,échu,développement,500.398,0.612112,5,0,locataire / gratuit,30,2862,36,moderate,moderate,free,car,2
+C00689,2022,2022-03-20,2022-12-19,,0,0,0,échu,développement,587.282,0.072093,1,0,propriétaire,35,2753,9,none,moderate,own,radio/TV,2
+C00690,2025,2025-09-08,2026-09-08,,0,0,0,en cours,hors-temps,555.968,0.186986,2,2511.56,propriétaire,31,3651,12,little,rich,own,car,2
+C00691,2017,2017-10-16,2019-01-16,,0,0,0,échu,développement,510.47,0.526761,4,0,propriétaire,25,975,15,little,little,own,furniture/equipment,2
+C00692,2023,2023-07-09,2024-10-08,,0,0,0,échu,hors-temps,511.808,0.515186,4,0,propriétaire,25,2631,15,moderate,moderate,own,repairs,1
+C00693,2024,2024-09-16,2026-09-17,,0,0,0,en cours,hors-temps,513.996,0.496238,4,1028.92,propriétaire,29,2896,24,moderate,moderate,own,radio/TV,2
+C00694,2021,2021-06-15,2021-12-15,,0,0,0,échu,développement,548.525,0.229394,3,0,propriétaire,44,4716,6,little,none,own,car,1
+C00695,2024,2024-07-19,2026-07-20,,0,0,0,en cours,hors-temps,577.522,0.0982618,2,627.025,propriétaire,28,2284,24,none,little,own,radio/TV,2
+C00696,2024,2024-02-23,2024-08-24,,0,0,0,échu,hors-temps,607.858,0.0366827,1,0,locataire / gratuit,50,1236,6,none,quite rich,rent,car,2
+C00697,2024,2024-08-03,2025-08-03,,0,0,0,échu,hors-temps,537.482,0.303852,3,0,propriétaire,29,1103,12,moderate,little,own,radio/TV,2
+C00698,2022,2022-03-28,2023-03-28,,0,0,0,échu,test,611.29,0.0327043,1,0,propriétaire,38,926,12,none,little,own,car,0
+C00699,2023,2023-11-14,2025-05-15,,0,0,0,échu,hors-temps,575.334,0.105187,2,0,propriétaire,24,1800,18,none,little,own,radio/TV,2
+C00700,2023,2023-04-27,2024-07-27,,0,0,0,échu,hors-temps,559.836,0.167457,2,0,locataire / gratuit,40,1905,15,rich,little,rent,education,3
+C00701,2020,2020-03-06,2021-03-06,2020-06-10,1,1,1,défaut,test,604.853,0.0405462,1,827.862,locataire / gratuit,29,1123,12,none,quite rich,rent,furniture/equipment,1
+C00702,2016,2016-02-24,2020-02-24,2018-09-11,1,1,0,défaut,test,467.729,0.830395,5,2301.33,locataire / gratuit,46,6331,48,little,little,free,car,2
+C00703,2025,2025-01-06,2027-01-07,,0,0,0,en cours,hors-temps,536.788,0.308967,3,700.337,locataire / gratuit,47,1377,24,rich,moderate,free,radio/TV,2
+C00704,2021,2021-04-04,2023-10-04,,0,0,0,échu,développement,515.489,0.483306,4,0,propriétaire,41,2503,30,moderate,moderate,own,business,2
+C00705,2020,2020-03-29,2022-06-29,,0,0,0,échu,test,499.147,0.622358,5,0,propriétaire,32,2528,27,moderate,little,own,business,2
+C00706,2019,2019-05-28,2020-08-27,,0,0,0,échu,développement,574.829,0.106845,2,0,locataire / gratuit,35,5324,15,none,quite rich,free,car,2
+C00707,2021,2021-01-08,2025-01-08,2023-06-06,1,1,0,défaut,développement,457.72,0.873836,5,2613.55,propriétaire,24,6560,48,moderate,moderate,own,car,2
+C00708,2022,2022-03-26,2023-03-26,2022-10-03,1,1,1,défaut,développement,525.939,0.39437,4,1416.55,locataire / gratuit,25,2969,12,moderate,little,rent,furniture/equipment,2
+C00709,2022,2022-11-16,2023-08-17,,0,0,0,échu,développement,527.539,0.381204,4,0,propriétaire,25,1206,9,moderate,little,own,radio/TV,2
+C00710,2020,2020-04-03,2021-01-02,,0,0,0,échu,développement,552.748,0.204547,2,0,propriétaire,37,2118,9,moderate,little,own,radio/TV,1
+C00711,2017,2017-11-26,2019-05-28,,0,0,0,échu,développement,589.471,0.0671818,1,0,propriétaire,32,629,18,none,quite rich,own,radio/TV,3
+C00712,2025,2025-10-14,2026-04-15,,1,0,0,en cours,hors-temps,527.227,0.383762,4,686.371,locataire / gratuit,35,1198,6,little,little,free,education,2
+C00713,2016,2016-01-30,2017-10-30,,0,0,0,échu,test,597.092,0.0524046,1,0,propriétaire,46,2476,21,none,none,own,car,3
+C00714,2025,2025-05-13,2026-02-11,,0,0,0,en cours,hors-temps,521.568,0.431067,4,174.297,propriétaire,25,1138,9,little,little,own,radio/TV,1
+C00715,2016,2016-01-12,2021-01-11,2016-11-03,1,1,1,défaut,test,455.362,0.882576,5,11753.7,propriétaire,27,14027,60,moderate,little,own,car,3
+C00716,2022,2022-05-20,2024-11-18,,0,0,0,échu,développement,553.344,0.20121,2,0,propriétaire,63,7596,30,none,none,own,car,2
+C00717,2024,2024-05-27,2026-11-26,,0,0,0,en cours,hors-temps,593.803,0.0583614,1,1112.6,propriétaire,40,3077,30,none,none,own,radio/TV,2
+C00718,2023,2023-10-13,2025-04-13,,0,0,0,échu,hors-temps,580.993,0.0881056,2,0,locataire / gratuit,32,1505,18,none,little,free,radio/TV,3
+C00719,2023,2023-05-09,2025-05-09,,0,0,0,échu,hors-temps,547.495,0.235763,3,0,propriétaire,31,3148,24,rich,none,own,radio/TV,2
+C00720,2017,2017-10-08,2019-06-09,,0,0,0,échu,développement,496.671,0.642306,5,0,propriétaire,31,6148,20,moderate,moderate,own,car,2
+C00721,2025,2025-07-08,2026-04-08,2025-10-12,1,1,1,défaut,hors-temps,551.384,0.212346,2,868.494,propriétaire,34,1337,9,rich,little,own,radio/TV,3
+C00722,2023,2023-09-19,2024-03-20,2023-12-26,1,1,1,défaut,hors-temps,557.881,0.177116,2,200.663,locataire / gratuit,24,433,6,moderate,rich,rent,education,2
+C00723,2025,2025-05-01,2026-05-01,,1,0,0,en cours,hors-temps,521.568,0.431067,4,407.72,propriétaire,24,1228,12,little,little,own,car,1
+C00724,2025,2025-08-01,2026-05-02,,0,0,0,en cours,hors-temps,549.141,0.22564,2,351.688,propriétaire,66,790,9,moderate,quite rich,own,radio/TV,1
+C00725,2024,2024-01-11,2026-04-12,2024-07-07,1,1,1,défaut,hors-temps,552.206,0.207625,2,2013.4,locataire / gratuit,21,2570,27,none,little,rent,car,2
+C00726,2024,2024-01-24,2024-07-25,,0,0,0,échu,hors-temps,641.631,0.011675,1,0,propriétaire,41,250,6,none,rich,own,car,1
+C00727,2025,2025-09-27,2026-12-28,,0,0,0,en cours,hors-temps,596.76,0.0529788,1,1042.19,propriétaire,47,1316,15,none,quite rich,own,radio/TV,1
+C00728,2023,2023-11-10,2025-05-11,2024-08-25,1,1,1,défaut,hors-temps,510.646,0.52524,4,889.34,locataire / gratuit,25,1882,18,little,little,rent,radio/TV,2
+C00729,2023,2023-01-29,2027-01-29,2024-07-27,1,1,0,défaut,hors-temps,473.7,0.79923,5,4022.82,locataire / gratuit,59,6416,48,moderate,little,rent,business,2
+C00730,2022,2022-08-17,2024-08-17,,0,0,0,échu,développement,582.247,0.0846752,2,0,propriétaire,36,1275,24,rich,rich,own,business,2
+C00731,2022,2022-02-11,2024-02-12,,0,0,0,échu,développement,499.703,0.617817,5,0,propriétaire,33,6403,24,moderate,little,own,radio/TV,2
+C00732,2023,2023-12-10,2025-12-10,2024-08-06,1,1,1,défaut,hors-temps,502.891,0.591414,5,1334.24,locataire / gratuit,21,1987,24,little,little,rent,radio/TV,1
+C00733,2023,2023-01-25,2023-09-26,,0,0,0,échu,hors-temps,552.572,0.205541,2,0,propriétaire,44,760,8,moderate,little,own,radio/TV,1
+C00734,2016,2016-03-07,2018-03-08,,0,0,0,échu,développement,606.087,0.0389148,1,0,locataire / gratuit,28,2603,24,none,rich,rent,car,2
+C00735,2018,2018-10-28,2019-02-27,,0,0,0,échu,développement,609.689,0.0345051,1,0,propriétaire,37,3380,4,none,little,own,car,2
+C00736,2021,2021-02-12,2024-02-13,,0,0,0,échu,test,519.996,0.444483,4,0,propriétaire,29,3990,36,moderate,none,own,domestic appliances,0
+C00737,2019,2019-03-02,2021-03-02,2019-07-21,1,1,1,défaut,développement,478.711,0.769912,5,9328.89,locataire / gratuit,23,11560,24,moderate,little,rent,car,3
+C00738,2023,2023-11-26,2025-05-27,,0,0,0,échu,hors-temps,498.455,0.62798,5,0,propriétaire,35,4380,18,little,moderate,own,car,1
+C00739,2025,2025-01-30,2025-08-01,,0,0,0,échu,hors-temps,596.648,0.0531729,1,0,propriétaire,45,6761,6,none,little,own,car,3
+C00740,2019,2019-04-26,2021-10-25,2021-08-20,1,1,0,défaut,développement,487.357,0.712624,5,310.267,locataire / gratuit,26,4280,30,moderate,moderate,rent,business,1
+C00741,2024,2024-11-15,2026-11-16,,0,0,0,en cours,hors-temps,505.517,0.569251,5,1017,propriétaire,32,2325,24,little,moderate,own,car,2
+C00742,2020,2020-12-16,2021-10-16,,0,0,0,échu,test,527.539,0.381204,4,0,propriétaire,23,1048,10,moderate,little,own,radio/TV,1
+C00743,2023,2023-02-16,2024-11-16,,0,0,0,échu,hors-temps,607.4,0.0372476,1,0,propriétaire,41,3160,21,none,none,own,radio/TV,2
+C00744,2017,2017-10-04,2019-10-05,,0,0,0,échu,test,511.545,0.517466,4,0,propriétaire,22,2483,24,little,quite rich,own,furniture/equipment,2
+C00745,2023,2023-12-10,2027-03-11,,0,0,0,en cours,hors-temps,465.955,0.838878,5,5197.39,propriétaire,30,14179,39,little,none,own,furniture/equipment,3
+C00746,2022,2022-03-24,2023-04-24,,0,0,0,échu,développement,520.588,0.439416,4,0,propriétaire,28,1797,13,little,little,own,business,1
+C00747,2024,2024-07-08,2025-10-08,,0,0,0,échu,hors-temps,508.869,0.540563,4,0,locataire / gratuit,23,2511,15,little,little,rent,car,2
+C00748,2017,2017-08-17,2018-08-17,2018-05-09,1,1,1,défaut,développement,546.601,0.24139,3,349.75,propriétaire,37,1274,12,little,little,own,car,1
+C00749,2022,2022-05-08,2024-02-06,,0,0,0,échu,test,579.269,0.0930249,2,0,propriétaire,26,5248,21,none,none,own,car,2
+C00750,2025,2025-05-05,2026-08-05,,0,0,0,en cours,hors-temps,579.216,0.093179,2,1436.88,propriétaire,33,3029,15,none,little,own,car,2
+C00751,2023,2023-05-15,2023-11-14,,0,0,0,échu,hors-temps,534.516,0.326022,3,0,propriétaire,49,428,6,little,little,own,furniture/equipment,2
+C00752,2018,2018-10-27,2020-04-27,2019-06-22,1,1,1,défaut,test,510.47,0.526761,4,552.055,propriétaire,23,976,18,little,little,own,car,1
+C00753,2024,2024-01-10,2025-01-09,,0,0,0,échu,hors-temps,524.507,0.406284,4,0,locataire / gratuit,23,841,12,moderate,moderate,rent,business,1
+C00754,2019,2019-08-23,2022-02-21,,0,0,0,échu,développement,539.165,0.29166,3,0,propriétaire,25,5771,30,none,little,own,radio/TV,2
+C00755,2017,2017-07-12,2018-07-12,2017-11-15,1,1,1,défaut,développement,629.722,0.0175357,1,1018.62,locataire / gratuit,55,1555,12,none,rich,free,repairs,2
+C00756,2017,2017-09-24,2019-09-25,2018-09-19,1,1,1,défaut,développement,524.938,0.402686,4,651.787,locataire / gratuit,32,1285,24,little,none,rent,car,2
+C00757,2024,2024-09-22,2025-03-24,,0,0,0,échu,hors-temps,558.673,0.17315,2,0,propriétaire,74,1299,6,rich,little,own,car,0
+C00758,2024,2024-04-14,2025-07-15,2024-12-11,1,1,1,défaut,hors-temps,576.225,0.102316,2,600.148,locataire / gratuit,39,1271,15,rich,none,free,radio/TV,2
+C00759,2025,2025-06-14,2027-06-15,,0,0,0,en cours,hors-temps,573.062,0.112834,2,1011.65,propriétaire,31,1393,24,none,little,own,car,2
+C00760,2024,2024-01-09,2025-01-08,2024-04-29,1,1,1,défaut,hors-temps,527.227,0.383762,4,481.021,propriétaire,35,691,12,little,little,own,car,2
+C00761,2025,2025-06-23,2026-09-23,,0,0,0,en cours,hors-temps,590.029,0.0659786,1,2934.63,propriétaire,59,5045,15,none,none,own,car,2
+C00762,2025,2025-05-31,2026-11-30,2025-10-16,1,1,1,défaut,hors-temps,510.646,0.52524,4,1589.05,locataire / gratuit,24,2124,18,little,little,rent,furniture/equipment,2
+C00763,2022,2022-10-24,2023-10-24,,0,0,0,échu,développement,521.744,0.429571,4,0,propriétaire,24,2214,12,little,little,own,radio/TV,1
+C00764,2023,2023-09-19,2025-06-19,2025-04-09,1,1,0,défaut,hors-temps,563.936,0.148573,2,1413.12,locataire / gratuit,30,12680,21,none,none,free,car,3
+C00765,2025,2025-05-17,2027-05-18,,0,0,0,en cours,hors-temps,574.489,0.107975,2,1694.32,propriétaire,27,2463,24,none,moderate,own,car,2
+C00766,2022,2022-11-30,2023-11-30,,0,0,0,échu,développement,552.572,0.205541,2,0,propriétaire,40,1155,12,moderate,little,own,radio/TV,1
+C00767,2019,2019-07-03,2022-01-01,2021-10-10,1,1,0,défaut,développement,493.176,0.66963,5,283.164,propriétaire,31,3108,30,little,little,own,furniture/equipment,1
+C00768,2025,2025-04-23,2026-02-21,,0,0,0,en cours,hors-temps,606.88,0.0379003,1,499.384,locataire / gratuit,31,2901,10,none,none,rent,car,2
+C00769,2016,2016-08-21,2017-08-21,,0,0,0,échu,test,535.882,0.315711,3,0,locataire / gratuit,28,3617,12,moderate,little,rent,furniture/equipment,2
+C00770,2022,2022-06-17,2023-06-17,,0,0,0,échu,développement,599.38,0.0486025,1,0,propriétaire,63,1655,12,none,little,own,radio/TV,1
+C00771,2025,2025-12-17,2027-12-18,,0,0,0,en cours,hors-temps,527.622,0.380532,4,2758.11,locataire / gratuit,26,2812,24,little,none,rent,car,2
+C00772,2024,2024-11-17,2027-11-18,,1,0,0,en cours,hors-temps,459.143,0.868298,5,5054.9,propriétaire,25,8065,36,little,little,own,education,3
+C00773,2022,2022-01-04,2023-10-05,,0,0,0,échu,développement,590.836,0.0642769,1,0,propriétaire,36,3275,21,none,little,own,car,3
+C00774,2021,2021-04-02,2023-04-03,,0,0,0,échu,développement,577.494,0.0983452,2,0,propriétaire,52,2223,24,none,moderate,own,radio/TV,2
+C00775,2019,2019-05-28,2020-05-27,,0,0,0,échu,test,567.327,0.134309,2,0,locataire / gratuit,66,1480,12,rich,quite rich,free,car,0
+C00776,2022,2022-09-06,2024-09-06,2023-12-03,1,1,0,défaut,test,519.28,0.450617,4,520.881,locataire / gratuit,25,1371,24,little,none,rent,car,2
+C00777,2024,2024-08-11,2027-08-12,,0,0,0,en cours,hors-temps,577.238,0.0991347,2,1899.5,propriétaire,37,3535,36,none,little,own,car,2
+C00778,2022,2022-11-19,2024-05-20,,0,0,0,échu,test,508.869,0.540563,4,0,propriétaire,25,3509,18,little,little,own,radio/TV,2
+C00779,2024,2024-02-27,2027-02-27,,0,0,0,en cours,hors-temps,594.539,0.0569752,1,2203.64,propriétaire,38,5711,36,none,rich,own,car,3
+C00780,2025,2025-08-19,2027-02-18,,0,0,0,en cours,hors-temps,527.788,0.379172,3,2925.06,propriétaire,67,3872,18,moderate,little,own,repairs,2
+C00781,2023,2023-11-29,2027-02-28,2024-03-30,1,1,1,défaut,hors-temps,460.753,0.861788,5,4426.05,propriétaire,25,4933,39,moderate,little,own,radio/TV,2
+C00782,2023,2023-02-12,2025-02-12,,0,0,0,échu,hors-temps,610.869,0.033169,1,0,propriétaire,60,1940,24,none,rich,own,car,2
+C00783,2024,2024-09-02,2025-09-02,,0,0,0,échu,hors-temps,533.198,0.336138,3,0,propriétaire,31,1410,12,moderate,little,own,education,1
+C00784,2022,2022-08-27,2023-08-27,2023-03-22,1,1,1,défaut,développement,524.507,0.406284,4,362.248,propriétaire,23,836,12,moderate,moderate,own,car,1
+C00785,2019,2019-01-15,2020-09-15,,0,0,0,échu,développement,523.557,0.414251,4,0,propriétaire,60,6468,20,moderate,none,own,car,3
+C00786,2024,2024-01-16,2025-07-17,,0,0,0,échu,hors-temps,552.617,0.205287,2,0,propriétaire,35,1941,18,moderate,rich,own,business,1
+C00787,2024,2024-01-20,2025-11-20,,0,0,0,échu,hors-temps,599.49,0.0484278,1,0,propriétaire,40,2675,22,none,quite rich,own,radio/TV,2
+C00788,2025,2025-04-13,2029-04-13,,0,0,0,en cours,hors-temps,574.108,0.109253,2,2257.71,propriétaire,38,2751,48,none,none,own,car,2
+C00789,2016,2016-09-07,2020-09-07,2019-08-18,1,1,0,défaut,développement,473.7,0.79923,5,1644.77,locataire / gratuit,50,6224,48,moderate,little,free,education,2
+C00790,2022,2022-11-19,2026-03-21,,1,0,0,en cours,développement,464.724,0.844563,5,392.116,propriétaire,27,5998,40,little,little,own,education,2
+C00791,2017,2017-09-07,2019-06-08,2018-07-29,1,1,1,défaut,développement,533.719,0.332122,3,584.002,propriétaire,39,1188,21,moderate,little,own,business,2
+C00792,2022,2022-09-18,2024-09-18,,0,0,0,échu,développement,594.359,0.057311,1,0,propriétaire,41,6313,24,none,none,own,car,3
+C00793,2021,2021-05-26,2021-11-25,,0,0,0,échu,développement,612.764,0.031126,1,0,propriétaire,27,1221,6,none,none,own,furniture/equipment,2
+C00794,2019,2019-03-20,2021-03-20,,0,0,0,échu,développement,538.22,0.298472,3,0,locataire / gratuit,51,2892,24,rich,little,free,furniture/equipment,2
+C00795,2025,2025-07-23,2027-07-24,,0,0,0,en cours,hors-temps,580.115,0.0905798,2,2387.2,locataire / gratuit,32,3062,24,none,quite rich,rent,furniture/equipment,2
+C00796,2024,2024-09-09,2025-06-10,,0,0,0,échu,hors-temps,583.4,0.0816279,2,0,locataire / gratuit,22,2301,9,none,moderate,rent,furniture/equipment,2
+C00797,2020,2020-11-11,2022-05-13,2022-02-28,1,1,0,défaut,test,510.008,0.530752,4,1013.31,locataire / gratuit,51,7511,18,little,none,free,car,2
+C00798,2024,2024-07-28,2025-07-28,,0,0,0,échu,hors-temps,586.257,0.0745076,1,0,locataire / gratuit,22,1258,12,none,little,rent,furniture/equipment,1
+C00799,2019,2019-12-22,2021-12-22,,0,0,0,échu,test,596.915,0.0527084,1,0,propriétaire,54,717,24,none,none,own,car,2
+C00800,2019,2019-10-23,2020-07-23,,0,0,0,échu,développement,549.939,0.220846,2,0,propriétaire,35,1549,9,moderate,none,own,car,0
+C00801,2024,2024-12-11,2026-12-12,,0,0,0,en cours,hors-temps,580.527,0.0894114,2,755.392,locataire / gratuit,54,1597,24,none,little,free,education,2
+C00802,2023,2023-09-03,2025-03-04,,0,0,0,échu,hors-temps,529.565,0.364791,3,0,locataire / gratuit,48,1795,18,moderate,little,rent,radio/TV,1
+C00803,2024,2024-03-27,2025-11-26,,0,0,0,échu,hors-temps,488.074,0.707515,5,0,propriétaire,24,4272,20,little,little,own,furniture/equipment,2
+C00804,2020,2020-10-28,2021-10-28,,0,0,0,échu,développement,608.48,0.0359289,1,0,propriétaire,35,976,12,none,none,own,radio/TV,2
+C00805,2018,2018-08-19,2019-08-19,,0,0,0,échu,test,514.13,0.495077,4,0,locataire / gratuit,24,7472,12,moderate,none,rent,car,0
+C00806,2021,2021-09-24,2024-09-24,2022-07-16,1,1,1,défaut,test,459.143,0.868298,5,6775.25,propriétaire,24,9271,36,little,little,own,car,2
+C00807,2024,2024-04-13,2024-10-13,,0,0,0,échu,hors-temps,537.482,0.303852,3,0,propriétaire,26,590,6,moderate,little,own,radio/TV,1
+C00808,2024,2024-01-31,2025-01-30,,0,0,0,échu,hors-temps,615.769,0.0281338,1,0,propriétaire,65,930,12,none,none,own,radio/TV,2
+C00809,2025,2025-12-20,2029-06-20,,0,0,0,en cours,hors-temps,458.367,0.871344,5,9203.13,locataire / gratuit,55,9283,42,moderate,little,free,car,3
+C00810,2025,2025-06-22,2026-09-22,,1,0,0,en cours,hors-temps,526.559,0.389248,4,1030.35,locataire / gratuit,26,1778,15,moderate,little,rent,car,0
+C00811,2020,2020-08-05,2021-04-06,,0,0,0,échu,développement,537.482,0.303852,3,0,propriétaire,26,907,8,moderate,little,own,business,2
+C00812,2024,2024-01-23,2024-07-24,,0,0,0,échu,hors-temps,537.482,0.303852,3,0,propriétaire,28,484,6,moderate,little,own,radio/TV,1
+C00813,2025,2025-11-13,2028-11-13,,1,0,0,en cours,hors-temps,459.143,0.868298,5,9207.23,propriétaire,24,9629,36,little,little,own,car,2
+C00814,2019,2019-04-15,2023-04-15,2021-05-12,1,1,0,défaut,développement,480.77,0.757029,5,1468.2,propriétaire,54,3051,48,little,little,own,domestic appliances,2
+C00815,2016,2016-01-05,2020-01-05,2019-10-28,1,1,0,défaut,développement,480.77,0.757029,5,185.961,locataire / gratuit,46,3931,48,little,little,free,car,2
+C00816,2018,2018-04-13,2021-04-13,,0,0,0,échu,développement,478.062,0.773875,5,0,locataire / gratuit,54,7432,36,moderate,little,rent,car,2
+C00817,2024,2024-02-26,2024-08-27,,0,0,0,échu,hors-temps,607.858,0.0366827,1,0,propriétaire,62,1338,6,none,quite rich,own,domestic appliances,2
+C00818,2024,2024-06-19,2024-12-19,,0,0,0,échu,hors-temps,586.433,0.074088,1,0,locataire / gratuit,24,1554,6,none,little,rent,radio/TV,2
+C00819,2019,2019-08-30,2022-08-30,,0,0,0,échu,développement,484.176,0.734665,5,0,propriétaire,43,15857,36,little,little,own,vacation/others,3
+C00820,2025,2025-05-01,2026-10-31,,1,0,0,en cours,hors-temps,520.412,0.44092,4,746.044,propriétaire,26,1345,18,little,little,own,radio/TV,2
+C00821,2019,2019-03-06,2020-03-05,,0,0,0,échu,test,596.199,0.053962,1,0,propriétaire,27,1101,12,none,little,own,car,2
+C00822,2023,2023-03-26,2024-03-25,,0,0,0,échu,hors-temps,544.125,0.257449,3,0,propriétaire,24,3016,12,rich,little,own,radio/TV,2
+C00823,2018,2018-02-26,2021-02-26,2018-10-06,1,1,1,défaut,test,512.55,0.508761,4,2162.59,propriétaire,41,2712,36,little,little,own,furniture/equipment,2
+C00824,2024,2024-11-09,2025-07-11,,0,0,0,échu,hors-temps,534.516,0.326022,3,0,propriétaire,47,731,8,little,little,own,car,1
+C00825,2016,2016-07-06,2018-01-05,,0,0,0,échu,développement,579.216,0.093179,2,0,propriétaire,35,3780,18,none,little,own,furniture/equipment,3
+C00826,2022,2022-01-20,2023-10-21,,0,0,0,échu,test,512.833,0.506308,4,0,propriétaire,30,1602,21,little,little,own,car,2
+C00827,2020,2020-06-01,2021-12-01,2020-10-06,1,1,1,défaut,test,514.528,0.491626,4,3046.74,locataire / gratuit,33,3966,18,little,little,rent,car,2
+C00828,2023,2023-06-18,2024-12-17,2024-11-24,1,1,0,défaut,hors-temps,585.55,0.076215,2,174.226,propriétaire,36,4165,18,none,little,own,business,2
+C00829,2025,2025-09-18,2028-09-18,,1,0,0,en cours,hors-temps,488.655,0.703324,5,7543.97,locataire / gratuit,47,8335,36,little,none,free,car,2
+C00830,2020,2020-08-23,2024-08-23,,0,0,0,échu,développement,502.35,0.595935,5,0,locataire / gratuit,38,6681,48,moderate,none,free,business,2
+C00831,2025,2025-09-21,2027-09-22,,0,0,0,en cours,hors-temps,601.266,0.0456683,1,2046.66,propriétaire,44,2375,24,none,quite rich,own,business,2
+C00832,2021,2021-03-11,2022-09-10,2022-04-05,1,1,0,défaut,développement,510.47,0.526761,4,350.472,locataire / gratuit,23,1216,18,little,little,rent,car,2
+C00833,2021,2021-01-07,2024-10-08,2024-03-29,1,1,0,défaut,développement,449.391,0.902383,5,1663.11,locataire / gratuit,29,11816,45,little,little,rent,business,2
+C00834,2018,2018-06-16,2020-06-16,,0,0,0,échu,développement,535.642,0.317505,3,0,propriétaire,42,5084,24,moderate,none,own,radio/TV,2
+C00835,2016,2016-04-28,2017-07-29,2017-07-23,1,1,0,défaut,développement,534.803,0.323839,3,28.5396,propriétaire,25,2327,15,rich,little,own,radio/TV,1
+C00836,2017,2017-05-05,2018-05-05,2018-01-18,1,1,1,défaut,test,534.516,0.326022,3,317.775,propriétaire,48,1082,12,little,little,own,car,2
+C00837,2024,2024-11-25,2025-11-25,,0,0,0,échu,hors-temps,602.821,0.0433756,1,0,propriétaire,21,886,12,none,none,own,radio/TV,2
+C00838,2016,2016-11-10,2017-03-12,,0,0,0,échu,développement,586.257,0.0745076,1,0,locataire / gratuit,23,601,4,none,little,rent,furniture/equipment,1
+C00839,2023,2023-10-12,2025-10-12,,0,0,0,échu,hors-temps,514.062,0.495662,4,0,propriétaire,63,2957,24,little,little,own,car,2
+C00840,2023,2023-01-19,2025-01-19,,0,0,0,échu,hors-temps,578.75,0.0945522,2,0,propriétaire,46,2611,24,none,little,own,radio/TV,2
+C00841,2022,2022-03-17,2025-03-17,2022-08-17,1,1,1,défaut,test,484.419,0.733022,5,4455.91,propriétaire,29,5179,36,little,little,own,furniture/equipment,2
+C00842,2021,2021-01-23,2022-10-24,,0,0,0,échu,développement,575.745,0.103853,2,0,propriétaire,28,2993,21,none,little,own,car,1
+C00843,2017,2017-04-10,2018-10-10,2017-07-31,1,1,1,défaut,test,575.334,0.105187,2,1545.83,propriétaire,23,1943,18,none,little,own,repairs,2
+C00844,2018,2018-06-21,2020-06-21,,0,0,0,échu,développement,580.527,0.0894114,2,0,propriétaire,50,1559,24,none,little,own,business,2
+C00845,2023,2023-04-18,2024-10-17,,0,0,0,échu,hors-temps,586.505,0.0739154,1,0,propriétaire,47,3422,18,none,little,own,furniture/equipment,2
+C00846,2025,2025-09-16,2027-06-17,,0,0,0,en cours,hors-temps,529.309,0.366848,3,3316.69,propriétaire,35,3976,21,moderate,none,own,furniture/equipment,2
+C00847,2021,2021-02-02,2022-08-04,2022-02-28,1,1,0,défaut,développement,590.029,0.0659786,1,1936.3,locataire / gratuit,68,6761,18,none,none,rent,car,2
+C00848,2020,2020-11-14,2022-11-15,,0,0,0,échu,développement,577.345,0.0988038,2,0,propriétaire,28,1249,24,none,little,own,car,2
+C00849,2024,2024-02-15,2024-11-15,,0,0,0,échu,hors-temps,534.516,0.326022,3,0,propriétaire,59,1364,9,little,little,own,radio/TV,2
+C00850,2016,2016-07-04,2017-07-04,2016-11-02,1,1,1,défaut,développement,534.516,0.326022,3,474.142,propriétaire,57,709,12,little,little,own,radio/TV,1
+C00851,2022,2022-08-07,2024-04-07,2023-03-18,1,1,1,défaut,test,508.549,0.543317,5,1416.33,locataire / gratuit,33,2235,20,little,little,rent,car,2
+C00852,2025,2025-12-19,2027-12-20,,0,0,0,en cours,hors-temps,594.359,0.057311,1,3975.61,propriétaire,43,4042,24,none,none,own,car,2
+C00853,2021,2021-01-07,2022-04-09,,0,0,0,échu,test,580.817,0.0885971,2,0,locataire / gratuit,35,1471,15,none,little,free,radio/TV,2
+C00854,2020,2020-09-01,2022-03-03,2021-11-21,1,1,0,défaut,développement,516.128,0.477774,4,268.23,locataire / gratuit,32,1442,18,little,little,free,car,1
+C00855,2020,2020-11-09,2023-11-10,,0,0,0,échu,développement,548.864,0.227321,3,0,propriétaire,45,10875,36,none,little,own,car,2
+C00856,2022,2022-12-14,2024-12-14,,0,0,0,échu,test,570.029,0.123789,2,0,propriétaire,33,1474,24,none,moderate,own,car,2
+C00857,2025,2025-10-14,2026-08-14,,0,0,0,en cours,hors-temps,627.854,0.0186865,1,664.92,propriétaire,40,894,10,none,none,own,education,2
+C00858,2023,2023-11-09,2025-02-08,,0,0,0,échu,hors-temps,583.5,0.081369,2,0,locataire / gratuit,28,3343,15,none,little,free,furniture/equipment,2
+C00859,2020,2020-01-05,2021-04-06,2021-01-08,1,1,0,défaut,développement,518.812,0.454633,4,759.545,propriétaire,29,3959,15,little,little,own,car,2
+C00860,2020,2020-11-22,2021-08-23,,0,0,0,échu,développement,591.566,0.0627705,1,0,locataire / gratuit,26,3577,9,none,moderate,rent,car,2
+C00861,2023,2023-04-29,2025-04-29,,0,0,0,échu,hors-temps,593.046,0.0598204,1,0,propriétaire,27,5804,24,none,rich,own,car,2
+C00862,2023,2023-01-12,2024-07-13,2024-03-28,1,1,0,défaut,hors-temps,585.277,0.0768841,2,423.254,propriétaire,28,2169,18,none,little,own,business,2
+C00863,2017,2017-01-01,2019-01-02,2018-04-30,1,1,0,défaut,test,508.549,0.543317,5,823.149,propriétaire,35,2439,24,little,little,own,radio/TV,2
+C00864,2022,2022-11-18,2025-02-17,,0,0,0,échu,développement,575.165,0.10574,2,0,propriétaire,32,4526,27,none,rich,own,furniture/equipment,1
+C00865,2024,2024-05-21,2025-03-21,2024-09-29,1,1,1,défaut,hors-temps,586.433,0.074088,1,1258.92,locataire / gratuit,25,2210,10,none,little,rent,furniture/equipment,1
+C00866,2017,2017-08-29,2018-11-29,,0,0,0,échu,développement,583.988,0.0801139,2,0,locataire / gratuit,20,2221,15,none,quite rich,rent,furniture/equipment,2
+C00867,2024,2024-07-15,2026-01-14,,0,0,0,en cours,hors-temps,520.588,0.439416,4,60.6929,propriétaire,27,2389,18,little,little,own,radio/TV,2
+C00868,2018,2018-02-22,2019-02-22,,0,0,0,échu,développement,609.689,0.0345051,1,0,propriétaire,42,3331,12,none,little,own,furniture/equipment,2
+C00869,2017,2017-12-02,2020-12-02,,0,0,0,échu,test,565.429,0.142145,2,0,propriétaire,37,7409,36,none,none,own,business,2
+C00870,2022,2022-01-31,2023-01-31,,0,0,0,échu,développement,521.568,0.431067,4,0,locataire / gratuit,24,652,12,little,little,rent,furniture/equipment,2
+C00871,2024,2024-01-17,2027-01-17,,0,0,0,en cours,hors-temps,557.518,0.178958,2,2675.36,propriétaire,40,7678,36,none,quite rich,own,furniture/equipment,2
+C00872,2023,2023-02-13,2023-08-15,,0,0,0,échu,hors-temps,558.673,0.17315,2,0,propriétaire,46,1343,6,rich,little,own,car,2
+C00873,2022,2022-06-10,2024-06-10,,0,0,0,échu,développement,509.625,0.534055,4,0,propriétaire,26,1382,24,little,moderate,own,business,2
+C00874,2017,2017-06-28,2018-09-28,,0,0,0,échu,développement,591.723,0.0624521,1,0,propriétaire,24,874,15,none,none,own,domestic appliances,2
+C00875,2022,2022-10-10,2023-10-10,,0,0,0,échu,développement,529.91,0.362019,3,0,propriétaire,29,3590,12,little,little,own,furniture/equipment,1
+C00876,2022,2022-01-25,2022-12-26,,0,0,0,échu,développement,582.914,0.0829,2,0,propriétaire,40,1322,11,moderate,rich,own,car,2
+C00877,2016,2016-12-25,2018-06-26,,0,0,0,échu,test,535.679,0.317231,3,0,locataire / gratuit,36,1940,18,little,little,free,radio/TV,3
+C00878,2024,2024-06-01,2027-06-02,,0,0,0,en cours,hors-temps,562.148,0.156582,2,1698.82,propriétaire,28,3595,36,none,little,own,radio/TV,2
+C00879,2019,2019-11-22,2020-08-22,2020-05-14,1,1,1,défaut,développement,531.511,0.349309,3,518.846,locataire / gratuit,27,1422,9,little,little,free,car,3
+C00880,2021,2021-03-01,2023-08-31,,0,0,0,échu,test,580.762,0.0887494,2,0,propriétaire,36,6742,30,none,none,own,radio/TV,2
+C00881,2021,2021-05-14,2023-05-15,,0,0,0,échu,développement,562.461,0.155153,2,0,propriétaire,38,7814,24,none,little,own,car,3
+C00882,2023,2023-01-17,2025-01-17,,0,0,0,échu,hors-temps,566.941,0.135874,2,0,locataire / gratuit,48,9277,24,none,none,free,car,2
+C00883,2025,2025-06-17,2027-12-17,,0,0,0,en cours,hors-temps,536.862,0.308413,3,1710.5,propriétaire,36,2181,30,moderate,none,own,car,2
+C00884,2024,2024-02-09,2025-08-10,,0,0,0,échu,hors-temps,588.106,0.0702073,1,0,propriétaire,65,1098,18,none,little,own,radio/TV,0
+C00885,2019,2019-06-09,2021-06-09,2020-01-05,1,1,1,défaut,test,519.077,0.452352,4,2890.81,propriétaire,43,4057,24,moderate,little,own,furniture/equipment,2
+C00886,2019,2019-02-02,2020-02-02,2019-12-21,1,1,1,défaut,développement,534.516,0.326022,3,94.1951,propriétaire,53,795,12,little,little,own,education,2
+C00887,2021,2021-06-12,2023-06-13,,0,0,0,échu,développement,529.309,0.366848,3,0,propriétaire,34,2825,24,moderate,none,own,business,2
+C00888,2020,2020-11-24,2024-11-24,2022-09-25,1,1,0,défaut,développement,445.419,0.913854,5,8485.57,propriétaire,23,15672,48,moderate,little,own,business,2
+C00889,2023,2023-01-08,2026-01-08,,0,0,0,en cours,hors-temps,544.823,0.252854,3,47.3187,propriétaire,34,6614,36,none,little,own,car,3
+C00890,2022,2022-08-29,2024-12-28,,0,0,0,échu,test,565.429,0.142145,2,0,locataire / gratuit,40,7824,28,none,none,rent,car,2
+C00891,2021,2021-07-20,2023-10-20,,0,0,0,échu,développement,514.327,0.493371,4,0,propriétaire,43,2442,27,little,little,own,business,3
+C00892,2022,2022-08-22,2023-11-22,,0,0,0,échu,test,588.282,0.0698101,1,0,propriétaire,46,1829,15,none,little,own,radio/TV,2
+C00893,2020,2020-02-17,2021-02-16,,0,0,0,échu,développement,546.777,0.240274,3,0,propriétaire,38,2171,12,little,little,own,car,1
+C00894,2024,2024-12-23,2027-12-24,,0,0,0,en cours,hors-temps,486.106,0.721424,5,3825.81,propriétaire,34,5800,36,moderate,little,own,car,2
+C00895,2024,2024-09-19,2026-03-21,,0,0,0,en cours,hors-temps,601.665,0.045069,1,170.511,propriétaire,29,1169,18,none,none,own,radio/TV,2
+C00896,2024,2024-07-22,2027-07-23,,0,0,0,en cours,hors-temps,546.055,0.244877,3,4644.3,propriétaire,31,8947,36,none,none,own,car,3
+C00897,2025,2025-02-28,2026-11-29,,0,0,0,en cours,hors-temps,511.057,0.521687,4,1358.52,locataire / gratuit,28,2606,21,little,little,rent,radio/TV,3
+C00898,2023,2023-12-07,2024-12-06,,0,0,0,échu,hors-temps,622.433,0.0224622,1,0,propriétaire,35,1592,12,none,rich,own,furniture/equipment,2
+C00899,2023,2023-03-23,2024-06-22,,0,0,0,échu,hors-temps,597.557,0.0516086,1,0,locataire / gratuit,33,2186,15,none,none,rent,furniture/equipment,1
+C00900,2024,2024-08-26,2026-02-25,2025-06-29,1,1,1,défaut,hors-temps,520.861,0.437086,4,1826.07,propriétaire,42,4153,18,little,little,own,furniture/equipment,2
+C00901,2023,2023-03-10,2024-07-09,2024-01-16,1,1,1,défaut,hors-temps,533.902,0.330713,3,943.413,locataire / gratuit,43,2625,16,little,little,rent,car,2
+C00902,2025,2025-06-13,2027-02-12,,0,0,0,en cours,hors-temps,607.4,0.0372476,1,2334.4,propriétaire,44,3485,20,none,none,own,car,2
+C00903,2021,2021-01-10,2024-01-11,,0,0,0,échu,développement,565.429,0.142145,2,0,locataire / gratuit,42,10477,36,none,none,free,car,2
+C00904,2020,2020-09-12,2021-12-13,,0,0,0,échu,développement,616.756,0.0272138,1,0,locataire / gratuit,40,1386,15,none,none,rent,radio/TV,2
+C00905,2017,2017-11-01,2019-11-02,,0,0,0,échu,développement,592.436,0.0610205,1,0,propriétaire,36,1278,24,none,little,own,radio/TV,3
+C00906,2025,2025-06-07,2026-06-07,,0,0,0,en cours,hors-temps,521.568,0.431067,4,479.676,locataire / gratuit,20,1107,12,little,little,rent,radio/TV,3
+C00907,2017,2017-10-26,2019-07-27,,0,0,0,échu,développement,517.679,0.464382,4,0,propriétaire,24,3763,21,little,none,own,car,1
+C00908,2025,2025-03-12,2028-03-12,,0,0,0,en cours,hors-temps,519.996,0.444483,4,2715.39,propriétaire,27,3711,36,moderate,none,own,education,2
+C00909,2020,2020-01-18,2021-04-19,,0,0,0,échu,développement,586.505,0.0739154,1,0,propriétaire,46,3594,15,none,little,own,car,1
+C00910,2025,2025-01-21,2025-10-22,,0,0,0,échu,hors-temps,548.162,0.231622,3,0,propriétaire,33,3195,9,moderate,none,own,car,1
+C00911,2018,2018-01-13,2021-01-13,,0,0,0,échu,développement,544.823,0.252854,3,0,propriétaire,34,4454,36,none,little,own,radio/TV,2
+C00912,2019,2019-12-04,2021-12-04,2021-06-18,1,1,0,défaut,développement,494.045,0.662935,5,1092.72,propriétaire,25,4736,24,moderate,little,own,furniture/equipment,1
+C00913,2024,2024-07-18,2027-01-17,,0,0,0,en cours,hors-temps,510.053,0.53036,4,1251.82,propriétaire,25,2991,30,moderate,none,own,radio/TV,2
+C00914,2020,2020-05-13,2021-04-13,,0,0,0,échu,développement,626.717,0.0194233,1,0,propriétaire,28,2142,11,none,rich,own,business,2
+C00915,2021,2021-03-31,2023-04-01,2023-01-21,1,1,0,défaut,développement,506.773,0.558547,5,300.973,locataire / gratuit,31,3161,24,little,little,rent,business,2
+C00916,2018,2018-11-02,2022-11-02,2021-08-15,1,1,0,défaut,développement,451.078,0.89711,5,5600.13,propriétaire,32,18424,48,moderate,little,own,vacation/others,3
+C00917,2018,2018-06-16,2019-04-16,,0,0,0,échu,test,587.282,0.072093,1,0,propriétaire,32,2848,10,none,moderate,own,car,2
+C00918,2024,2024-06-07,2024-12-07,2024-10-14,1,1,1,défaut,hors-temps,504.541,0.577522,5,4374.84,propriétaire,68,14896,6,little,little,own,car,3
+C00919,2022,2022-04-09,2024-04-09,2023-08-16,1,1,0,défaut,développement,505.517,0.569251,5,763.859,propriétaire,33,2359,24,little,moderate,own,furniture/equipment,2
+C00920,2024,2024-01-25,2026-01-25,2024-11-09,1,1,1,défaut,hors-temps,526.147,0.392648,4,2021.76,locataire / gratuit,39,3345,24,little,little,rent,furniture/equipment,3
+C00921,2020,2020-07-31,2022-01-30,,0,0,0,échu,développement,585.277,0.0768841,2,0,propriétaire,28,1817,18,none,little,own,furniture/equipment,2
+C00922,2021,2021-07-23,2025-07-23,,0,0,0,échu,développement,537.823,0.301356,3,0,propriétaire,37,12749,48,none,quite rich,own,radio/TV,3
+C00923,2025,2025-10-27,2026-07-28,,1,0,0,en cours,hors-temps,521.568,0.431067,4,1041.9,locataire / gratuit,22,1366,9,little,little,rent,radio/TV,2
+C00924,2025,2025-02-02,2026-02-02,,0,0,0,en cours,hors-temps,537.658,0.302563,3,182.399,locataire / gratuit,30,2002,12,moderate,little,rent,car,2
+C00925,2022,2022-11-17,2024-11-17,2023-05-16,1,1,1,défaut,développement,501.021,0.606974,5,5178.83,propriétaire,55,6872,24,little,little,own,furniture/equipment,2
+C00926,2023,2023-09-22,2024-09-21,2024-07-01,1,1,1,défaut,hors-temps,534.516,0.326022,3,157.001,propriétaire,46,697,12,little,little,own,car,2
+C00927,2017,2017-09-22,2019-03-24,,0,0,0,échu,développement,510.47,0.526761,4,0,locataire / gratuit,21,1049,18,little,little,rent,furniture/equipment,2
+C00928,2020,2020-05-23,2024-05-23,2023-06-03,1,1,0,défaut,développement,464.481,0.845665,5,2502.65,locataire / gratuit,39,10297,48,little,little,free,car,2
+C00929,2022,2022-06-20,2024-12-19,,0,0,0,échu,développement,583.494,0.081384,2,0,propriétaire,58,1867,30,none,none,own,radio/TV,2
+C00930,2021,2021-10-19,2022-10-19,,0,0,0,échu,développement,546.601,0.24139,3,0,propriétaire,43,1344,12,little,little,own,car,1
+C00931,2020,2020-05-16,2022-05-17,,0,0,0,échu,développement,502.891,0.591414,5,0,propriétaire,24,1747,24,little,little,own,furniture/equipment,1
+C00932,2023,2023-02-07,2023-11-08,2023-06-10,1,1,1,défaut,hors-temps,527.716,0.379765,4,920.219,propriétaire,22,1670,9,moderate,little,own,radio/TV,2
+C00933,2019,2019-05-02,2020-01-31,,0,0,0,échu,développement,596.199,0.053962,1,0,propriétaire,30,1224,9,none,little,own,car,2
+C00934,2025,2025-01-10,2026-01-10,,0,0,0,en cours,hors-temps,619.943,0.0244369,1,14.6905,propriétaire,42,522,12,none,quite rich,own,radio/TV,2
+C00935,2018,2018-03-01,2019-03-01,,0,0,0,échu,test,521.568,0.431067,4,0,propriétaire,23,1498,12,little,little,own,radio/TV,2
+C00936,2023,2023-02-14,2025-08-15,2024-10-21,1,1,0,défaut,hors-temps,502.175,0.597397,5,626.638,propriétaire,30,1919,30,moderate,moderate,own,radio/TV,3
+C00937,2021,2021-10-05,2022-07-06,2022-06-22,1,1,1,défaut,développement,555.668,0.188573,2,37.9625,propriétaire,28,745,9,rich,little,own,radio/TV,1
+C00938,2024,2024-12-09,2025-06-10,,0,0,0,échu,hors-temps,537.658,0.302563,3,0,locataire / gratuit,30,2063,6,moderate,little,rent,radio/TV,3
+C00939,2021,2021-05-08,2026-05-08,2022-02-03,1,1,1,défaut,test,485.785,0.723651,5,5354.99,locataire / gratuit,42,6288,60,moderate,little,free,education,2
+C00940,2020,2020-04-10,2022-04-11,,0,0,0,échu,développement,582.274,0.0846019,2,0,propriétaire,46,6842,24,none,none,own,car,3
+C00941,2023,2023-10-11,2024-10-10,,0,0,0,échu,hors-temps,626.254,0.0197312,1,0,propriétaire,45,3527,12,none,none,own,car,3
+C00942,2025,2025-08-03,2026-06-03,,0,0,0,en cours,hors-temps,592.091,0.0617087,1,784.173,propriétaire,31,1546,10,none,little,own,car,1
+C00943,2023,2023-05-12,2025-05-12,,0,0,0,échu,hors-temps,589.626,0.0668441,1,0,propriétaire,31,929,24,none,none,own,furniture/equipment,2
+C00944,2016,2016-05-22,2016-09-21,,0,0,0,échu,test,611.29,0.0327043,1,0,propriétaire,42,1455,4,none,little,own,car,1
+C00945,2016,2016-12-19,2018-03-21,,0,0,0,échu,développement,523.594,0.413944,4,0,locataire / gratuit,46,1845,15,little,little,rent,furniture/equipment,2
+C00946,2019,2019-03-20,2023-03-20,,0,0,0,échu,test,464.016,0.847759,5,0,propriétaire,30,8358,48,moderate,quite rich,own,car,2
+C00947,2020,2020-06-29,2022-06-30,2021-11-30,1,1,0,défaut,développement,519.711,0.446921,4,969.824,locataire / gratuit,30,3349,24,little,quite rich,free,furniture/equipment,2
+C00948,2018,2018-02-28,2019-02-28,,0,0,0,échu,test,626.254,0.0197312,1,0,propriétaire,38,2859,12,none,none,own,car,3
+C00949,2025,2025-08-29,2027-02-28,,1,0,0,en cours,hors-temps,600.367,0.0470455,1,1186.07,propriétaire,43,1533,18,none,little,own,furniture/equipment,1
+C00950,2019,2019-08-05,2021-08-05,2020-04-04,1,1,1,défaut,développement,568.429,0.129932,2,2416.58,propriétaire,31,3621,24,none,moderate,own,radio/TV,2
+C00951,2021,2021-03-28,2022-09-27,,0,0,0,échu,développement,539.873,0.28661,3,0,propriétaire,40,3590,18,moderate,little,own,business,0
+C00952,2018,2018-06-19,2021-06-19,2020-02-28,1,1,0,défaut,développement,489.294,0.698687,5,933.368,propriétaire,24,2145,36,little,little,own,business,2
+C00953,2020,2020-02-01,2022-02-01,2021-03-09,1,1,0,défaut,développement,512.641,0.507975,4,1849.77,locataire / gratuit,28,4113,24,moderate,quite rich,rent,car,2
+C00954,2022,2022-12-17,2025-12-17,2024-08-17,1,1,0,défaut,test,533.774,0.3317,3,4875.33,propriétaire,26,10974,36,none,little,own,furniture/equipment,3
+C00955,2021,2021-11-04,2022-11-04,,0,0,0,échu,test,531.687,0.347923,3,0,propriétaire,29,1893,12,little,little,own,car,2
+C00956,2017,2017-10-30,2019-10-31,,0,0,0,échu,développement,546.004,0.245199,3,0,locataire / gratuit,57,1231,24,little,rich,rent,radio/TV,3
+C00957,2024,2024-04-26,2026-10-26,,0,0,0,en cours,hors-temps,541.187,0.277393,3,1197.85,propriétaire,49,3656,30,rich,none,own,radio/TV,1
+C00958,2025,2025-10-27,2026-07-28,,0,0,0,en cours,hors-temps,552.572,0.205541,2,880.201,propriétaire,37,1154,9,moderate,little,own,radio/TV,1
+C00959,2019,2019-04-12,2021-08-11,2020-03-06,1,1,1,défaut,développement,499.509,0.619403,5,2459.66,propriétaire,45,4006,28,little,little,own,car,1
+C00960,2019,2019-01-25,2021-01-25,,0,0,0,échu,développement,513.996,0.496238,4,0,locataire / gratuit,30,3069,24,moderate,moderate,free,furniture/equipment,2
+C00961,2024,2024-03-02,2024-09-01,,0,0,0,échu,hors-temps,596.375,0.0536514,1,0,locataire / gratuit,30,1740,6,none,little,rent,radio/TV,2
+C00962,2021,2021-06-14,2023-03-15,,0,0,0,échu,développement,521.81,0.429018,4,0,propriétaire,47,2353,21,moderate,little,own,car,2
+C00963,2016,2016-07-07,2017-10-07,,0,0,0,échu,développement,600.065,0.0475172,1,0,propriétaire,29,3556,15,none,none,own,car,2
+C00964,2016,2016-01-02,2018-01-02,2017-07-20,1,1,0,défaut,développement,581.892,0.0856345,2,543.21,propriétaire,35,2397,24,none,quite rich,own,radio/TV,2
+C00965,2025,2025-11-29,2026-05-31,,0,0,0,en cours,hors-temps,527.539,0.381204,4,374.456,propriétaire,22,454,6,moderate,little,own,repairs,1
+C00966,2023,2023-11-06,2026-05-07,,0,0,0,en cours,hors-temps,521.772,0.429338,4,238.883,propriétaire,26,1715,30,moderate,none,own,radio/TV,2
+C00967,2022,2022-05-31,2024-08-30,2023-07-29,1,1,0,défaut,développement,502.142,0.597668,5,1219.96,propriétaire,23,2520,27,moderate,quite rich,own,radio/TV,1
+C00968,2018,2018-04-04,2019-07-05,,0,0,0,échu,test,586.505,0.0739154,1,0,locataire / gratuit,54,3568,15,none,little,rent,radio/TV,3
+C00969,2025,2025-08-12,2029-02-10,,0,0,0,en cours,hors-temps,530.644,0.356171,3,6375.68,locataire / gratuit,29,7166,42,none,none,rent,radio/TV,2
+C00970,2020,2020-06-05,2021-05-06,,0,0,0,échu,développement,545.001,0.251692,3,0,propriétaire,40,3939,11,little,little,own,car,1
+C00971,2020,2020-08-21,2021-11-21,,0,0,0,échu,développement,513.585,0.499799,4,0,propriétaire,22,1514,15,moderate,moderate,own,repairs,2
+C00972,2024,2024-03-27,2026-03-28,,0,0,0,en cours,hors-temps,562.461,0.155153,2,875.956,propriétaire,43,7393,24,none,little,own,car,1
+C00973,2024,2024-04-07,2026-04-08,2025-02-28,1,1,1,défaut,hors-temps,512.657,0.507833,4,659.011,locataire / gratuit,29,1193,24,little,little,rent,car,0
+C00974,2016,2016-02-02,2021-02-01,2020-05-04,1,1,0,défaut,développement,464.481,0.845665,5,1092.31,locataire / gratuit,36,7297,60,little,little,rent,business,2
+C00975,2022,2022-08-11,2025-02-09,,0,0,0,échu,développement,557.864,0.177203,2,0,propriétaire,33,2831,30,none,little,own,radio/TV,2
+C00976,2020,2020-12-15,2022-12-16,,0,0,0,échu,développement,548.474,0.229706,3,0,propriétaire,57,1258,24,rich,quite rich,own,radio/TV,1
+C00977,2025,2025-11-24,2026-05-26,,0,0,0,en cours,hors-temps,540.487,0.282281,3,600.454,propriétaire,64,753,6,moderate,little,own,radio/TV,2
+C00978,2020,2020-07-25,2022-01-24,,0,0,0,échu,développement,558.215,0.175439,2,0,propriétaire,42,2427,18,moderate,none,own,business,2
+C00979,2020,2020-02-19,2022-02-19,2021-09-30,1,1,0,défaut,test,578.75,0.0945522,2,491.786,propriétaire,47,2538,24,none,little,own,car,1
+C00980,2023,2023-06-17,2024-09-16,2024-01-26,1,1,1,défaut,hors-temps,513.409,0.501325,4,646.672,locataire / gratuit,25,1264,15,moderate,moderate,rent,car,2
+C00981,2025,2025-06-08,2027-12-08,,1,0,0,en cours,hors-temps,478.062,0.773875,5,6494.28,propriétaire,49,8386,30,moderate,little,own,furniture/equipment,2
+C00982,2023,2023-10-11,2027-10-11,2024-06-29,1,1,1,défaut,hors-temps,525.128,0.401102,4,3975.4,locataire / gratuit,33,4844,48,none,little,rent,business,3
+C00983,2022,2022-04-12,2024-01-11,,0,0,0,échu,développement,532.182,0.344041,3,0,propriétaire,28,2923,21,rich,moderate,own,car,3
+C00984,2017,2017-06-28,2020-06-28,2018-11-15,1,1,0,défaut,test,469.085,0.823671,5,4436.8,propriétaire,26,8229,36,little,little,own,car,2
+C00985,2019,2019-06-30,2021-06-30,,0,0,0,échu,test,577.522,0.0982618,2,0,propriétaire,30,2028,24,none,little,own,furniture/equipment,1
+C00986,2024,2024-11-05,2026-02-05,,0,0,0,en cours,hors-temps,510.47,0.526761,4,111.728,locataire / gratuit,25,1433,15,little,little,rent,furniture/equipment,2
+C00987,2018,2018-12-12,2022-06-12,,0,0,0,échu,test,484.597,0.731809,5,0,propriétaire,33,6289,42,rich,little,own,business,2
+C00988,2025,2025-10-23,2026-11-23,,0,0,0,en cours,hors-temps,585.073,0.0773853,2,1163.32,propriétaire,64,1409,13,none,moderate,own,radio/TV,2
+C00989,2025,2025-04-23,2027-04-24,,0,0,0,en cours,hors-temps,498.016,0.631525,5,4309.63,locataire / gratuit,29,6579,24,little,little,free,car,3
+C00990,2023,2023-01-09,2025-01-09,,0,0,0,échu,hors-temps,521.81,0.429018,4,0,propriétaire,48,1743,24,moderate,little,own,radio/TV,1
+C00991,2020,2020-08-10,2021-08-10,,0,0,0,échu,test,626.254,0.0197312,1,0,propriétaire,37,3565,12,none,none,own,education,1
+C00992,2025,2025-06-28,2026-09-28,,0,0,0,en cours,hors-temps,577.96,0.0969228,2,929.854,propriétaire,34,1569,15,none,moderate,own,radio/TV,1
+C00993,2024,2024-12-07,2026-06-08,,0,0,0,en cours,hors-temps,527.211,0.383896,4,561.522,locataire / gratuit,23,1936,18,little,none,rent,radio/TV,1
+C00994,2024,2024-01-14,2027-01-14,,0,0,0,en cours,hors-temps,497.46,0.636,5,1368.66,propriétaire,30,3959,36,little,little,own,furniture/equipment,3
+C00995,2018,2018-08-21,2019-08-21,,0,0,0,échu,test,615.945,0.0279675,1,0,propriétaire,50,2390,12,none,none,own,car,2
+C00996,2023,2023-05-22,2024-05-21,,0,0,0,échu,hors-temps,592.091,0.0617087,1,0,propriétaire,31,1736,12,none,little,own,furniture/equipment,1
+C00997,2024,2024-07-07,2027-01-06,,0,0,0,en cours,hors-temps,512.55,0.508761,4,1567.8,propriétaire,40,3857,30,little,little,own,car,3
+C00998,2019,2019-05-16,2020-05-15,,0,0,0,échu,développement,611.29,0.0327043,1,0,propriétaire,38,804,12,none,little,own,radio/TV,2
+C00999,2019,2019-01-29,2022-10-30,2020-11-17,1,1,0,défaut,test,469.599,0.821072,5,958.732,locataire / gratuit,23,1845,45,little,little,free,radio/TV,2
+C01000,2021,2021-10-19,2025-07-20,,0,0,0,échu,développement,467.663,0.830719,5,0,propriétaire,27,4576,45,moderate,moderate,own,car,2

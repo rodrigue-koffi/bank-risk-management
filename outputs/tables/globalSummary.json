@@ -1,0 +1,194 @@
+{
+  "credit": {
+    "nCredits": 1000,
+    "tauxMauvais": 0.3,
+    "variables": [
+      "checking",
+      "duration",
+      "amount",
+      "savings",
+      "age"
+    ],
+    "nDev": 399,
+    "nTest": 189,
+    "nOot": 412,
+    "gradesMonotones": true,
+    "capital": {
+      "eadSaine": 501813.358158187,
+      "eadDefaut": 130568.88562944272,
+      "rwa": 837226.0381094483,
+      "densiteRwa": 1.6684012581536916,
+      "exigenceFP8pct": 66978.08304875586,
+      "perteAttendue": 99174.04853842955,
+      "eclTotal": 167266.6446659048,
+      "elReglementaireTotal": 198007.26257991933,
+      "shortfallMoinsProvisions": 30740.617914014525
+    },
+    "reverseStress": {
+      "budget": 166152.1315871854,
+      "budgetPctEad": 33.110344490831416,
+      "zCritique": -1.4055853900069375,
+      "probabiliteAnnuelle": 0.07992363844991662,
+      "periodeRetourAns": 12.511942891922274
+    },
+    "hosmerLemeshow": {
+      "statHL": 1.1625852312775882,
+      "ddl": 5,
+      "pValeur": 0.9484160463719679
+    },
+    "psi": 0.024181303205991076,
+    "discrimination": {
+      "développement": {
+        "n": 399,
+        "tauxDefaut": 0.3308270676691729,
+        "AUC": 0.8145358075133357,
+        "Gini": 0.6290716150266713,
+        "KS": 0.5109805924412665,
+        "GiniEcartType": null
+      },
+      "test": {
+        "n": 189,
+        "tauxDefaut": 0.25396825396825395,
+        "AUC": 0.6790780141843972,
+        "Gini": 0.35815602836879434,
+        "KS": 0.2952127659574468,
+        "GiniEcartType": null
+      },
+      "hors-temps": {
+        "n": 412,
+        "tauxDefaut": 0.2912621359223301,
+        "AUC": 0.7374714611872146,
+        "Gini": 0.47494292237442925,
+        "KS": 0.4079908675799086,
+        "GiniEcartType": null
+      },
+      "validation croisée 5 plis (moyenne)": {
+        "n": 588,
+        "tauxDefaut": 0.30612244897959184,
+        "AUC": 0.7481380380833619,
+        "Gini": 0.4962760761667237,
+        "KS": null,
+        "GiniEcartType": 0.07944888360366475
+      }
+    },
+    "tauxDefautCohortesMoyen": 0.17577480681006546,
+    "tauxDefautOctroi12m": 0.15
+  },
+  "market": {
+    "dateArrete": "2026-11-12",
+    "positions": {
+      "XAUUSD": 10000000.0,
+      "BRENT": 5000000.0,
+      "EURUSD": 8000000.0,
+      "GBPUSD": -4000000.0,
+      "USDJPY": 6000000.0
+    },
+    "grossExposure": 33000000.0,
+    "var99Historique": 756998.5013219742,
+    "es975Historique": 739965.4244409174,
+    "var99Ewma": 503093.1419255923,
+    "var99Garch": 527763.5103587079,
+    "nuStudent": 3.5998390593645855,
+    "garchParams": {
+      "omega": 9.248811421540372,
+      "alpha[1]": 0.0844179340012592,
+      "beta[1]": 0.8881138016163307,
+      "nu": 6.369593648987647
+    },
+    "sVar": 1194215.873528386,
+    "sVarFenetre": [
+      "2019-05-07",
+      "2020-04-21"
+    ],
+    "esFrtb": 4362369.001968099,
+    "pireStress": 4756666.666666667,
+    "pireStressNom": "Choc combiné sévère",
+    "capitalBale25": 19707764.608121827,
+    "multiplicateur": 3.5
+  },
+  "counterparty": {
+    "dateCourbe": "2026-07-31",
+    "sigmaHullWhitePb": 64.01136277615036,
+    "a": 0.05,
+    "tauxFixes": {
+      "IRS payeur 10 ans": 0.03141580037536569,
+      "IRS receveur 5 ans": 0.029823862172712944,
+      "IRS payeur 7 ans": 0.03052816521395486
+    },
+    "ecartMaxMartingalePb": 2.5191356741149917,
+    "mesures": {
+      "Sans compensation": {
+        "epe1an": 799758.2092981064,
+        "eepe": 799758.2092981064,
+        "pfePic": 6962962.425075882,
+        "tPicAns": 3.0,
+        "cva": 96243.97841912655
+      },
+      "Compensation": {
+        "epe1an": 324025.4311787906,
+        "eepe": 326905.47855259426,
+        "pfePic": 6346413.230819667,
+        "tPicAns": 5.0,
+        "cva": 68853.91690662733
+      },
+      "Compensation + collatéral (MPOR 10 j)": {
+        "epe1an": 142221.22208913372,
+        "eepe": 149019.11475558876,
+        "pfePic": 801281.1210031909,
+        "tPicAns": 0.5,
+        "cva": 8034.4866208502835
+      }
+    },
+    "dva": 51724.8244728024,
+    "cvaNetteDva": 17129.09243382493,
+    "reductionPfeCompensation": 0.08854696558979291,
+    "reductionPfeCollateral": 0.8737426808087468,
+    "eadSaccrNonMarge": 3004990.5099494252,
+    "eadSaccrMarge": 901497.1529848279,
+    "eadImmNonMarge": 457667.6699736319,
+    "eadImmMarge": 208626.76065782426,
+    "notionnelNetDirectionnel": 40000000.0
+  },
+  "limites": [
+    {
+      "risque": "Marché",
+      "indicateur": "VaR historique 99 % 1 j",
+      "valeur": 756998.5013219742,
+      "limite": 900000.0,
+      "consommation": 0.8411094459133047,
+      "statut": "ORANGE"
+    },
+    {
+      "risque": "Marché",
+      "indicateur": "Pire perte de stress",
+      "valeur": 4756666.666666667,
+      "limite": 6000000.0,
+      "consommation": 0.7927777777777778,
+      "statut": "VERT"
+    },
+    {
+      "risque": "Contrepartie",
+      "indicateur": "Pic de PFE 97,5 % (compensé, collatéralisé)",
+      "valeur": 801281.1210031909,
+      "limite": 1000000.0,
+      "consommation": 0.8012811210031908,
+      "statut": "ORANGE"
+    },
+    {
+      "risque": "Contrepartie",
+      "indicateur": "CVA (compensé, non collatéralisé)",
+      "valeur": 68853.91690662733,
+      "limite": 150000.0,
+      "consommation": 0.45902611271084887,
+      "statut": "VERT"
+    },
+    {
+      "risque": "Crédit",
+      "indicateur": "Coût du risque, scénario adverse (%)",
+      "valeur": 39.5314,
+      "limite": 45.0,
+      "consommation": 0.8784755555555555,
+      "statut": "ORANGE"
+    }
+  ]
+}

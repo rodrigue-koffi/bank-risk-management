@@ -1,0 +1,6 @@
+risque,indicateur,valeur,limite,consommation,statut
+Marché,VaR historique 99 % 1 j,756999,900000,0.841109,ORANGE
+Marché,Pire perte de stress,4.75667e+06,6e+06,0.792778,VERT
+Contrepartie,"Pic de PFE 97,5 % (compensé, collatéralisé)",801281,1e+06,0.801281,ORANGE
+Contrepartie,"CVA (compensé, non collatéralisé)",68853.9,150000,0.459026,VERT
+Crédit,"Coût du risque, scénario adverse (%)",39.5314,45,0.878476,ORANGE

@@ -1,0 +1,6 @@
+methode,var99,es975,var99_10j
+Historique (250 j),756999,739965,2.39384e+06
+Paramétrique EWMA (normale),503093,505570,1.59092e+06
+Monte-Carlo normale,501794,502575,1.58681e+06
+Monte-Carlo Student (ν = 3.6),572005,635638,1.80884e+06
+"GARCH(1,1)-t",527764,,1.66893e+06

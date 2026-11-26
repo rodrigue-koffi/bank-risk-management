@@ -1,0 +1,43 @@
+{
+  "dateCourbe": "2026-07-31",
+  "sigmaHullWhitePb": 64.01136277615036,
+  "a": 0.05,
+  "tauxFixes": {
+    "IRS payeur 10 ans": 0.03141580037536569,
+    "IRS receveur 5 ans": 0.029823862172712944,
+    "IRS payeur 7 ans": 0.03052816521395486
+  },
+  "ecartMaxMartingalePb": 2.5191356741149917,
+  "mesures": {
+    "Sans compensation": {
+      "epe1an": 799758.2092981064,
+      "eepe": 799758.2092981064,
+      "pfePic": 6962962.425075882,
+      "tPicAns": 3.0,
+      "cva": 96243.97841912655
+    },
+    "Compensation": {
+      "epe1an": 324025.4311787906,
+      "eepe": 326905.47855259426,
+      "pfePic": 6346413.230819667,
+      "tPicAns": 5.0,
+      "cva": 68853.91690662733
+    },
+    "Compensation + collatéral (MPOR 10 j)": {
+      "epe1an": 142221.22208913372,
+      "eepe": 149019.11475558876,
+      "pfePic": 801281.1210031909,
+      "tPicAns": 0.5,
+      "cva": 8034.4866208502835
+    }
+  },
+  "dva": 51724.8244728024,
+  "cvaNetteDva": 17129.09243382493,
+  "reductionPfeCompensation": 0.08854696558979291,
+  "reductionPfeCollateral": 0.8737426808087468,
+  "eadSaccrNonMarge": 3004990.5099494252,
+  "eadSaccrMarge": 901497.1529848279,
+  "eadImmNonMarge": 457667.6699736319,
+  "eadImmMarge": 208626.76065782426,
+  "notionnelNetDirectionnel": 40000000.0
+}

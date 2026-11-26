@@ -1,0 +1,13 @@
+jeuDeDonnees,controle,statut,detail
+crédit,unicité id,OK,0 doublons
+crédit,complétude age,OK,0.00 % manquants
+crédit,complétude amount,OK,0.00 % manquants
+crédit,complétude duration,OK,0.00 % manquants
+crédit,complétude housing,OK,0.00 % manquants
+crédit,complétude purpose,OK,0.00 % manquants
+crédit,complétude risk,OK,0.00 % manquants
+crédit,"bornes age [18, 100]",OK,0 valeurs hors bornes
+crédit,"bornes amount [1, None]",OK,0 valeurs hors bornes
+crédit,"bornes duration [1, 120]",OK,0 valeurs hors bornes
+crédit,cible binaire good/bad,OK,"['bad', 'good']"
+crédit,taux de défaut plausible (1-50 %),OK,30.0%
